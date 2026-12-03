@@ -1,0 +1,28 @@
+import json,re,sys,glob
+src=open('src/shots.jsx').read();S=set(re.findall(r'(\w+)(?::\w+)?(?=[,}])',src[src.rindex('export const SHOTS'):]));ex=open('src/extra.jsx').read();i=ex.index('EXTRA={');S|=set(re.findall(r'(\w+)(?=[,:}])',ex[i+7:]))
+FX=set(re.findall(r'(\w+)=\(\w+,',[l for l in open('scripts/mix.py') if l.startswith('FX=')][0]));V=set(re.findall(r"'(\w)':\(",open('scripts/tts.py').read()));bad=0
+for f in sys.argv[1:]:
+    e=[];d=json.load(open(f));B=d['beats'];w=sum(len(b[1].split()) for b in B);ids=set()
+    if not 200<=w<=262:e.append(f'{w} mots (200-262)')
+    if not re.search(r'\{.+\}',B[0][1]):e.append("1er beat : l'heure avec {prononciation}")
+    if d.get('deaths')!=sum(b[2]=='death' for b in B) or d['deaths']!=2:e.append('2 morts exactement')
+    if [b[2] for b in B[-2:]]!=['end1','end2']:e.append('fin end1 + end2')
+    if 'cta' not in (B[-1][3] if len(B[-1])>3 else {}):e.append('cta manquant')
+    if 'morgen' in (B[-1][1]+B[-2][1]).lower():e.append('pas de morgen à la fin')
+    if len(re.findall(r'#\S+',d.get('caption','')))!=5:e.append('caption : 5 hashtags')
+    for k,b in enumerate(B):
+        x=b[3] if len(b)>3 else {}
+        if b[0] not in V:e.append(f'{k} voix {b[0]}')
+        if b[2] not in S:e.append(f'{k} plan {b[2]}')
+        if x.get('fx') and x['fx'] not in FX:e.append(f"{k} fx {x['fx']}")
+        if x.get('gap',0)>.35:e.append(f'{k} silence trop long')
+        if 'choice' in x:
+            ids.add(x.get('id'))
+            if len(x['choice'])!=4 or ' oder ' not in b[1] or len(b[1].split())<3:e.append(f'{k} choice')
+        if 'rewind' in x and x['rewind'] not in ids:e.append(f'{k} rewind')
+        if 'rule' in x and len(x['rule'])!=3:e.append(f'{k} rule')
+        if b[2]=='chat' and x.get('n')==2 and x.get('who') and not x.get('msg'):e.append(f'{k} msg')
+    if ids!={1,2}:e.append('choix 1 et 2')
+    if sum('rule' in (b[3] if len(b)>3 else {}) for b in B)!=1:e.append('1 règle')
+    print(f,'OK' if not e else e);bad|=bool(e)
+sys.exit(bad)

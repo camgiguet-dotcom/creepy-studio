@@ -1,4 +1,5 @@
 import React from 'react';
+import {EXTRA} from './extra.jsx';
 import {Hair,C,cl,ez,lerp,rnd,Eyes,Grin,Head,Mouth,Patch,Stand,Sit,Krause,Brooch,Window,Dust,Glow,Room,Door} from './kit.jsx';
 const F='Inter';
 const blink=T=>{const p=T%3.1;return p<.14?Math.sin(p/.14*Math.PI):0};
@@ -152,4 +153,4 @@ const night=({t,T,x})=>{const m=x.m;const [a,b]=m?shake(t,9,.25):[0,0];return <g
  {m>0&&<g fill="none" strokeWidth={5} stroke="#e8283c" opacity={cl((t-.2)/.2)}><rect x={540} y={600} width={320} height={330}/>{m===2&&<rect x={250} y={860} width={300} height={310} stroke="#fff"/>}</g>}{m===2&&<g fontFamily={F} fontWeight={700} fontSize={30}><rect x={250} y={1180} width={96} height={48} fill="#fff"/><text x={268} y={1214} fill="#111">DU</text><g opacity={cl((t-1.3)/.15)}><rect x={540} y={546} width={96} height={48} fill="#e8283c"/><text x={558} y={580} fill="#fff">DU</text></g></g>}</g>};
 night.focus=x=>[[540,960,1],[540,880,1.04],[540,860,1.07]][x.z||0];
 const end1=({t})=><g><rect width={1080} height={1920} fill="#0a0a0f"/></g>;
-export const SHOTS={sofa,sofaBack,face,lock,chat,cam,hall,krause,brooch,krauseCmp,chest,peep:peepS,outside,mirror,compare,intruder,grin,bath,key,bed,under,feet,doorK,morning,night,lie,baby,stairs,nanny,doorN,blanket,toes,cradle,store,list,row,lamp:lampS,radio,manq,run,among,touch,chef,frozen,leave,cal,photo,behind,hornhall,closet,snow,trash,coat,bon,tracks,sink,slip,vm,kitchen,keys,sit2,ausweis,cop,wave,death,end1,end2:end1};
+export const SHOTS={sofa,sofaBack,face,lock,chat,cam,hall,krause,brooch,krauseCmp,chest,peep:peepS,outside,mirror,compare,intruder,grin,bath,key,bed,under,feet,doorK,morning,night,lie,baby,stairs,nanny,doorN,blanket,toes,cradle,store,list,row,lamp:lampS,radio,manq,run,among,touch,chef,frozen,leave,cal,photo,behind,hornhall,closet,snow,trash,coat,bon,tracks,sink,slip,vm,kitchen,keys,sit2,ausweis,cop,wave,death,end1,end2:end1,...EXTRA};
