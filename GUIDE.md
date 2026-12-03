@@ -1,5 +1,5 @@
 # Guide : German interactive horror shorts ("Nacht N")
-Models: stories/done/001, 003, 004 and 005-007 (done or queue). Read them completely before writing. All text in natural spoken German, "du", present tense, sentences of 3 to 9 words. 220-250 words, 70-82 s.
+Models: stories/done/001, 003, 004 and 005-007 (done or queue). Read them completely before writing. All text in natural spoken German, "du", present tense, sentences of 3 to 9 words. 195-235 words (dialogue voices are slow), 70-82 s.
 
 ## Structure (never change)
 1. FIRST the clock ("Es ist *3:33{drei Uhr dreiunddreißig} nachts."), then the anomaly, then a scary notification or message. Within 6 seconds the viewer must be hooked. Include one line of doubt ("Du denkst, das ist ein Scherz. Aber im selben Moment ...").
@@ -17,3 +17,10 @@ Look at scripts/validate.py and src/Video.jsx. Beat = [voice, text, shot, option
 One idea = one shot that shows EXACTLY what is said; change shot every 1-2 s. chat: who, n 0 (typing) / 2 (message), msg with | line breaks (max 30 characters per line). Choice text lines max 20 characters, buttons max 12.
 Existing shots cover: living room, bedroom, hall, bathroom, closet, kitchen, stairs, shop, snow street, phone, doorbell camera, night camera, key, shoes/feet, ID card, police officer, boss, Krause, calendar, photo, babyphone, radio, coat, mirror...
 You may add new shots only in src/extra.jsx (flat vector SVG, dark violet, rim light, same characters; export them in EXTRA). Never edit the other source files. If you add shots: `npm ci`, `npx remotion browser ensure`, `npx remotion bundle src/index.jsx --out-dir out/bundle`, render stills and LOOK at them. If that is impossible in your environment, use only existing shots.
+
+## Lessons from the first test (obligatory)
+- The picture must SHOW the key object of the story (the red band, the desk, the salt). If no existing shot shows it, draw it in src/extra.jsx and look at the stills. Never reuse a shot that shows something else (no mannequin aisle in a flat, no hero under the bed for a typing sound). No key object drawable -> choose another story that existing shots can show.
+- Same shot at most 8 times (chat 14); hall + intruder + bed together at most 11.
+- Message lines: 30 characters maximum. The written message and the spoken line must say the same thing.
+- Wrong option always FIRST in the choice. Scary, not funny: the monster never jokes. The cold line before each death is short.
+- The clue for choice 2 is given before choice 1. Explain each death in one sentence.

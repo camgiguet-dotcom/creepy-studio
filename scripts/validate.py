@@ -3,13 +3,17 @@ src=open('src/shots.jsx').read();S=set(re.findall(r'(\w+)(?::\w+)?(?=[,}])',src[
 FX=set(re.findall(r'(\w+)=\(\w+,',[l for l in open('scripts/mix.py') if l.startswith('FX=')][0]));V=set(re.findall(r"'(\w)':\(",open('scripts/tts.py').read()));bad=0
 for f in sys.argv[1:]:
     e=[];d=json.load(open(f));B=d['beats'];w=sum(len(b[1].split()) for b in B);ids=set()
-    if not 200<=w<=262:e.append(f'{w} mots (200-262)')
+    if not 195<=w<=240:e.append(f'{w} mots (195-240)')
     if not re.search(r'\{.+\}',B[0][1]):e.append("1er beat : l'heure avec {prononciation}")
     if d.get('deaths')!=sum(b[2]=='death' for b in B) or d['deaths']!=2:e.append('2 morts exactement')
     if [b[2] for b in B[-2:]]!=['end1','end2']:e.append('fin end1 + end2')
     if 'cta' not in (B[-1][3] if len(B[-1])>3 else {}):e.append('cta manquant')
     if 'morgen' in (B[-1][1]+B[-2][1]).lower():e.append('pas de morgen à la fin')
     if len(re.findall(r'#\S+',d.get('caption','')))!=5:e.append('caption : 5 hashtags')
+    import collections
+    cn=collections.Counter(b[2] for b in B)
+    e+=[f'plan {a} utilisé {n} fois (max {14 if a=="chat" else 6})' for a,n in cn.items() if a!='death' and n>(14 if a=='chat' else 8)]
+    if d['night']>7 and cn['hall']+cn['intruder']+cn['bed']>11:e.append('trop de hall/intruder/bed : varier les plans')
     for k,b in enumerate(B):
         x=b[3] if len(b)>3 else {}
         if b[0] not in V:e.append(f'{k} voix {b[0]}')
@@ -19,6 +23,7 @@ for f in sys.argv[1:]:
         if 'choice' in x:
             ids.add(x.get('id'))
             if len(x['choice'])!=4 or ' oder ' not in b[1] or len(b[1].split())<3:e.append(f'{k} choice')
+        if x.get('msg') and max(map(len,x['msg'].split('|')))>30:e.append(f'{k} msg trop long (30 max par ligne)')
         if 'rewind' in x and x['rewind'] not in ids:e.append(f'{k} rewind')
         if 'rule' in x and len(x['rule'])!=3:e.append(f'{k} rule')
         if b[2]=='chat' and x.get('n')==2 and x.get('who') and not x.get('msg'):e.append(f'{k} msg')
