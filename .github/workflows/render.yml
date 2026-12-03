@@ -1,0 +1,63 @@
+name: fabriquer-videos
+on:
+  workflow_dispatch:
+    inputs:
+      story: {description: "Nom dans stories/queue (vide = la première)", default: ""}
+  push:
+    branches: [main]
+    paths: ['stories/queue/**']
+  schedule:
+    - cron: '17 1 * * *'
+    - cron: '47 2 * * *'
+    - cron: '17 4 * * *'
+permissions: {contents: write, actions: write}
+concurrency: {group: render, cancel-in-progress: false}
+jobs:
+  video:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env: {FF: ffmpeg, GH_TOKEN: "${{ github.token }}", IN: "${{ inputs.story }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: q
+        run: |
+          if [ -n "$IN" ]; then S="stories/queue/$IN.json"; else S=$(ls stories/queue/*.json 2>/dev/null | head -1 || true); fi
+          if [ -n "$S" ] && [ ! -f "$S" ]; then echo "introuvable: $S"; exit 1; fi
+          echo "S=$S" >> "$GITHUB_ENV"; echo "N=$(basename "$S" .json)" >> "$GITHUB_ENV"; echo "story=$S" >> "$GITHUB_OUTPUT"
+      - if: steps.q.outputs.story != ''
+        uses: actions/setup-python@v5
+        with: {python-version: '3.12', cache: pip}
+      - if: steps.q.outputs.story != ''
+        uses: actions/setup-node@v4
+        with: {node-version: '22', cache: npm}
+      - if: steps.q.outputs.story != ''
+        name: Voix, son et préparation
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-noto-core
+          pip install -q -r requirements.txt && npm ci --silent && npx remotion browser ensure --log=error
+          mkdir -p out/tts public
+          for i in 1 2 3 4 5; do python scripts/tts.py "$S" && break || sleep $((i*30)); done
+          test -s "out/tts/$N.wav"
+          python scripts/mix.py
+          npx remotion bundle src/index.jsx --out-dir out/bundle --log=error
+      - if: steps.q.outputs.story != ''
+        name: Images (4K)
+        run: |
+          for i in 1 2; do npx remotion render out/bundle Nacht "out/$N.mp4" --scale=2 --concurrency=2 --crf=16 --log=error && break || sleep 20; done
+          test -s "out/$N.mp4"
+      - if: steps.q.outputs.story != ''
+        name: Contrôle et publication
+        run: |
+          ffprobe -v error -show_entries format=duration -show_entries stream=codec_name,width,height -of csv "out/$N.mp4"
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$N.mp4"); python -c "import sys;d=float(sys.argv[1]);assert 60<d<100,d" "$D"
+          ffmpeg -v error -y -i "out/$N.mp4" -vf "fps=1,scale=130:-2,tile=14x7" -frames:v 1 -update 1 "out/$N-planche.jpg"
+          python -c "import json,os;d=json.load(open(os.environ['S']));open('out/'+os.environ['N']+'.txt','w').write(d.get('caption') or d['title'])"
+          gh release create "video-$N-$(date -u +%Y%m%d-%H%M)" "out/$N.mp4" "out/$N.txt" "out/$N-planche.jpg" --title "$N" --notes "Vidéo prête à poster."
+      - if: steps.q.outputs.story != ''
+        name: Retirer de la file et lancer la suivante
+        run: |
+          git config user.name render-bot; git config user.email render-bot@users.noreply.github.com
+          git pull -q --rebase origin main; mkdir -p stories/done; git mv "$S" stories/done/; git commit -q -m "Vidéo fabriquée"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+          if ls stories/queue/*.json >/dev/null 2>&1; then gh workflow run render.yml --ref main; fi

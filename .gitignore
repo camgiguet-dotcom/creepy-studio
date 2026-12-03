@@ -1,0 +1,9 @@
+node_modules
+out
+public/*.wav
+src/timeline.json
+stories/timelines
+research
+reference
+CLAUDE.md
+__pycache__
