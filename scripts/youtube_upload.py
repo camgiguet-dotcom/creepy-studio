@@ -47,7 +47,9 @@ def last_scheduled():
                 t=dt.datetime.fromisoformat(p.replace('Z','+00:00')).astimezone(berlin)
                 if best is None or t>best:best=t
     return best
-floor=max(now+dt.timedelta(minutes=20),(last_scheduled() or now)+dt.timedelta(minutes=1))
+last=last_scheduled() or now
+if os.environ.get('YT_AFTER'):last=max(last,dt.datetime.fromisoformat(os.environ['YT_AFTER']).astimezone(berlin))
+floor=max(now+dt.timedelta(minutes=20),last+dt.timedelta(minutes=1))
 when=None;d=floor.date()
 while when is None:
     for h,mi in SLOTS:
@@ -64,4 +66,5 @@ _,hd,_=http('POST','https://www.googleapis.com/upload/youtube/v3/videos?uploadTy
 loc=hd.get('Location') or hd.get('location')
 with open(mp4,'rb') as f:_,_,b=http('PUT',loc,data=f.read(),h={**AUTH,'Content-Type':'video/mp4'},tries=3)
 v=json.loads(b)
+if when:open('out/yt_last.txt','w').write(when.isoformat())
 print(f"YouTube ✓ « {title} » -> https://youtube.com/shorts/{v.get('id')} | {v.get('status',{}).get('privacyStatus')}"+(f" | en ligne le {when:%d/%m à %H:%M} (Berlin)" if when else ''))
