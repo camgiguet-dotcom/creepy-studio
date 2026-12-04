@@ -1,0 +1,14 @@
+name: test-drive
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    env: {RCLONE_CONF: "${{ secrets.RCLONE_CONF }}"}
+    steps:
+      - run: |
+          curl -sL https://downloads.rclone.org/rclone-current-linux-amd64.zip -o rc.zip && unzip -q rc.zip && R=$(ls -d rclone-*-linux-amd64)/rclone
+          printf '%s\n' "$RCLONE_CONF" > rc.conf
+          echo "Test GitHub $(date -u)" > test.txt
+          $R --config rc.conf copyto test.txt "gperso:Vidéos horreur/_test-github.txt" && $R --config rc.conf lsf "gperso:Vidéos horreur" | head -30
+          $R --config rc.conf deletefile "gperso:Vidéos horreur/_test-github.txt"; rm -f rc.conf

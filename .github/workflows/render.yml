@@ -16,7 +16,7 @@ jobs:
   video:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
-    env: {FF: ffmpeg, GH_TOKEN: "${{ github.token }}", IN: "${{ inputs.story }}"}
+    env: {FF: ffmpeg, GH_TOKEN: "${{ github.token }}", IN: "${{ inputs.story }}", RCLONE_CONF: "${{ secrets.RCLONE_CONF }}"}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
@@ -54,6 +54,13 @@ jobs:
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$N.mp4"); python -c "import sys;d=float(sys.argv[1]);assert 60<d<100,d" "$D"
           ffmpeg -v error -y -i "out/$N.mp4" -vf "fps=1,scale=130:-2,tile=14x7" -frames:v 1 -update 1 "out/$N-planche.jpg"
           python -c "import json,os;d=json.load(open(os.environ['S']));open('out/'+os.environ['N']+'.txt','w').write(d.get('caption') or d['title'])"
+          if [ -n "$RCLONE_CONF" ]; then
+            curl -sL https://downloads.rclone.org/rclone-current-linux-amd64.zip -o rc.zip && unzip -q rc.zip && R=$(ls -d rclone-*-linux-amd64)/rclone
+            printf '%s\n' "$RCLONE_CONF" > rc.conf
+            T=$(python -c "import json,os;print('Nacht %02d - %s'%(json.load(open(os.environ['S']))['night'],os.environ['N'][4:]))")
+            for i in 1 2 3; do $R --config rc.conf copyto "out/$N.mp4" "gperso:Vidéos horreur/$T.mp4" -q && $R --config rc.conf copyto "out/$N.txt" "gperso:Vidéos horreur/$T.txt" -q && echo "Drive OK" && break; sleep 20; done
+            rm -f rc.conf
+          fi
           gh release create "video-$N-$(date -u +%Y%m%d-%H%M)" "out/$N.mp4" "out/$N.txt" "out/$N-planche.jpg" --title "$N" --notes "Vidéo prête à poster."
       - if: steps.q.outputs.story != ''
         name: Retirer de la file et lancer la suivante
