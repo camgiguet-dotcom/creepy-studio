@@ -1,7 +1,8 @@
 """Met une Nacht finie en ligne sur YouTube (Short), programmée le soir à une heure de pointe allemande.
 python scripts/youtube_upload.py out/NOM.mp4 out/NOM.txt STORY.json     secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 python scripts/youtube_upload.py --check                                vérifie juste l'accès
-Créneaux (heure de Berlin) selon le n° de la nuit : 3 vidéos/jour -> 18:00, 20:30, 22:30. Créneau passé -> le lendemain.
+Créneaux (heure de Berlin) : 3 vidéos/jour -> 18:00, 20:30, 22:30. Chaque vidéo prend le premier créneau libre
+APRÈS la dernière vidéo déjà programmée sur la chaîne (file d'attente continue, jamais 2 sur le même créneau).
 YT_AT=now : publie tout de suite."""
 import datetime as dt,json,os,sys,time,urllib.parse,urllib.request
 from zoneinfo import ZoneInfo
@@ -30,8 +31,29 @@ tags=[t.lstrip('#') for t in cap.split() if t.startswith('#')]+['grusel','horror
 desc=cap+'\n\nJede Nacht eine neue Geschichte. Folge Die letzte Nacht, wenn du wissen willst, wie es weitergeht. 🌙'
 status={'selfDeclaredMadeForKids':False,'containsSyntheticMedia':True}
 berlin=ZoneInfo('Europe/Berlin');now=dt.datetime.now(berlin)
-h,mi=SLOTS[(n-1)%3];when=now.replace(hour=h,minute=mi,second=0,microsecond=0)
-if when<now+dt.timedelta(minutes=20):when+=dt.timedelta(days=1)
+def last_scheduled():
+    _,_,b=http('GET','https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true',h=AUTH)
+    up=json.loads(b)['items'][0]['contentDetails']['relatedPlaylists']['uploads'];ids=[];tok=''
+    for _ in range(4):
+        _,_,b=http('GET','https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId='+up+('&pageToken='+tok if tok else ''),h=AUTH)
+        j=json.loads(b);ids+=[i['contentDetails']['videoId'] for i in j.get('items',[])];tok=j.get('nextPageToken')
+        if not tok:break
+    best=None
+    for k in range(0,len(ids),50):
+        _,_,b=http('GET','https://www.googleapis.com/youtube/v3/videos?part=status&id='+','.join(ids[k:k+50]),h=AUTH)
+        for v in json.loads(b).get('items',[]):
+            p=v['status'].get('publishAt')
+            if p:
+                t=dt.datetime.fromisoformat(p.replace('Z','+00:00')).astimezone(berlin)
+                if best is None or t>best:best=t
+    return best
+floor=max(now+dt.timedelta(minutes=20),(last_scheduled() or now)+dt.timedelta(minutes=1))
+when=None;d=floor.date()
+while when is None:
+    for h,mi in SLOTS:
+        c=dt.datetime(d.year,d.month,d.day,h,mi,tzinfo=berlin)
+        if c>=floor:when=c;break
+    d+=dt.timedelta(days=1)
 if os.environ.get('YT_AT')=='now':when=None
 if when:status.update(privacyStatus='private',publishAt=when.astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
 else:status['privacyStatus']='public'
