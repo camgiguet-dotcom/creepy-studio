@@ -1,0 +1,20 @@
+name: publier-video
+# Remet en ligne une vidéo déjà fabriquée (Release) : YouTube maintenant ou au créneau.
+on:
+  workflow_dispatch:
+    inputs:
+      name: {description: "ex. 001-tuerkamera", required: true}
+      quand: {description: "now = tout de suite, vide = créneau du soir", required: false, default: "now"}
+jobs:
+  publier:
+    runs-on: ubuntu-24.04
+    env: {GH_TOKEN: "${{ github.token }}", N: "${{ inputs.name }}", YT_AT: "${{ inputs.quand }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          T=$(gh release list -L 100 --json tagName -q '.[].tagName' | grep -- "-$N-" | head -1); echo "release: $T"
+          mkdir -p out && gh release download "$T" -p "$N.mp4" -p "$N.txt" -D out
+          S=$(ls stories/done/$N.json stories/queue/$N.json 2>/dev/null | head -1); echo "S=$S" >> "$GITHUB_ENV"
+      - name: YouTube
+        env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"}
+        run: python scripts/youtube_upload.py "out/$N.mp4" "out/$N.txt" "$S"
