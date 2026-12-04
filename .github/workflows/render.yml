@@ -63,6 +63,11 @@ jobs:
           fi
           gh release create "video-$N-$(date -u +%Y%m%d-%H%M)" "out/$N.mp4" "out/$N.txt" "out/$N-planche.jpg" --title "$N" --notes "Vidéo prête à poster."
       - if: steps.q.outputs.story != ''
+        name: Mettre en ligne sur YouTube
+        continue-on-error: true
+        env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"}
+        run: if [ -n "$YT_REFRESH_TOKEN" ]; then python scripts/youtube_upload.py "out/$N.mp4" "out/$N.txt" "$S"; else echo "YouTube pas encore branché"; fi
+      - if: steps.q.outputs.story != ''
         name: Retirer de la file et lancer la suivante
         run: |
           git config merge.directoryRenames false; git config user.name render-bot; git config user.email render-bot@users.noreply.github.com
