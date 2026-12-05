@@ -1,0 +1,3 @@
+011-der-wecker.json
+012-der-kurier.json
+013-der-puls.json
