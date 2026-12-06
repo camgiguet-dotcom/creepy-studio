@@ -3,11 +3,11 @@ Models: stories/done/001, 003, 004 and 005-007 (done or queue). Read them comple
 
 ## Structure (never change)
 1. FIRST the clock ("Es ist *3:33{drei Uhr dreiunddreißig} nachts."), then the anomaly, then a scary notification or message. Within 6 seconds the viewer must be hooked. Include one line of doubt ("Du denkst, das ist ein Scherz. Aber im selben Moment ...").
-2. An ally or an app gives ONE fair clue. 3. Choice 1: wrong option first -> short cold sentence spoken by the app/monster linked to the story -> "*Du *bist *tot." -> explanation -> "Regel Nummer eins: ..." -> "Wir *spulen *zurück." -> right option. 4. Choice 2, same pattern, no rule. 5. Morning, "Du hast *überlebt." 6. A cold, everyday last message that terrifies at once. 7. end1 "Wie oft bist du gestorben?" then end2: a creepy call to follow for the next night (x.cta = short uppercase line). Never say "morgen".
+2. An ally or an app gives ONE fair clue. 3. Choice 1: wrong option first -> short cold sentence spoken by the app/monster linked to the story -> "*Du *bist *tot." -> explanation -> "Regel Nummer eins: ..." -> "Wir *spulen *zurück." -> right option. 4. Choice 2, same pattern, no rule. 5. Morning, "Du hast *überlebt." 6. A cold, everyday last message that terrifies at once. 7. end1 "Wie oft bist du gestorben?" then end2: a creepy call to follow the channel (x.cta = short uppercase line). Never say "morgen", never announce a sequel or a "next part".
 The right answer must always be deducible. No empty pauses (gap <= 0.35). The monster stays calm until the death. No blood, no gore, nothing sexual, no suicide, no real persons or brands, no harm to children shown.
 
-## Saga
-From night 5 the thread is "Der Andere": see stories/SAGA.md. Each episode works alone, solves the danger of the night, leaves ONE question open and plants one clue. Every other episode may be a standalone horror of the genre that also plants a saga clue.
+## Every video stands alone (obligatory, from Nacht 17)
+NO saga, NO common thread. Each video is a complete, independent story: its own hero situation, its own danger, solved by the end. Never refer to an earlier night, never reuse "Der Andere", the double, the replaced face/voice/badge or any recurring mystery, never leave an open question or a cliffhanger, never plant clues for later. "Nacht N" is only the episode number. The last message chills, but it belongs to THIS story only.
 
 ## Subjects: what works in this genre
 Everyday situations that go wrong at night: a delivery, a children's game, an app or official alert, public transport, a ride, cameras, a holiday rental, a phone assistant, a door, a neighbour, an unknown tag. Use this kind of premise, but the plot, characters, monster, clue, choices, deaths, rules, dialogue and ending must be our own. Never translate, paraphrase or retell an existing creator's video. Never repeat a subject, rule or ending already in stories/done or stories/queue.
