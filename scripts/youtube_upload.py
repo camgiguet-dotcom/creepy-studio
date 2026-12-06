@@ -1,12 +1,12 @@
 """Met une Nacht finie en ligne sur YouTube (Short), programmée le soir à une heure de pointe allemande.
 python scripts/youtube_upload.py out/NOM.mp4 out/NOM.txt STORY.json     secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 python scripts/youtube_upload.py --check                                vérifie juste l'accès
-Créneaux (heure de Berlin) : 3 vidéos/jour -> 18:00, 20:30, 22:30. Chaque vidéo prend le premier créneau libre
+Créneaux (heure de Berlin) : 2 vidéos/jour -> 18:00, 21:00 (même compte Google que les autres chaînes : pas plus de 2 par jour). Chaque vidéo prend le premier créneau libre
 APRÈS la dernière vidéo déjà programmée sur la chaîne (file d'attente continue, jamais 2 sur le même créneau).
 YT_AT=now : publie tout de suite."""
 import datetime as dt,json,os,sys,time,urllib.parse,urllib.request
 from zoneinfo import ZoneInfo
-SLOTS=[(18,0),(20,30),(22,30)]
+SLOTS=[(18,0),(21,0)]
 def http(m,u,data=None,h=None,tries=5):
     for i in range(tries):
         try:
