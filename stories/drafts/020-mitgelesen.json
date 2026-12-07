@@ -9,10 +9,11 @@
   [
    "N",
    "Es ist *2:47{zwei Uhr siebenundvierzig} nachts. Dein Handy *vibriert.",
-   "chat",
+   "lockscreen",
    {
     "who": "Jonas ❤️",
-    "n": 0,
+    "avatar": "#7a4b5c",
+    "msg": "Bist du wach? Ich bin unten.",
     "fx": "vib",
     "place": "SCHLAFZIMMER"
    }
@@ -20,10 +21,10 @@
   [
    "V",
    "Bist du wach? Ich bin *unten.",
-   "chat",
+   "phone",
    {
     "who": "Jonas ❤️",
-    "n": 2,
+    "avatar": "#7a4b5c",
     "msg": "Bist du wach?|Ich bin unten.",
     "fx": "ding"
    }
@@ -31,7 +32,7 @@
   [
    "N",
    "Aber Jonas liegt *neben dir. Er *schläft.",
-   "bed",
+   "bedTop",
    {
     "fx": "hit"
    }
@@ -39,19 +40,21 @@
   [
    "N",
    "Du schreibst zurück: Wer *ist das?",
-   "face",
+   "phone",
    {
-    "light": "#9fc4ff",
-    "scared": 1
+    "who": "Jonas ❤️",
+    "avatar": "#7a4b5c",
+    "msg": "Wer ist das?",
+    "me": 1
    }
   ],
   [
    "V",
    "Komm runter. *Leise. Weck ihn nicht.",
-   "chat",
+   "phone",
    {
     "who": "Jonas ❤️",
-    "n": 2,
+    "avatar": "#7a4b5c",
     "msg": "Komm runter. Leise.|Weck ihn nicht.",
     "fx": "ding"
    }
@@ -59,29 +62,28 @@
   [
    "N",
    "Unten im Flur geht das *Licht an.",
-   "laptop",
+   "stairsDown",
    {
-    "fx": "lamp",
-    "who": 0,
-    "place": "WOHNZIMMER"
+    "empty": 1,
+    "fx": "lamp"
    }
   ],
   [
    "N",
    "Du *rüttelst an Jonas. Er wacht *nicht auf.",
-   "bed",
+   "bedTop",
    {
     "fx": "breath",
-    "place": "SCHLAFZIMMER"
+    "vib": 1
    }
   ],
   [
    "V",
    "Er schläft *tief. Keine *Sorge.",
-   "chat",
+   "phone",
    {
     "who": "Jonas ❤️",
-    "n": 2,
+    "avatar": "#7a4b5c",
     "msg": "Er schläft tief.|Keine Sorge.",
     "fx": "ding"
    }
@@ -89,22 +91,28 @@
   [
    "N",
    "Du rufst die *Polizei. Du *flüsterst deine Adresse.",
-   "cop",
-   {}
+   "call",
+   {
+    "who": "110",
+    "whisper": 1
+   }
   ],
   [
    "N",
    "Sie brauchen *zwölf Minuten.",
-   "cop",
-   {}
+   "call",
+   {
+    "who": "110",
+    "status": "Streife unterwegs · 12 Min."
+   }
   ],
   [
    "V",
    "Warum *flüsterst du? Ich *höre dich doch.",
-   "chat",
+   "phone",
    {
     "who": "Jonas ❤️",
-    "n": 2,
+    "avatar": "#7a4b5c",
     "msg": "Warum flüsterst du?|Ich höre dich doch.",
     "fx": "ding"
    }
@@ -112,7 +120,7 @@
   [
    "N",
    "Die Treppe *knarrt. Stufe für Stufe.",
-   "shadow",
+   "stairsDown",
    {
     "fx": "creak"
    }
@@ -120,7 +128,7 @@
   [
    "N",
    "Dann *Stille. Direkt vor deiner *Tür.",
-   "doorShadow",
+   "doorGap",
    {
     "fx": "breath"
    }
@@ -128,79 +136,86 @@
   [
    "N",
    "Woher *weiß er, was du tust?",
-   "face",
+   "profile",
    {
-    "light": "#9fc4ff",
     "scared": 1
    }
   ],
   [
    "N",
    "Du öffnest Jonas' *Chat-Info.",
-   "chat",
+   "phone",
    {
-    "who": "Verknüpfte Geräte",
-    "n": 0,
+    "who": "Jonas ❤️",
+    "avatar": "#7a4b5c",
+    "info": [
+     "📱 Handy · Schlafzimmer"
+    ],
     "fx": "vib"
    }
   ],
   [
    "R",
    "Aktiv auf: *Laptop. Wohnzimmer.",
-   "chat",
+   "phone",
    {
-    "who": "Verknüpfte Geräte",
-    "n": 2,
-    "msg": "Aktiv auf: Laptop|Wohnzimmer",
+    "who": "Jonas ❤️",
+    "avatar": "#7a4b5c",
+    "info": [
+     "📱 Handy · Schlafzimmer",
+     "💻 Laptop · Wohnzimmer · aktiv"
+    ],
     "fx": "ding"
    }
   ],
   [
    "N",
    "*Dein Laptop. Unten. Wo das Licht *brennt.",
-   "laptop",
+   "living",
    {
-    "who": 0,
     "place": "WOHNZIMMER"
    }
   ],
   [
    "N",
    "Er hat nie Jonas' Handy gehabt. Er sitzt an *deinem Tisch.",
-   "laptop",
+   "living",
    {
-    "fx": "hit",
-    "who": 1
+    "who": 1,
+    "fx": "hit"
    }
   ],
   [
    "R",
    "Verknüpft seit: *einundzwanzig Tagen.",
-   "chat",
+   "phone",
    {
-    "who": "Verknüpfte Geräte",
-    "n": 2,
-    "msg": "Verknüpft seit:|21 Tagen",
-    "fx": "hit"
+    "who": "Jonas ❤️",
+    "avatar": "#7a4b5c",
+    "info": [
+     "📱 Handy · Schlafzimmer",
+     "💻 Laptop · Wohnzimmer · aktiv"
+    ],
+    "since": "Verknüpft seit 21 Tagen",
+    "fx": "hit",
+    "place": "SCHLAFZIMMER"
    }
   ],
   [
    "N",
    "Er liest *alles mit. Seit *drei Wochen.",
-   "face",
+   "profile",
    {
-    "light": "#9fc4ff",
-    "scared": 1,
-    "place": "SCHLAFZIMMER"
+    "scared": 1
    }
   ],
   [
    "V",
    "Ich weiß, wo du *arbeitest. Ich weiß, wann du *allein bist.",
-   "chat",
+   "phone",
    {
     "who": "Jonas ❤️",
-    "n": 2,
+    "avatar": "#7a4b5c",
     "msg": "Ich weiß, wo du arbeitest.|Und wann du allein bist.",
     "fx": "ding"
    }

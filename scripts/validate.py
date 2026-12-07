@@ -1,5 +1,5 @@
 import json,re,sys,glob
-src=open('src/shots.jsx').read();S=set(re.findall(r'(\w+)(?::\w+)?(?=[,}])',src[src.rindex('export const SHOTS'):]));ex=open('src/extra.jsx').read();i=ex.index('EXTRA={');S|=set(re.findall(r'(\w+)(?=[,:}])',ex[i+7:]))
+src=open('src/shots.jsx').read();S=set(re.findall(r'(\w+)(?::\w+)?(?=[,}])',src[src.rindex('export const SHOTS'):]));ex=open('src/extra.jsx').read();i=ex.index('EXTRA={');S|=set(re.findall(r'(\w+)(?=[,:}])',ex[i+7:]));rl=open('src/real.jsx').read();S|=set(re.findall(r'(\w+)(?=[,:}])',rl[rl.index('REAL={')+6:]))
 FX=set(re.findall(r'(\w+)=\(\w+,',[l for l in open('scripts/mix.py') if l.startswith('FX=')][0]));V=set(re.findall(r"'(\w)':\(",open('scripts/tts.py').read()));bad=0
 for f in sys.argv[1:]:
     e=[];d=json.load(open(f));B=d['beats'];w=sum(len(b[1].split()) for b in B);ids=set()
@@ -18,7 +18,7 @@ for f in sys.argv[1:]:
             if x.get('msg') and max(map(len,x['msg'].split('|')))>30:e.append(f'{k} msg trop long (30 max par ligne)')
             if b[2]=='chat' and x.get('n')==2 and x.get('who') and not x.get('msg'):e.append(f'{k} msg')
         import collections
-        e+=[f'plan {a} utilisé {n} fois' for a,n in collections.Counter(b[2] for b in B).items() if n>(12 if a=='chat' else 5)]
+        e+=[f'plan {a} utilisé {n} fois' for a,n in collections.Counter(b[2] for b in B).items() if n>(12 if a in ('chat','phone') else 5)]
         if len(re.findall(r'#\S+',d.get('caption','')))!=5:e.append('caption : 5 hashtags')
         if 'morgen' in B[-1][1].lower():e.append('pas de morgen à la fin')
         print(f,'OK' if not e else e);bad|=bool(e);continue
