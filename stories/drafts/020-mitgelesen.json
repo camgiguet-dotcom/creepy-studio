@@ -9,136 +9,259 @@
   [
    "N",
    "Es ist *2:47{zwei Uhr siebenundvierzig} nachts. Dein Handy *vibriert.",
-   "lockscreen",
+   "bed2",
    {
-    "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
-    "msg": "Bist du wach? Ich bin unten.",
+    "sleep": 1,
+    "phone": 1,
+    "vib": 1,
     "fx": "vib",
-    "place": "SCHLAFZIMMER"
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Jonas",
+       "n": 0
+      }
+     ]
+    ]
    }
   ],
   [
    "V",
    "Bist du wach? Ich bin *unten.",
-   "phone",
+   "chat",
    {
-    "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
+    "who": "Jonas",
+    "n": 2,
     "msg": "Bist du wach?|Ich bin unten.",
-    "fx": "ding"
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ]
+    ]
    }
   ],
   [
    "N",
    "Aber Jonas liegt *neben dir. Er *schläft.",
-   "bedTop",
+   "bed2",
    {
-    "fx": "hit"
+    "up": 1,
+    "scared": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "sleeper",
+      {}
+     ]
+    ]
    }
   ],
   [
    "N",
    "Du schreibst zurück: Wer *ist das?",
-   "phone",
+   "face",
    {
-    "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
-    "msg": "Wer ist das?",
-    "me": 1
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Jonas",
+       "n": 2,
+       "msg": "Wer ist das?"
+      }
+     ]
+    ]
    }
   ],
   [
    "V",
    "Komm runter. *Leise. Weck ihn nicht.",
-   "phone",
+   "chat",
    {
-    "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
+    "who": "Jonas",
+    "n": 2,
     "msg": "Komm runter. Leise.|Weck ihn nicht.",
-    "fx": "ding"
+    "fx": "ding",
+    "cuts": [
+     [
+      "sleeper",
+      {}
+     ]
+    ]
    }
   ],
   [
    "N",
    "Unten im Flur geht das *Licht an.",
-   "stairsDown",
+   "shadow",
    {
     "empty": 1,
-    "fx": "lamp"
+    "fx": "lamp",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
    }
   ],
   [
    "N",
    "Du *rüttelst an Jonas. Er wacht *nicht auf.",
-   "bedTop",
+   "bed2",
    {
+    "shake": 1,
     "fx": "breath",
-    "vib": 1
+    "cuts": [
+     [
+      "sleeper",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
    }
   ],
   [
    "V",
    "Er schläft *tief. Keine *Sorge.",
-   "phone",
+   "chat",
    {
-    "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
+    "who": "Jonas",
+    "n": 2,
     "msg": "Er schläft tief.|Keine Sorge.",
-    "fx": "ding"
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
    }
   ],
   [
    "N",
    "Du rufst die *Polizei. Du *flüsterst deine Adresse.",
-   "call",
+   "cop",
    {
-    "who": "110",
-    "whisper": 1
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
    }
   ],
   [
    "N",
    "Sie brauchen *zwölf Minuten.",
-   "call",
+   "cop",
    {
-    "who": "110",
-    "status": "Streife unterwegs · 12 Min."
+    "cuts": [
+     [
+      "heart",
+      {}
+     ]
+    ]
    }
   ],
   [
    "V",
    "Warum *flüsterst du? Ich *höre dich doch.",
-   "phone",
+   "chat",
    {
-    "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
+    "who": "Jonas",
+    "n": 2,
     "msg": "Warum flüsterst du?|Ich höre dich doch.",
-    "fx": "ding"
+    "fx": "ding",
+    "cuts": [
+     [
+      "mute",
+      {}
+     ]
+    ]
    }
   ],
   [
    "N",
    "Die Treppe *knarrt. Stufe für Stufe.",
-   "stairsDown",
+   "shadow",
    {
-    "fx": "creak"
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
    }
   ],
   [
    "N",
    "Dann *Stille. Direkt vor deiner *Tür.",
-   "doorGap",
+   "feet4",
    {
-    "fx": "breath"
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
    }
   ],
   [
    "N",
    "Woher *weiß er, was du tust?",
-   "profile",
+   "face",
    {
-    "scared": 1
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Jonas",
+       "n": 2,
+       "msg": "Warum flüsterst du?|Ich höre dich doch."
+      }
+     ]
+    ]
    }
   ],
   [
@@ -147,11 +270,18 @@
    "phone",
    {
     "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
     "info": [
      "📱 Handy · Schlafzimmer"
     ],
-    "fx": "vib"
+    "fx": "vib",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ]
+    ]
    }
   ],
   [
@@ -160,7 +290,6 @@
    "phone",
    {
     "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
     "info": [
      "📱 Handy · Schlafzimmer",
      "💻 Laptop · Wohnzimmer · aktiv"
@@ -171,18 +300,41 @@
   [
    "N",
    "*Dein Laptop. Unten. Wo das Licht *brennt.",
-   "living",
+   "laptop",
    {
-    "place": "WOHNZIMMER"
+    "place": "WOHNZIMMER",
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
    }
   ],
   [
    "N",
    "Er hat nie Jonas' Handy gehabt. Er sitzt an *deinem Tisch.",
-   "living",
+   "laptop",
    {
     "who": 1,
-    "fx": "hit"
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "laptop",
+      {
+       "who": 1
+      }
+     ]
+    ]
    }
   ],
   [
@@ -191,7 +343,6 @@
    "phone",
    {
     "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
     "info": [
      "📱 Handy · Schlafzimmer",
      "💻 Laptop · Wohnzimmer · aktiv"
@@ -204,20 +355,40 @@
   [
    "N",
    "Er liest *alles mit. Seit *drei Wochen.",
-   "profile",
+   "face",
    {
-    "scared": 1
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "sleeper",
+      {}
+     ]
+    ]
    }
   ],
   [
    "V",
    "Ich weiß, wo du *arbeitest. Ich weiß, wann du *allein bist.",
-   "phone",
+   "chat",
    {
-    "who": "Jonas ❤️",
-    "avatar": "#7a4b5c",
+    "who": "Jonas",
+    "n": 2,
     "msg": "Ich weiß, wo du arbeitest.|Und wann du allein bist.",
-    "fx": "ding"
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
    }
   ],
   [

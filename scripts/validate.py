@@ -17,6 +17,9 @@ for f in sys.argv[1:]:
             if x.get('gap',0)>.35:e.append(f'{k} silence trop long')
             if x.get('msg') and max(map(len,x['msg'].split('|')))>30:e.append(f'{k} msg trop long (30 max par ligne)')
             if b[2]=='chat' and x.get('n')==2 and x.get('who') and not x.get('msg'):e.append(f'{k} msg')
+            if len(b[1].split())>=6 and b[2]!='end2' and not x.get('cuts'):e.append(f'{k} beat long sans cuts (1 image max par seconde)')
+            for c in x.get('cuts',[]):
+                if c[0] not in S:e.append(f'{k} cut plan {c[0]}')
         import collections
         e+=[f'plan {a} utilisé {n} fois' for a,n in collections.Counter(b[2] for b in B).items() if n>(12 if a in ('chat','phone') else 5)]
         if len(re.findall(r'#\S+',d.get('caption','')))!=5:e.append('caption : 5 hashtags')
