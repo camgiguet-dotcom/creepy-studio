@@ -73,4 +73,6 @@ jobs:
           git config merge.directoryRenames false; git config user.name render-bot; git config user.email render-bot@users.noreply.github.com
           git pull -q --rebase origin main; mkdir -p stories/done; git mv "$S" stories/done/; git commit -q -m "Vidéo fabriquée"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
-          if ls stories/queue/*.json >/dev/null 2>&1; then gh workflow run render.yml --ref main; fi
+          if ls stories/queue/*.json >/dev/null 2>&1; then gh workflow run render.yml --ref main
+          elif [ -z "$(gh run list -w instagram.yml -L 5 --json status -q '.[]|select(.status!="completed")|.status')" ]; then  # 1 seule chaîne de Reels par jour
+            gh workflow run instagram.yml --ref main -f at=18:00 -f suite="20:30 22:30"; fi
