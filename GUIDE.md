@@ -15,19 +15,11 @@ Model: stories/drafts/020-mitgelesen.json (read it completely before writing). S
 - Never name real brands or apps ("Messenger", "Chat", not a brand). No blood, no gore, nothing sexual, no suicide, no harm to children shown, no real persons.
 - Each video is a complete, independent story. No link between videos.
 
-## Shots for FORMAT 2 (src/real.jsx) — use THESE, not the old cartoon shots
-- lockscreen: phone lock screen with a notification. {who, avatar, msg (one line)}. Use for the very first beat.
-- phone: realistic messenger. {who, avatar, msg "line|line" (max 30 chars/line), me:1 = message sent by you (green, right), n:0 = "schreibt …" typing, info:[rows] = linked devices screen (a row containing "aktiv" turns red), since: red line under info}. Earlier messages of the same contact stay visible above automatically.
-- call: phone call screen. {who ("110"), status, whisper:1}.
-- bedTop: bed seen from above, you + partner asleep, your phone lit. {dark:1 phone off, empty:1 partner side empty, vib:1 shake}.
-- profile: your face in profile lit by the phone. {scared:1}.
-- stairsDown: stairs seen from the top, light below. {empty:1 = no shadow; default a human shadow climbs}.
-- doorGap: closed bedroom door, light under it, shadows of two feet appear. {handle:1 the handle moves}.
-- living: dark living room, laptop glowing. {who:1 hooded silhouette at the laptop, lamp:1 a light goes on}.
-- peephole: fish-eye view through the door viewer, a silhouette outside. {who:0 nobody}.
-- street: window at night, streetlamp, small silhouette outside. {who:0, car:1}.
-- black: black frame (cut).
-The clock HUD is hidden automatically on phone/lockscreen/call (the phone shows the time). Every scene must be coherent with the text (who is where, which room). If a scene you need does not exist, add it in src/extra.jsx in the same style (dark, light sources, silhouettes without faces, subjects above y=1250).
+## Pictures for FORMAT 2 (Camille, 2026-12-07): our hero characters, fast cuts
+- Keep the hero and the characters of the old shots (black head, turquoise jacket). The hero must be SEEN often (face, bed2, hall, mute...).
+- ONE IMAGE PER SECOND MAXIMUM: every beat of 6 words or more needs "cuts": [[shot,{options}],...]. The beat is split in equal parts: first the beat's own shot, then each cut. Alternate: what is said / the hero's reaction (face scared) / the threat. Example: ["N","Aber Jonas liegt neben dir. Er schläft.","bed2",{"up":1,"scared":1,"cuts":[["sleeper",{}]]}].
+- Useful shots: bed2 (couple in bed: sleep:1 both asleep, phone:1 + vib:1 phone on the nightstand, up:1 hero sits up with phone, shake:1 hero shakes the partner, empty:1 partner gone), sleeper (partner asleep close-up), chat (message on the phone: who, n:0 typing / n:2 + msg), face (hero; light "#9fc4ff" = lit by the phone, scared:1), mute, heart, cop, shadow (silhouette on stairs; empty:1 = only the light below), feet4 (light under the door, feet), doorShadow, laptop (who:1 silhouette at the laptop), desk, hall, kitchen, sofa, peep, cam, knock, sw, toes, morning, phone (only for screens like info:[linked devices] / since).
+- Every picture must match the text and stay coherent (who is where). Never the monster shots (nanny, stairs, grin, intruder, hornhall, behind, manq): the threat is a human silhouette.
 
 ## Voices
 N narrator; V = male message voice (Christoph), K/O female message voices, R = device/system notices (German). Do NOT use C (English voice mispronounces German).
