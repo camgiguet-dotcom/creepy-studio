@@ -3,6 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       story: {description: "Nom dans stories/queue (vide = la première)", default: ""}
+      test: {description: "Essai : lit stories/drafts, Drive seulement (pas de YouTube/Instagram)", type: boolean, default: false}
   push:
     branches: [main]
     paths: ['stories/queue/**']
@@ -16,13 +17,13 @@ jobs:
   video:
     runs-on: ubuntu-24.04
     timeout-minutes: 120
-    env: {FF: ffmpeg, GH_TOKEN: "${{ github.token }}", IN: "${{ inputs.story }}", RCLONE_CONF: "${{ secrets.RCLONE_CONF }}"}
+    env: {FF: ffmpeg, GH_TOKEN: "${{ github.token }}", IN: "${{ inputs.story }}", TEST: "${{ inputs.test }}", RCLONE_CONF: "${{ secrets.RCLONE_CONF }}"}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
       - id: q
         run: |
-          if [ -n "$IN" ]; then S="stories/queue/$IN.json"; else S=$(ls stories/queue/*.json 2>/dev/null | head -1 || true); fi
+          if [ "$TEST" = "true" ]; then S="stories/drafts/$IN.json"; elif [ -n "$IN" ]; then S="stories/queue/$IN.json"; else S=$(ls stories/queue/*.json 2>/dev/null | head -1 || true); fi
           if [ -n "$S" ] && [ ! -f "$S" ]; then echo "introuvable: $S"; exit 1; fi
           echo "S=$S" >> "$GITHUB_ENV"; echo "N=$(basename "$S" .json)" >> "$GITHUB_ENV"; echo "story=$S" >> "$GITHUB_OUTPUT"
       - if: steps.q.outputs.story != ''
@@ -51,23 +52,23 @@ jobs:
         name: Contrôle et publication
         run: |
           ffprobe -v error -show_entries format=duration -show_entries stream=codec_name,width,height -of csv "out/$N.mp4"
-          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$N.mp4"); python -c "import sys;d=float(sys.argv[1]);assert 60<d<100,d" "$D"
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$N.mp4"); python -c "import sys;d=float(sys.argv[1]);assert 45<d<100,d" "$D"
           ffmpeg -v error -y -i "out/$N.mp4" -vf "fps=1,scale=130:-2,tile=14x7" -frames:v 1 -update 1 "out/$N-planche.jpg"
           python -c "import json,os;d=json.load(open(os.environ['S']));open('out/'+os.environ['N']+'.txt','w').write(d.get('caption') or d['title'])"
           if [ -n "$RCLONE_CONF" ]; then
             curl -sL https://downloads.rclone.org/rclone-current-linux-amd64.zip -o rc.zip && unzip -q rc.zip && R=$(ls -d rclone-*-linux-amd64)/rclone
-            printf '%s\n' "$RCLONE_CONF" > rc.conf
+            printf '%s\n' "$RCLONE_CONF" > rc.conf; PRE=""; [ "$TEST" = "true" ] && PRE="ESSAI - "
             T=$(python -c "import json,os;print('Nacht %02d - %s'%(json.load(open(os.environ['S']))['night'],os.environ['N'][4:]))")
-            for i in 1 2 3; do $R --config rc.conf copyto "out/$N.mp4" "gperso:Vidéos horreur/$T.mp4" -q && $R --config rc.conf copyto "out/$N.txt" "gperso:Vidéos horreur/$T.txt" -q && echo "Drive OK" && break; sleep 20; done
+            for i in 1 2 3; do $R --config rc.conf copyto "out/$N.mp4" "gperso:Vidéos horreur/$PRE$T.mp4" -q && $R --config rc.conf copyto "out/$N.txt" "gperso:Vidéos horreur/$PRE$T.txt" -q && echo "Drive OK" && break; sleep 20; done
             rm -f rc.conf
           fi
           gh release create "video-$N-$(date -u +%Y%m%d-%H%M)" "out/$N.mp4" "out/$N.txt" "out/$N-planche.jpg" --title "$N" --notes "Vidéo prête à poster."
-      - if: steps.q.outputs.story != ''
+      - if: steps.q.outputs.story != '' && inputs.test != true
         name: Mettre en ligne sur YouTube
         continue-on-error: true
         env: {YT_CLIENT_ID: "${{ secrets.YT_CLIENT_ID }}", YT_CLIENT_SECRET: "${{ secrets.YT_CLIENT_SECRET }}", YT_REFRESH_TOKEN: "${{ secrets.YT_REFRESH_TOKEN }}"}
         run: if [ -n "$YT_REFRESH_TOKEN" ]; then python scripts/youtube_upload.py "out/$N.mp4" "out/$N.txt" "$S"; else echo "YouTube pas encore branché"; fi
-      - if: steps.q.outputs.story != ''
+      - if: steps.q.outputs.story != '' && inputs.test != true
         name: Retirer de la file et lancer la suivante
         run: |
           git config merge.directoryRenames false; git config user.name render-bot; git config user.email render-bot@users.noreply.github.com

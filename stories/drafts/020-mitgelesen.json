@@ -1,0 +1,218 @@
+{
+ "night": 20,
+ "title": "Mitgelesen",
+ "format": "linear",
+ "clock": "02:47:03",
+ "rate": "+6%",
+ "caption": "Nacht 20: Dein Freund schreibt dir, er ist unten. Aber er liegt neben dir. 📱 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:47{zwei Uhr siebenundvierzig} nachts. Dein Handy *vibriert.",
+   "chat",
+   {
+    "who": "Jonas ❤️",
+    "n": 0,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER"
+   }
+  ],
+  [
+   "V",
+   "Bist du wach? Ich bin *unten.",
+   "chat",
+   {
+    "who": "Jonas ❤️",
+    "n": 2,
+    "msg": "Bist du wach?|Ich bin unten.",
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Aber Jonas liegt *neben dir. Er *schläft.",
+   "bed",
+   {
+    "fx": "hit"
+   }
+  ],
+  [
+   "N",
+   "Du schreibst zurück: Wer *ist das?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1
+   }
+  ],
+  [
+   "V",
+   "Komm runter. *Leise. Weck ihn nicht.",
+   "chat",
+   {
+    "who": "Jonas ❤️",
+    "n": 2,
+    "msg": "Komm runter. Leise.|Weck ihn nicht.",
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Unten im Flur geht das *Licht an.",
+   "laptop",
+   {
+    "fx": "lamp",
+    "who": 0,
+    "place": "WOHNZIMMER"
+   }
+  ],
+  [
+   "N",
+   "Du *rüttelst an Jonas. Er wacht *nicht auf.",
+   "bed",
+   {
+    "fx": "breath",
+    "place": "SCHLAFZIMMER"
+   }
+  ],
+  [
+   "V",
+   "Er schläft *tief. Keine *Sorge.",
+   "chat",
+   {
+    "who": "Jonas ❤️",
+    "n": 2,
+    "msg": "Er schläft tief.|Keine Sorge.",
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Du *flüsterst deine Adresse.",
+   "cop",
+   {}
+  ],
+  [
+   "N",
+   "Sie brauchen *zwölf Minuten.",
+   "cop",
+   {}
+  ],
+  [
+   "V",
+   "Warum *flüsterst du? Ich *höre dich doch.",
+   "chat",
+   {
+    "who": "Jonas ❤️",
+    "n": 2,
+    "msg": "Warum flüsterst du?|Ich höre dich doch.",
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Die Treppe *knarrt. Stufe für Stufe.",
+   "shadow",
+   {
+    "fx": "creak"
+   }
+  ],
+  [
+   "N",
+   "Dann *Stille. Direkt vor deiner *Tür.",
+   "doorShadow",
+   {
+    "fx": "breath"
+   }
+  ],
+  [
+   "N",
+   "Woher *weiß er, was du tust?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1
+   }
+  ],
+  [
+   "N",
+   "Du öffnest Jonas' *Chat-Info.",
+   "chat",
+   {
+    "who": "Verknüpfte Geräte",
+    "n": 0,
+    "fx": "vib"
+   }
+  ],
+  [
+   "R",
+   "Aktiv auf: *Laptop. Wohnzimmer.",
+   "chat",
+   {
+    "who": "Verknüpfte Geräte",
+    "n": 2,
+    "msg": "Aktiv auf: Laptop|Wohnzimmer",
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "*Dein Laptop. Unten. Wo das Licht *brennt.",
+   "laptop",
+   {
+    "who": 0,
+    "place": "WOHNZIMMER"
+   }
+  ],
+  [
+   "N",
+   "Er hat nie Jonas' Handy gehabt. Er sitzt an *deinem Tisch.",
+   "laptop",
+   {
+    "fx": "hit",
+    "who": 1
+   }
+  ],
+  [
+   "R",
+   "Verknüpft seit: *einundzwanzig Tagen.",
+   "chat",
+   {
+    "who": "Verknüpfte Geräte",
+    "n": 2,
+    "msg": "Verknüpft seit:|21 Tagen",
+    "fx": "hit"
+   }
+  ],
+  [
+   "N",
+   "Er liest *alles mit. Seit *drei Wochen.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "place": "SCHLAFZIMMER"
+   }
+  ],
+  [
+   "V",
+   "Ich weiß, wo du *arbeitest. Ich weiß, wann du *allein bist.",
+   "chat",
+   {
+    "who": "Jonas ❤️",
+    "n": 2,
+    "msg": "Ich weiß, wo du arbeitest.|Und wann du allein bist.",
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Hättest du es gemerkt? Folge mir für Nacht einundzwanzig.",
+   "end2",
+   {
+    "cta": "PRÜF DEINE GERÄTE",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

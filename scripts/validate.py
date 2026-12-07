@@ -3,6 +3,25 @@ src=open('src/shots.jsx').read();S=set(re.findall(r'(\w+)(?::\w+)?(?=[,}])',src[
 FX=set(re.findall(r'(\w+)=\(\w+,',[l for l in open('scripts/mix.py') if l.startswith('FX=')][0]));V=set(re.findall(r"'(\w)':\(",open('scripts/tts.py').read()));bad=0
 for f in sys.argv[1:]:
     e=[];d=json.load(open(f));B=d['beats'];w=sum(len(b[1].split()) for b in B);ids=set()
+    if d.get('format')=='linear':  # format réaliste sans choix (Camille, 2026-12-07)
+        if not 135<=w<=165:e.append(f'{w} mots (135-165)')
+        if not re.search(r'\{.+\}',B[0][1]):e.append("1er beat : l'heure avec {prononciation}")
+        if not any((b[3] if len(b)>3 else {}).get('fx') in ('vib','ding','ring','hit') for b in B[:2]):e.append('danger dans les 2 premiers beats (notification)')
+        if B[-1][2]!='end2' or 'cta' not in (B[-1][3] if len(B[-1])>3 else {}):e.append('fin : end2 + cta')
+        for k,b in enumerate(B):
+            x=b[3] if len(b)>3 else {}
+            if b[2] in ('death','end1') or any(o in x for o in ('choice','chip','rule','rewind')):e.append(f'{k} pas de choix/mort/règle')
+            if b[0] not in V:e.append(f'{k} voix {b[0]}')
+            if b[2] not in S:e.append(f'{k} plan {b[2]}')
+            if x.get('fx') and x['fx'] not in FX:e.append(f"{k} fx {x['fx']}")
+            if x.get('gap',0)>.35:e.append(f'{k} silence trop long')
+            if x.get('msg') and max(map(len,x['msg'].split('|')))>30:e.append(f'{k} msg trop long (30 max par ligne)')
+            if b[2]=='chat' and x.get('n')==2 and x.get('who') and not x.get('msg'):e.append(f'{k} msg')
+        import collections
+        e+=[f'plan {a} utilisé {n} fois' for a,n in collections.Counter(b[2] for b in B).items() if n>(12 if a=='chat' else 5)]
+        if len(re.findall(r'#\S+',d.get('caption','')))!=5:e.append('caption : 5 hashtags')
+        if 'morgen' in B[-1][1].lower():e.append('pas de morgen à la fin')
+        print(f,'OK' if not e else e);bad|=bool(e);continue
     if not 195<=w<=240:e.append(f'{w} mots (195-240)')
     if not re.search(r'\{.+\}',B[0][1]):e.append("1er beat : l'heure avec {prononciation}")
     if d.get('deaths')!=sum(b[2]=='death' for b in B) or d['deaths']!=2:e.append('2 morts exactement')
