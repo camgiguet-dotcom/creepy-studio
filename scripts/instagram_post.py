@@ -1,6 +1,6 @@
 """Publie sur Instagram (@die.letzte.nacht) la prochaine Nacht pas encore postée (ordre des numéros), en Reel, API officielle de Meta.
 Secrets : IG_TOKEN (utilisateur système zodiac-publisher), IG_USER_ID ; GH_TOKEN pour lire les Releases.
-  python scripts/instagram_post.py                 -> publie la plus ancienne Nacht non publiée
+  python scripts/instagram_post.py                 -> publie la suivante des vidéos fabriquées aujourd'hui
   python scripts/instagram_post.py --at 20:30      -> attend cette heure (Berlin) puis publie
   python scripts/instagram_post.py --name 003-x    -> publie cette vidéo-là
   python scripts/instagram_post.py --check         -> vérifie l'accès
@@ -24,7 +24,12 @@ byname={}
 for r in sorted(rel,key=lambda r:r['createdAt']):
     if r['tagName'].startswith('video-') and r['name'] in valid:byname[r['name']]=r['tagName']   # garde la plus récente
 if '--name' in sys.argv:todo=[sys.argv[sys.argv.index('--name')+1]]
-else:todo=sorted(n for n in byname if n not in done)
+else:
+    b=ZoneInfo('Europe/Berlin');today=dt.datetime.now(b).date()
+    if today<dt.date(2026,12,8):todo=sorted(n for n in byname if n not in done)   # 07/12 : on finit Nacht 2-4
+    else:  # calé sur YouTube : seulement les vidéos fabriquées cette nuit (date de Berlin), dans l'ordre
+        made={r['name'] for r in rel if r['name'] in valid and dt.datetime.fromisoformat(r['createdAt'].replace('Z','+00:00')).astimezone(b).date()==today}
+        todo=sorted(n for n in made if n not in done)
 if '--at' in sys.argv:
     b=ZoneInfo('Europe/Berlin');h,mi=map(int,sys.argv[sys.argv.index('--at')+1].split(':'))
     t=dt.datetime.now(b).replace(hour=h,minute=mi,second=0,microsecond=0);w=(t-dt.datetime.now(b)).total_seconds()

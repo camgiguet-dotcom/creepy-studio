@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       names: {description: "ex. 002-babyphone 003-dreizehn-puppen", required: true}
-      quand: {description: "now = tout de suite, vide = prochains créneaux libres", required: false, default: ""}
+      quand: {description: "now = tout de suite", required: false, default: "now"}
 concurrency: {group: youtube, cancel-in-progress: false}
 jobs:
   publier:
@@ -19,6 +19,6 @@ jobs:
             T=$(gh release list -L 100 --json tagName -q '.[].tagName' | grep -- "-$N-" | head -1); echo "== $N ($T)"
             gh release download "$T" -p "$N.mp4" -p "$N.txt" -D out --clobber
             S=$(ls stories/done/$N.json stories/queue/$N.json 2>/dev/null | head -1)
-            YT_AFTER=$(cat out/yt_last.txt 2>/dev/null || true) python scripts/youtube_upload.py "out/$N.mp4" "out/$N.txt" "$S"
+            python scripts/youtube_upload.py "out/$N.mp4" "out/$N.txt" "$S"
             rm -f "out/$N.mp4"
           done
