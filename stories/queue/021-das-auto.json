@@ -1,0 +1,377 @@
+{
+ "night": 21,
+ "title": "Das Auto",
+ "format": "linear",
+ "clock": "03:12:08",
+ "rate": "+6%",
+ "caption": "Nacht 21: Dein Auto startet von allein. Unten im Dunkeln. 🚗 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *3:12{drei Uhr zwölf} nachts. Dein Handy *vibriert.",
+   "lockscreen",
+   {
+    "who": "Auto-App",
+    "msg": "Marcel hat dein Auto|entriegelt.",
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Marcel hat dein Auto *entriegelt.",
+   "street",
+   {
+    "car": 1,
+    "who": 0,
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Du kennst keinen *Marcel. Du hast nie einen *gekannt.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1,
+       "who": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gehst ans Fenster. Dein Auto steht *unten. Dunkel. *Leer.",
+   "street",
+   {
+    "car": 1,
+    "who": 0,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "street",
+      {
+       "car": 1,
+       "who": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Motor *gestartet.",
+   "lockscreen",
+   {
+    "who": "Auto-App",
+    "msg": "Motor gestartet.",
+    "fx": "ding"
+   }
+  ],
+  [
+   "R",
+   "Verriegelt. *Entriegelt. Verriegelt. *Entriegelt.",
+   "lockscreen",
+   {
+    "who": "Auto-App",
+    "msg": "Verriegelt. Entriegelt.|Verriegelt. Entriegelt.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1,
+       "who": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die *Hupe schreit. Dreimal. Im Haus macht niemand *Licht an.",
+   "street",
+   {
+    "car": 1,
+    "who": 0,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Scheinwerfer *gehen an. Sie leuchten direkt in dein *Fenster.",
+   "street",
+   {
+    "car": 1,
+    "who": 0,
+    "fx": "lamp",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "street",
+      {
+       "car": 1,
+       "who": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jetzt *sitzt jemand am Steuer.",
+   "street",
+   {
+    "car": 1,
+    "who": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Sie brauchen *zehn Minuten.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *zählst die Minuten. Der Motor *brummt unten.",
+   "heart",
+   {
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1,
+       "who": 1
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher *weiß er, welches Fenster deins ist?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1,
+       "who": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du öffnest die *Auto-App.",
+   "phone",
+   {
+    "who": "Auto-App",
+    "info": [
+     "🚗 Hauptnutzer · Marcel K."
+    ],
+    "fx": "vib",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Hauptnutzer: *Marcel K. Aktiv: *jetzt.",
+   "phone",
+   {
+    "who": "Auto-App",
+    "info": [
+     "🚗 Hauptnutzer · Marcel K. · aktiv",
+     "👤 Zweitnutzer · Du"
+    ],
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Der *Vorbesitzer. Er hat nie ein Konto *gelöscht. Und einen *Schlüssel behalten.",
+   "phone",
+   {
+    "who": "Auto-App",
+    "info": [
+     "🚗 Hauptnutzer · Marcel K. · aktiv",
+     "👤 Zweitnutzer · Du"
+    ],
+    "since": "Verknüpft seit 2 Monaten",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "street",
+      {
+       "car": 1,
+       "who": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er sieht jede *Fahrt. Dein Ziel *Zuhause. Deine *Adresse. Seit zwei Monaten.",
+   "phone",
+   {
+    "who": "Auto-App",
+    "info": [
+     "📍 Letztes Ziel · Zuhause",
+     "👤 Zweitnutzer · Du"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Und deine Nummer hat er vom *Kaufvertrag.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "lockscreen",
+      {
+       "who": "Marcel",
+       "msg": "Unbekannte Nummer"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schöne Wohnung. Dritter Stock. *Links.",
+   "chat",
+   {
+    "who": "Marcel",
+    "n": 2,
+    "msg": "Schöne Wohnung.|Dritter Stock. Links.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du es gemerkt? Folge mir für Nacht zweiundzwanzig.",
+   "end2",
+   {
+    "cta": "TRENN DEIN AUTO",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

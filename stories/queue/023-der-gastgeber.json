@@ -1,0 +1,325 @@
+{
+ "night": 23,
+ "title": "Der Gastgeber",
+ "format": "linear",
+ "clock": "01:58:41",
+ "rate": "+6%",
+ "caption": "Nacht 23: Dein Vermieter schreibt dir nachts. Er weiß, dass du im Bett liegst. 🏠 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *1:58{ein Uhr achtundfünfzig} nachts. Du machst das *Licht aus.",
+   "face",
+   {
+    "light": "#ffd08a",
+    "place": "FERIENWOHNUNG",
+    "cuts": [
+     [
+      "sw",
+      {
+       "on": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Sehr gut. Jetzt *schlaf. Ich komme wegen der *Heizung.",
+   "chat",
+   {
+    "who": "Herr Brandt",
+    "n": 2,
+    "msg": "Sehr gut. Jetzt schlaf.|Ich komme wegen der Heizung.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er schreibt *genau in der Sekunde, als es dunkel wird.",
+   "sw",
+   {
+    "on": 0,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du bist hier im *Urlaub. Die Heizung läuft *einwandfrei.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Herr Brandt",
+       "n": 2,
+       "msg": "Sehr gut. Jetzt schlaf.|Ich komme wegen der Heizung."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schreibst: Es ist *zwei Uhr nachts!",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Herr Brandt",
+       "n": 2,
+       "msg": "Es ist zwei Uhr nachts!",
+       "me": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bin *schon unten. Nicht *erschrecken.",
+   "chat",
+   {
+    "who": "Herr Brandt",
+    "n": 2,
+    "msg": "Ich bin schon unten.|Nicht erschrecken.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Flur *knarrt der Boden. Dann ein *Schlüssel im Schloss.",
+   "doorGap",
+   {
+    "handle": 1,
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du zitterst ja. Hab *keine Angst.",
+   "chat",
+   {
+    "who": "Herr Brandt",
+    "n": 2,
+    "msg": "Du zitterst ja.|Hab keine Angst.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du ziehst die Decke bis *zum Kinn. Dein Herz *rast.",
+   "heart",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Sie brauchen eine *Viertelstunde.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorGap",
+      {
+       "handle": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher *weiß er das? Du bist doch *allein im Dunkeln.",
+   "doorGap",
+   {
+    "handle": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du öffnest die *Netzwerk-App. Verbundene Geräte.",
+   "phone",
+   {
+    "who": "Netzwerk",
+    "info": [
+     "📱 Dein Handy"
+    ],
+    "fx": "vib",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Aktiv: *Rauchmelder. Schlafzimmer.",
+   "phone",
+   {
+    "who": "Netzwerk",
+    "info": [
+     "📱 Dein Handy",
+     "📷 Rauchmelder · Schlafzimmer · aktiv"
+    ],
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Ein *Rauchmelder mit WLAN. Mit *Kamera. Direkt über deinem Bett.",
+   "phone",
+   {
+    "who": "Netzwerk",
+    "info": [
+     "📱 Dein Handy",
+     "📷 Rauchmelder · Schlafzimmer · aktiv"
+    ],
+    "since": "Online seit deiner Ankunft",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "bedTop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er *sieht dich. Seit *drei Tagen. Jede Nacht.",
+   "laptop",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Gute Nacht. Ich *bleibe noch. Ich *schaue gern zu.",
+   "chat",
+   {
+    "who": "Herr Brandt",
+    "n": 2,
+    "msg": "Gute Nacht. Ich bleibe.|Ich schaue gern zu.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du es gemerkt? Folge mir für Nacht vierundzwanzig.",
+   "end2",
+   {
+    "cta": "PRÜF DEIN ZIMMER",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

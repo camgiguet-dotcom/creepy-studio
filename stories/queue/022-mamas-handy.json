@@ -1,0 +1,309 @@
+{
+ "night": 22,
+ "title": "Mamas Handy",
+ "format": "linear",
+ "clock": "02:41:19",
+ "rate": "+6%",
+ "caption": "Nacht 22: Mama klingelt nachts und steht vor deiner Tür. Dabei sitzt sie im Zug. 📞 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:41{zwei Uhr einundvierzig} nachts. Dein Handy *klingelt.",
+   "lockscreen",
+   {
+    "who": "Mama",
+    "msg": "Mama ruft an",
+    "fx": "ring",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Vorhin schrieb sie: Ich sitze im *Nachtzug nach Wien.",
+   "chat",
+   {
+    "who": "Mama",
+    "n": 2,
+    "msg": "Ich sitze im Nachtzug|nach Wien.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Schatz, ich stehe *unten. Mach bitte auf.",
+   "chat",
+   {
+    "who": "Mama",
+    "n": 2,
+    "msg": "Schatz, ich stehe unten.|Mach bitte auf.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schreibst zurück: Du bist doch im *Zug?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Mama",
+       "n": 2,
+       "msg": "Du bist doch im Zug?",
+       "me": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Der Zug *fiel aus. Ich bin *da. Schnell.",
+   "chat",
+   {
+    "who": "Mama",
+    "n": 2,
+    "msg": "Der Zug fiel aus.|Ich bin da. Schnell.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schleichst zur Tür. Durch den *Spion siehst du *niemanden.",
+   "peephole",
+   {
+    "who": 0,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Warum machst du nicht auf? Ich sehe *dein Licht.",
+   "chat",
+   {
+    "who": "Mama",
+    "n": 2,
+    "msg": "Warum machst du nicht auf?|Ich sehe dein Licht.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "peephole",
+      {
+       "who": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann *schiebt sich ein Mann ins Bild. Mit *Kapuze.",
+   "peephole",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Klinke *bewegt sich. Ganz langsam.",
+   "doorGap",
+   {
+    "handle": 1,
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Mach *auf, Schatz. Es ist *kalt.",
+   "doorGap",
+   {
+    "handle": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Handy klingelt. *Papa.",
+   "call",
+   {
+    "who": "Papa",
+    "fx": "ring"
+   }
+  ],
+  [
+   "V",
+   "Mach *nicht auf! Mamas Handy wurde im *Zug gestohlen!",
+   "call",
+   {
+    "who": "Papa",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Dieb stieg an *deinem Bahnhof aus. Deine Adresse stand in Mamas *Kontakten.",
+   "phone",
+   {
+    "who": "Mama",
+    "info": [
+     "📍 Kontakt · Tochter",
+     "🏠 Notiz · Wohnung 3. Stock"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hältst die Luft *an. Dein Herz schlägt *so laut. Mama hat *alles notiert.",
+   "heart",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorGap",
+      {
+       "handle": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Mama hat alles notiert. Der Schlüssel liegt *unter der Fußmatte.",
+   "chat",
+   {
+    "who": "Mama",
+    "n": 2,
+    "msg": "Mama hat alles notiert.|Der Schlüssel liegt unter|der Fußmatte.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorGap",
+      {
+       "handle": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du es gemerkt? Folge mir für Nacht dreiundzwanzig.",
+   "end2",
+   {
+    "cta": "SPERR DEIN HANDY",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
