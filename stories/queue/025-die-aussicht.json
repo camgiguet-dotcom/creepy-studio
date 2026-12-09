@@ -1,0 +1,360 @@
+{
+ "night": 25,
+ "title": "Die Aussicht",
+ "format": "linear",
+ "clock": "01:58:12",
+ "rate": "+6%",
+ "caption": "Nacht 25: Dein Match schreibt, welchen Vorhang du hast. Ihr habt euch nie getroffen. 📱 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *1:58{ein Uhr achtundfünfzig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schöner Vorhang. Das *Grüne mit den Blättern.",
+   "chat",
+   {
+    "who": "Tom",
+    "n": 2,
+    "msg": "Schöner Vorhang.|Das Grüne mit den Blättern.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Tom. Dein Match. Er kennt nur *deine Fotos. Auch vom Balkon.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Tom",
+       "n": 2,
+       "msg": "Schöner Vorhang.|Das Grüne mit den Blättern."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ihr habt euch nie gesehen. Er war nie in deinem *Zimmer.",
+   "profile",
+   {
+    "scared": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Licht im Flur ist an. Ich sehe *deinen Schatten.",
+   "chat",
+   {
+    "who": "Tom",
+    "n": 2,
+    "msg": "Dein Flurlicht ist an.|Ich sehe deinen Schatten.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du stehst auf. Du gehst *nicht zum Fenster.",
+   "hall",
+   {
+    "walk": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bin nicht weit. Dritter Stock. *Links.",
+   "chat",
+   {
+    "who": "Tom",
+    "n": 2,
+    "msg": "Dritter Stock. Links.|Ich bin nicht weit.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das ist deine *Wohnung. Dein Stockwerk.",
+   "hall",
+   {
+    "z": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unten fällt die *Haustür ins Schloss.",
+   "stairsDown",
+   {
+    "fx": "lock",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schritte. *Langsam. Stockwerk für Stockwerk.",
+   "shadow",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "stairsDown",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Sie brauchen zehn Minuten.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Zieh den Vorhang nicht zu. Ich *seh dich so gern.",
+   "chat",
+   {
+    "who": "Tom",
+    "n": 2,
+    "msg": "Zieh den Vorhang nicht zu.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es *klopft. Dreimal. An deiner Tür.",
+   "knock",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wie hat er dich *gefunden? Du hast ihm nie deine Adresse gegeben.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "profile",
+      {
+       "scared": 1
+      }
+     ],
+     [
+      "chat",
+      {
+       "who": "Tom",
+       "n": 2,
+       "msg": "Schöner Vorhang.|Das Grüne mit den Blättern."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein drittes Profilfoto. Dein Balkon. Dahinter: der *Kirchturm und das Schild vom Eckladen.",
+   "karte",
+   {
+    "s": 3,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er brauchte nur *eine Karte. Das Foto im Netz ist *öffentlich.",
+   "karte",
+   {
+    "s": 5,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Freitag ist mir zu spät. Mach *auf. Ich bin da.",
+   "chat",
+   {
+    "who": "Tom",
+    "n": 2,
+    "msg": "Freitag ist zu spät.|Mach auf. Ich bin da.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du es gemerkt? Folge mir für Nacht sechsundzwanzig.",
+   "end2",
+   {
+    "cta": "CHECK DEIN PROFILFOTO",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

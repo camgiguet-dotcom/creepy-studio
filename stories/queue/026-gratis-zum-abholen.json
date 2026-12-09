@@ -1,0 +1,360 @@
+{
+ "night": 26,
+ "title": "Gratis zum Abholen",
+ "format": "linear",
+ "clock": "03:05:20",
+ "rate": "+6%",
+ "caption": "Nacht 26: Fremde stehen nachts vor deiner Tür. Wegen einer Anzeige, die du nie geschrieben hast. 🚪 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *3:05{drei Uhr fünf} nachts. Es *klopft an deiner Tür.",
+   "doorGap",
+   {
+    "fx": "hit",
+    "place": "WOHNUNGSTÜR",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Hallo? Ich komme wegen dem *Sofa. Gratis, oder?",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Hallo? Wegen dem Sofa.|Es ist doch gratis?",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast kein Sofa *verschenkt.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "fx": "hit",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Unbekannt",
+       "n": 2,
+       "msg": "Hallo? Wegen dem Sofa.|Es ist doch gratis?"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaust durch den *Spion. Eine Frau. Mit einem *Seil.",
+   "peephole",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst durch die Tür: *Falsche Wohnung! Sie geht.",
+   "knock",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Handy *vibriert. Schon wieder.",
+   "lockscreen",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Wegen der Anzeige. Ab drei Uhr, *alles gratis?",
+   "chat",
+   {
+    "who": "Unbekannt 2",
+    "n": 2,
+    "msg": "Wegen der Anzeige.|Ab drei Uhr, alles gratis?",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Eine Anzeige. *Mit deiner Adresse. Mit deiner Nummer.",
+   "phone",
+   {
+    "who": "Anzeige",
+    "info": [
+     "Alles gratis · ab 3 Uhr",
+     "Klingel kaputt, bitte klopfen"
+    ],
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unten *quietscht die Haustür. Wieder Schritte.",
+   "stairsDown",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bin zu *dritt. Wir helfen beim Tragen.",
+   "chat",
+   {
+    "who": "Unbekannt 3",
+    "n": 2,
+    "msg": "Wir sind zu dritt.|Wir tragen alles raus.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es klopft. *Fester. Mehr als eine Hand.",
+   "knock",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Du flüsterst *deine Adresse.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Anzeige läuft seit *heute Abend. Sie wurde *hundertmal angesehen.",
+   "phone",
+   {
+    "who": "Anzeige",
+    "info": [
+     "Alles gratis · ab 3 Uhr",
+     "Klingel kaputt, bitte klopfen"
+    ],
+    "since": "100 Aufrufe",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wer macht so etwas? Du *liest den letzten Satz.",
+   "phone",
+   {
+    "who": "Anzeige",
+    "info": [
+     "Alles gratis · ab 3 Uhr",
+     "Besitzer ist verreist"
+    ],
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Besitzer ist verreist. *Tür offen lassen.",
+   "phone",
+   {
+    "who": "Anzeige",
+    "info": [
+     "Besitzer ist verreist.",
+     "Tür bleibt offen."
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jemand wollte, dass Fremde deine Wohnung *ausräumen. Weil er dachte: Du bist *nicht da.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du solltest *nicht da sein. Dann komme *ich selbst.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Du solltest nicht da sein.|Dann komme ich selbst.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du es gemerkt? Folge mir für Nacht siebenundzwanzig.",
+   "end2",
+   {
+    "cta": "SCHAU, WER DEINE ADRESSE KENNT",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "night": 24,
+ "title": "Das Album",
+ "format": "linear",
+ "clock": "02:31:07",
+ "rate": "+6%",
+ "caption": "Nacht 24: Dein Ex lädt Fotos in euer Album hoch. Alle aus deiner Wohnung. 📸 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neues Foto im Album *Italien. Hinzugefügt von *Marc.",
+   "chat",
+   {
+    "who": "Album Italien",
+    "n": 2,
+    "msg": "Neues Foto hinzugefügt|von Marc",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Euer altes Urlaubsalbum. Marc ist seit einem Jahr *dein Ex.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Album Italien",
+       "n": 2,
+       "msg": "Neues Foto hinzugefügt|von Marc"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du öffnest das Foto. Ein *dunkler Flur.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ein Schuhregal. Eine *rote Mütze. Das ist *dein* Flur.",
+   "hall",
+   {
+    "z": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neues Foto von *Marc.",
+   "chat",
+   {
+    "who": "Album Italien",
+    "n": 2,
+    "msg": "Neues Foto hinzugefügt|von Marc",
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Deine Küche. Dein Glas auf dem Tisch. *Noch nass.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hörst *nichts. Nur dein Herz.",
+   "heart",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neues Foto von *Marc.",
+   "chat",
+   {
+    "who": "Album Italien",
+    "n": 2,
+    "msg": "Neues Foto hinzugefügt|von Marc",
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Eine Tür mit Klinke. Deine *Schlafzimmertür. Von außen.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst Marc an. Es klingelt. Nicht im Handy. *Im Flur.",
+   "call",
+   {
+    "who": "Marc",
+    "fx": "ring",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast abgeschlossen. Aber Marc hat nie seinen *Schlüssel zurückgegeben.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Und warum siehst du die *Fotos? Sein Handy *lädt automatisch hoch.",
+   "chat",
+   {
+    "who": "Album Italien",
+    "n": 2,
+    "msg": "Neues Foto hinzugefügt|von Marc",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hat vergessen: Ihr teilt dieses Album noch. Er *weiß nicht, dass du alles siehst.",
+   "lockscreen",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neues Foto von *Marc.",
+   "chat",
+   {
+    "who": "Album Italien",
+    "n": 2,
+    "msg": "Neues Foto hinzugefügt|von Marc",
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Du öffnest es. Dein Bett. Von der *Tür aus. Und du darin.",
+   "bedTop",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Handy leuchtet unter der Tür. Ich *sehe, dass du alles *siehst.",
+   "chat",
+   {
+    "who": "Marc",
+    "n": 2,
+    "msg": "Dein Handy leuchtet.|Du siehst alles mit.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du es gemerkt? Folge mir für Nacht fünfundzwanzig.",
+   "end2",
+   {
+    "cta": "PRÜF DEINE ALBEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
