@@ -5,7 +5,9 @@ for f in sys.argv[1:]:
     e=[];d=json.load(open(f));B=d['beats'];w=sum(len(b[1].split()) for b in B);ids=set()
     if d.get('format')=='linear':  # format réaliste sans choix (Camille, 2026-12-07)
         if not 135<=w<=165:e.append(f'{w} mots (135-165)')
-        if not re.search(r'\{.+\}',B[0][1]):e.append("1er beat : l'heure avec {prononciation}")
+        if B[0][2]!='bigNotif' or not (B[0][3] if len(B[0])>3 else {}).get('msg'):e.append('1er beat : bigNotif avec msg (hook image 0)')
+        if B[0][0]=='N' or re.match(r'\s*es ist',B[0][1],re.I):e.append("1er beat : la voix de l'expéditeur lit le message, jamais « Es ist »")
+        if re.match(r'\s*nacht\s*\d',d.get('caption',''),re.I):e.append('caption : jamais « Nacht N » au début')
         if not any((b[3] if len(b)>3 else {}).get('fx') in ('vib','ding','ring','hit') for b in B[:2]):e.append('danger dans les 2 premiers beats (notification)')
         if B[-1][2]!='end2' or 'cta' not in (B[-1][3] if len(B[-1])>3 else {}):e.append('fin : end2 + cta')
         for k,b in enumerate(B):

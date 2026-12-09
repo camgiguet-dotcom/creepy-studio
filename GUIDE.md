@@ -2,11 +2,11 @@
 Model: stories/drafts/020-mitgelesen.json (read it completely before writing). Set "format":"linear". NO choices, NO deaths, NO rules, NO rewind, NO "Wie oft bist du gestorben". All text in natural spoken German, "du", present tense, sentences of 3 to 9 words. 140-160 words, 53-60 s. Goal: maximum retention.
 
 ## Structure (never change)
-1. Second 0-3: FIRST the clock ("Es ist *2:47{zwei Uhr siebenundvierzig} nachts."), and in the SAME first beat or the second one the danger: a short realistic notification/message that is instantly wrong (fx vib or ding). The viewer must understand in 3 seconds that something is off.
+1. HOOK, FRAME 0 (Camille 2026-12-09, most important rule): the FIRST beat is ALWAYS the shot "bigNotif" = the hero's phone in his hand, lock screen with ONE big notification that is instantly scary, readable from the very first frame (it is the TikTok cover). Options: "who" (sender, e.g. "Unbekannt", "Mama", "Du (eigene Nummer)", "Türkamera"), "msg" (2 short lines with |, max 30 characters each), "time" ("3:12", same as clock), "day" ("Mittwoch, 9. Dezember"), "fx":"ding" or "vib", "place", and "cuts":[["face",{"light":"#9fc4ff","scared":1}]]. The voice of the sender (V, K, O or R) READS the message as the very first words of the video. NEVER start with "Es ist ... nachts" (the clock is already shown at the top of the screen). Beat 2 = the one fact that makes it impossible (e.g. "Die Nachricht kommt von deiner eigenen Nummer." / "Du wohnst allein."), also on bigNotif or chat. The message must speak to the viewer ("du") and be specific and new: e.g. "Dreh dich nicht um. Ich stehe hinter dir." / "Warum schläfst du mit Licht im Flur?" / "Deine Tochter hat mir aufgemacht." Never reuse a hook message already used in stories/done.
 2. Escalation, 8-12 beats: each beat makes it worse (a new message, a sound, a light, a step, an object moved). No calm moment. Plant ONE small clue early that the viewer can notice.
 3. Resolution in the last 15 s: "Woher weiß er ...?" -> the realistic explanation the viewer did not expect but that is logical with the clue (e.g. a linked device, a shared location, a spare key, an old phone, a baby monitor app). The viewer must think: "this could happen to ME tonight".
 4. A last cold message that chills at once (one line).
-5. Last beat: end2 with a short question + follow call, e.g. "Hättest du es gemerkt? Folge mir für Nacht N+1." (x.cta = short uppercase line linked to the story, e.g. "PRÜF DEINE GERÄTE"). Never say "morgen".
+5. Last beat: end2 with a concrete question that makes people comment (a choice, e.g. "Würdest du dich umdrehen? Ja oder nein?") + follow call "Folge mir für die nächste Nacht." (x.cta = short uppercase line linked to the story, e.g. "PRÜF DEINE GERÄTE"). Never say "morgen".
 
 ## Realism (obligatory)
 - Everyday life of a German adult (target: 25-45): phone, messenger chat, partner, family group, neighbour, parcel, doorbell, car, babysitter app, smart home, work, flat, stairwell. Real features only (read receipts, "online", linked devices, location sharing, voice messages, doorbell camera, spare key...). No invented magic apps, no ghosts, no monsters, no supernatural.
@@ -41,3 +41,7 @@ You may add new shots only in src/extra.jsx (flat vector SVG, dark violet, rim l
 - Same shot at most 5 times (chat 12). Change shot every 1.5-2.5 s.
 - Message lines: 30 characters maximum. The written message and the spoken line must say the same thing.
 - Scary, not funny. Short sentences. No empty pauses (gap <= 0.35).
+
+## Caption and numbers (Camille 2026-12-09)
+- The night number is NEVER shown or said at the start (no "Nacht N" on screen, not at the start of the caption): new viewers must not think they missed episodes.
+- caption = the hook message in quotes + one short line + a concrete question to comment + exactly 5 hashtags. Example: "„Dreh dich nicht um. Ich stehe hinter dir.“ Die Nachricht kam von deiner eigenen Nummer. 📱 Würdest du dich umdrehen? #horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte"

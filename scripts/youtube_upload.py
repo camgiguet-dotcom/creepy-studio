@@ -4,7 +4,7 @@ python scripts/youtube_upload.py --check                                vérifie
 Calé sur la fabrication (Camille, 2026-12-07) : les vidéos fabriquées la nuit sortent LE JOUR MÊME, dans l'ordre :
 1re -> 18:00, 2e -> 20:30, 3e -> 22:30 (heure de Berlin). Instagram suit exactement le même calendrier.
 YT_AT=now : publie tout de suite."""
-import datetime as dt,json,os,sys,time,urllib.parse,urllib.request
+import datetime as dt,json,os,re,sys,time,urllib.parse,urllib.request
 from zoneinfo import ZoneInfo
 SLOTS=[(18,0),(20,30),(22,30)]
 def http(m,u,data=None,h=None,tries=5):
@@ -26,7 +26,8 @@ mp4,txt,story=sys.argv[1:4]
 S=json.load(open(story))
 cap=open(txt).read().strip() if os.path.exists(txt) else S['caption']
 n=int(S['night'])
-title=f"Nacht {n}: {S['title']} 🌙 Überlebst du? #shorts"[:100]
+hk=re.sub(r'#\S+','',cap.split('\n')[0]).strip() if not re.match(r'\s*nacht\s*\d',cap,re.I) else ''
+title=(f"{hk[:90]} #shorts" if hk else f"Nacht {n}: {S['title']} 🌙 Überlebst du? #shorts")[:100]   # 2026-12-09 : plus de numéro devant
 tags=[t.lstrip('#') for t in cap.split() if t.startswith('#')]+['grusel','horror deutsch','interaktiv','shorts']
 desc=cap+'\n\nJede Nacht eine neue Geschichte. Folge Die letzte Nacht, wenn du wissen willst, wie es weitergeht. 🌙'
 status={'selfDeclaredMadeForKids':False,'containsSyntheticMedia':True}
