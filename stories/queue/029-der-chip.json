@@ -1,0 +1,312 @@
+{
+ "night": 29,
+ "title": "Der Chip",
+ "format": "linear",
+ "clock": "23:12:30",
+ "rate": "+6%",
+ "caption": "„Unbekannter Ortungschip folgt dir seit 6 Stunden.“ Dabei bist du längst zu Hause. 📍 Wer hat dir etwas in den Mantel gesteckt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "R",
+   "Unbekannter Ortungschip folgt dir *seit sechs Stunden.",
+   "bigNotif",
+   {
+    "who": "Ortung",
+    "msg": "Unbekannter Ortungschip|folgt dir seit 6 Stunden.",
+    "fx": "ding",
+    "place": "FLUR",
+    "time": "23:12",
+    "day": "Donnerstag, 10. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du bist seit Stunden *zu Hause. Der Chip ist *bei dir.",
+   "bigNotif",
+   {
+    "who": "Ortung",
+    "msg": "Unbekannter Ortungschip|folgt dir seit 6 Stunden.",
+    "time": "23:12",
+    "day": "Donnerstag, 10. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es piept. *Leise. Ganz *nah.",
+   "hall",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du suchst in deiner *Tasche. Im Schlüsselbund. *Nichts.",
+   "sofa",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Handy: Der Chip ist *im Raum. Zehn Meter.",
+   "phone",
+   {
+    "who": "Ortung",
+    "info": [
+     "📍 Unbekannt · bei dir · aktiv"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Piepton kommt aus dem *Mantel. Im *Futter.",
+   "coat",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ein kleiner Chip. Dünn wie eine *Münze. *Jemand hat ihn dir eingesteckt.",
+   "coat",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Der Besitzer sieht *deinen Standort. Gerade *jetzt.",
+   "phone",
+   {
+    "who": "Ortung",
+    "info": [
+     "📍 Besitzer · sieht dich · aktiv"
+    ],
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wer war *so nah? Heute Abend. Die *Bar. Die Garderobe.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ein Mann half dir in den *Mantel. Markus. Er wollte *deine Nummer.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast *Nein gesagt. Er hat nur *gelächelt.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schöne Wohnung. Zweiter Stock. Das *Licht ist an.",
+   "chat",
+   {
+    "who": "Markus (Bar)",
+    "n": 2,
+    "msg": "Schöne Wohnung. Zweiter Stock.|Das Licht ist an.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst nach unten. Du wirfst den Chip in die *Mülltonne.",
+   "trash",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Vom Fenster siehst du ihn. Ein *Mann. Bei der *Tonne.",
+   "street",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hebt den Chip *auf. Er schaut *hoch.",
+   "shadow",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Den Chip brauche ich nicht mehr. Ich *kenne deine Tür.",
+   "chat",
+   {
+    "who": "Markus (Bar)",
+    "n": 2,
+    "msg": "Den Chip brauche ich nicht|mehr. Ich kenne deine Tür.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wer hilft dir eigentlich in den Mantel? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "DURCHSUCH DEINE TASCHEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

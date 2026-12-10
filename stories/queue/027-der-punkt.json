@@ -1,0 +1,346 @@
+{
+ "night": 27,
+ "title": "Der Punkt",
+ "format": "linear",
+ "clock": "23:41:08",
+ "rate": "+6%",
+ "caption": "„Du bist schon zu Hause. Ich sehe dich auf der Karte.“ Die Nummer kennst du nicht. 📍 Wem hast du deinen Standort geteilt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Du bist schon *zu Hause. Ich sehe dich *auf der Karte.",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Du bist schon zu Hause.|Ich sehe dich auf der Karte.",
+    "fx": "ding",
+    "place": "WOHNUNG",
+    "time": "23:41",
+    "day": "Donnerstag, 10. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du kennst die *Nummer nicht. Dein *Standort ist eingeschaltet.",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Du bist schon zu Hause.|Ich sehe dich auf der Karte.",
+    "time": "23:41",
+    "day": "Donnerstag, 10. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schöne Straße. Ich bin gleich *um die Ecke.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Schöne Straße.|Ich bin gleich um die Ecke.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gehst zum Fenster. Die Straße ist *leer.",
+   "street",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Nicht dieses Fenster. Ich bin *hinter dem Haus.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Nicht dieses Fenster.|Ich bin hinter dem Haus.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Herz *rast. Du machst das Licht *aus.",
+   "heart",
+   {
+    "fx": "lamp",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Licht aus? Ich sehe dich *trotzdem.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Licht aus?|Ich sehe dich trotzdem.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Sie brauchen *zwanzig Minuten.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du suchst in den *Einstellungen. Standort teilen.",
+   "phone",
+   {
+    "who": "Standort",
+    "info": [
+     "📍 Kevin · Festival · aktiv"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Geteilt mit *Kevin. Seit drei Monaten. *Unbegrenzt.",
+   "phone",
+   {
+    "who": "Standort",
+    "info": [
+     "📍 Kevin · Festival · aktiv"
+    ],
+    "since": "Geteilt seit 3 Monaten",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Kevin. Vom *Festival. Er half dir, deine Freunde zu finden. Du tipptest *immer.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "karte",
+      {
+       "s": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Drei Monate. Er weiß, wo du *wohnst. Wo du *arbeitest. Wann du *schläfst.",
+   "karte",
+   {
+    "s": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Punkt auf der Karte *bewegt sich. Er kommt *näher.",
+   "karte",
+   {
+    "s": 2,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Treppenhaus geht das *Licht an.",
+   "stairsDown",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann *Stille. Direkt vor deiner *Tür.",
+   "feet4",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du stoppst das Teilen. Der Punkt *verschwindet.",
+   "phone",
+   {
+    "who": "Standort",
+    "info": [
+     "📍 Kein Standort geteilt"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke. Den Punkt *brauche ich nicht mehr. Ich *kenne deine Tür.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Den Punkt brauche ich nicht|mehr. Ich kenne deine Tür.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wem hast du deinen Standort geteilt? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "PRÜF DEINEN STANDORT",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

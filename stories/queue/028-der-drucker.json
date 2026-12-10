@@ -1,0 +1,333 @@
+{
+ "night": 28,
+ "title": "Der Drucker",
+ "format": "linear",
+ "clock": "02:07:12",
+ "rate": "+6%",
+ "caption": "„Druckauftrag läuft. Dein Wochenplan. Mit Zeiten.“ Dabei hast du nichts gedruckt. 🖨️ Hast du dein WLAN-Passwort je geändert?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "R",
+   "Druckauftrag läuft. Dein *Wochenplan. Mit *Zeiten.",
+   "bigNotif",
+   {
+    "who": "Drucker Wohnzimmer",
+    "msg": "Druckauftrag läuft.|Dein Wochenplan. Mit Zeiten.",
+    "fx": "ding",
+    "place": "SCHLAFZIMMER",
+    "time": "2:07",
+    "day": "Donnerstag, 10. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast nichts *gedruckt. Du schläfst *allein.",
+   "bigNotif",
+   {
+    "who": "Drucker Wohnzimmer",
+    "msg": "Druckauftrag läuft.|Dein Wochenplan. Mit Zeiten.",
+    "time": "2:07",
+    "day": "Donnerstag, 10. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schleichst in den Flur. Du hörst das *Surren.",
+   "hall",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Wohnzimmer liegt ein *Blatt. Noch *warm.",
+   "living",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Montag, sieben Uhr zwanzig: *Du gehst aus dem Haus. Dienstag: *Du joggst.",
+   "cal",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jede Zeile *stimmt. Auf die *Minute.",
+   "cal",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wer *schreibt so etwas auf? Wer *beobachtet dich?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neuer Druckauftrag. *Grundriss. Dein Schlafzimmer ist *markiert.",
+   "bigNotif",
+   {
+    "who": "Drucker Wohnzimmer",
+    "msg": "Druckauftrag: Grundriss.|Schlafzimmer markiert.",
+    "fx": "ding",
+    "time": "2:09",
+    "day": "Donnerstag, 10. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Surren *kommt wieder. Dann *Stille.",
+   "living",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wer *druckt auf deinem Drucker? Du öffnest den *Router.",
+   "phone",
+   {
+    "who": "WLAN",
+    "info": [
+     "📱 Dein Handy",
+     "💻 Dein Laptop",
+     "💻 Unbekannt · aktiv"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Unbekanntes Gerät. Verbunden seit *vier Wochen.",
+   "phone",
+   {
+    "who": "WLAN",
+    "info": [
+     "📱 Dein Handy",
+     "💻 Dein Laptop",
+     "💻 Unbekannt · aktiv"
+    ],
+    "since": "Verbunden seit 4 Wochen",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Passwort klebt *am Router. Ab *Werk. Nie geändert.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Signal reicht bis ins *Treppenhaus. Dort sitzt er *seit Wochen.",
+   "stairsDown",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er beobachtet dich vom *Flur. Er druckt, was er *notiert.",
+   "laptop",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest das WLAN *aus. Der Drucker *verstummt.",
+   "living",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann *klopft es. Ganz *leise.",
+   "doorGap",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Letzter Druckauftrag. Gedruckt *vor deiner Tür.",
+   "bigNotif",
+   {
+    "who": "Drucker Flur",
+    "msg": "Mach auf.|Ich sitze vor deiner Tür.",
+    "fx": "ding",
+    "time": "2:14",
+    "day": "Donnerstag, 10. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du dein WLAN-Passwort je geändert? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "ÄNDERE DEIN WLAN-PASSWORT",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
