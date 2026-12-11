@@ -1,0 +1,300 @@
+{
+ "night": 32,
+ "title": "Der Gast-Code",
+ "format": "linear",
+ "clock": "02:58:20",
+ "rate": "+6%",
+ "caption": "„Gast-Code 4471 hat deine Tür geöffnet.“ Du hast nie einen Gast-Code angelegt. 🔓 Hast du alte Codes gelöscht?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "R",
+   "Gast-Code *4471{vier vier sieben eins} hat deine *Tür geöffnet.",
+   "bigNotif",
+   {
+    "who": "Türschloss",
+    "msg": "Gast-Code 4471 hat deine|Tür geöffnet.",
+    "time": "2:58",
+    "day": "Freitag, 11. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding",
+    "place": "SCHLAFZIMMER"
+   }
+  ],
+  [
+   "N",
+   "Du hast *nie einen Gast-Code angelegt. Du liegst *im Bett.",
+   "bigNotif",
+   {
+    "who": "Türschloss",
+    "msg": "Gast-Code 4471 hat deine|Tür geöffnet.",
+    "time": "2:58",
+    "day": "Freitag, 11. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Gast-Code 4471. *Dienstag. *Donnerstag. Und *jetzt.",
+   "phone",
+   {
+    "who": "Türschloss",
+    "info": [
+     "🔓 Gast-Code 4471 · jetzt",
+     "🔓 Gast-Code 4471 · Donnerstag",
+     "🔓 Gast-Code 4471 · Dienstag"
+    ],
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dienstag war deine *Tasse umgestellt. Donnerstag stand der *Abstellraum offen.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Tastatur im Flur *piept. Vier Töne. Dann *surrt das Schloss.",
+   "hall",
+   {
+    "fx": "lock",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Flur geht das *Licht an.",
+   "shadow",
+   {
+    "empty": 1,
+    "fx": "lamp",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schritte. *Langsam. Auf deinem *Parkett.",
+   "feet4",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter deiner Schlafzimmertür: ein *Schatten.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schreibst dem *Vermieter. Er antwortet sofort.",
+   "chat",
+   {
+    "who": "Herr Brandt",
+    "n": 2,
+    "msg": "Der Code gehörte|dem Vormieter.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Den habe ich *nie gelöscht. Er wollte die *Kündigung nicht akzeptieren.",
+   "chat",
+   {
+    "who": "Herr Brandt",
+    "n": 2,
+    "msg": "Nie gelöscht. Er wollte die|Kündigung nicht akzeptieren.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jahrelang hat er *hier gewohnt. Du kennst nur *seinen Namen am Briefkasten.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er kam nur *tagsüber. Wenn du *arbeitest. Heute kam er *nachts.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Polizei *durchsucht alles. Bad. Küche. Schlafzimmer. *Nichts.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "hall",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Sie vergessen den *Abstellraum. Du *auch.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Gast-Code 4471 hat das Schloss *verriegelt. Von *innen.",
+   "phone",
+   {
+    "who": "Türschloss",
+    "info": [
+     "🔒 Gast-Code 4471 · von innen"
+    ],
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du deine alten Codes gelöscht? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "CODES LÖSCHEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

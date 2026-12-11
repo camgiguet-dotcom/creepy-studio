@@ -1,0 +1,305 @@
+{
+ "night": 30,
+ "title": "Der Schlüsseldienst",
+ "format": "linear",
+ "clock": "00:52:10",
+ "rate": "+6%",
+ "caption": "„Ihr Techniker ist in 2 Minuten bei Ihnen.“ Du hast niemanden bestellt. 🔑 Würdest du die Tür öffnen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Ihr *Techniker ist in zwei Minuten *bei Ihnen.",
+   "bigNotif",
+   {
+    "who": "Schlüsseldienst",
+    "msg": "Ihr Techniker ist in|2 Minuten bei Ihnen.",
+    "time": "0:52",
+    "day": "Freitag, 11. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding",
+    "place": "FLUR"
+   }
+  ],
+  [
+   "N",
+   "Du hast *niemanden bestellt. Du bist *nicht ausgesperrt.",
+   "bigNotif",
+   {
+    "who": "Schlüsseldienst",
+    "msg": "Ihr Techniker ist in|2 Minuten bei Ihnen.",
+    "time": "0:52",
+    "day": "Freitag, 11. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Treppenhaus *hallen Schritte. Du stehst *auf.",
+   "hall",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Kunde wartet *vor der Tür.",
+   "chat",
+   {
+    "who": "Schlüsseldienst",
+    "n": 2,
+    "msg": "Kunde wartet vor der Tür.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es klopft. *Dreimal. Ganz *ruhig.",
+   "knock",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Guckloch: Ein Mann mit *Werkzeugkoffer. Dahinter ein *zweiter. Im Dunkeln.",
+   "peephole",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Guten Abend! Ihr *Freund hier sagt, er hat sich *ausgesperrt.",
+   "doorShadow",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast *keinen Freund. Du wohnst *allein.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Techniker *prüft nichts. Er öffnet, wenn jemand sagt: *Ich wohne hier.",
+   "key",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Am Schloss *kratzt Metall. Der Zylinder *knackt.",
+   "key",
+   {
+    "fx": "lock",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Kette *hält. Du wählst die *Polizei.",
+   "doorGap",
+   {
+    "fx": "chain",
+    "cuts": [
+     [
+      "cop",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Mach auf, *Schatz. Ich warte *gern.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Mach auf, Schatz.|Ich warte gern.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Polizei *kommt. Der Techniker *packt ein. Der andere ist *weg.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "hall",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jeder kann einen Schlüsseldienst zu *deiner Adresse bestellen. Ohne *Beweis.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Nächstes Mal bestelle ich ihn, wenn du *arbeitest.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Nächstes Mal bestelle ich ihn,|wenn du arbeitest.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du *aufmachen, wenn jemand sagt: Ich wohne hier? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "NIE OHNE AUSWEIS",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

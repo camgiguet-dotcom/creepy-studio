@@ -1,0 +1,288 @@
+{
+ "night": 31,
+ "title": "Das Wichtelgeschenk",
+ "format": "linear",
+ "clock": "03:09:40",
+ "rate": "+6%",
+ "caption": "„Du redest im Schlaf. Soll ich dir sagen, was?“ Dabei schläfst du allein. 🎁 Wer hat dir zuletzt etwas geschenkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Du redest *im Schlaf. Soll ich dir sagen, *was?",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Du redest im Schlaf.|Soll ich dir sagen, was?",
+    "time": "3:09",
+    "day": "Freitag, 11. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding",
+    "place": "SCHLAFZIMMER"
+   }
+  ],
+  [
+   "N",
+   "Du schläfst *allein. Niemand war *heute Nacht bei dir.",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Du redest im Schlaf.|Soll ich dir sagen, was?",
+    "time": "3:09",
+    "day": "Freitag, 11. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Nachttisch leuchtet ein *kleines grünes Licht.",
+   "bed2",
+   {
+    "up": 1,
+    "scared": 1,
+    "phone": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du hast vorhin *Mama angerufen. Du hast *geweint.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Du hast vorhin Mama angerufen.|Du hast geweint.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du liegst *links. Zur Wand gedreht. Wie *immer.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Du liegst links. Zur Wand|gedreht. Wie immer.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du prüfst dein Handy. Keine *fremde App. Kein *Zugriff.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "phone",
+      {
+       "who": "Einstellungen",
+       "info": [
+        "✅ Keine fremden Geräte"
+       ]
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest *WLAN aus. Das Handy ist *offline.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "phone",
+      {
+       "who": "Einstellungen",
+       "info": [
+        "📵 Offline"
+       ]
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du schaltest das WLAN aus? Ich *höre dich trotzdem.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Du schaltest das WLAN aus?|Ich höre dich trotzdem.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Also *nicht dein Handy. Etwas *in deinem Zimmer.",
+   "bed2",
+   {
+    "up": 1,
+    "scared": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "sleeper",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das grüne Licht. Das *Wichtelgeschenk. Von deinem *Kollegen Tobias. Er hat es dir *gestern ins Büro gestellt.",
+   "bed2",
+   {
+    "phone": 1,
+    "up": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Beim Wichteln zog er *deinen Namen. Sein Geschenk hat *Mikrofon und SIM-Karte.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "bed2",
+      {
+       "phone": 1,
+       "up": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du reißt das *Kabel raus. Das grüne Licht *bleibt an. Es hat *Akku.",
+   "bed2",
+   {
+    "phone": 1,
+    "up": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke fürs *Auspacken. Jetzt kenne ich dein *Zuhause.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Danke fürs Auspacken.|Jetzt kenne ich dein Zuhause.",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "bed2",
+      {
+       "phone": 1,
+       "up": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du ein Geschenk von Kollegen *auspacken? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "PRÜF DEINE GESCHENKE",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
