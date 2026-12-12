@@ -1,0 +1,291 @@
+{
+ "night": 35,
+ "title": "Hausgruppe",
+ "format": "linear",
+ "clock": "03:21:15",
+ "rate": "+6%",
+ "caption": "„Er drückt gerade deine Türklinke. Bleib leise.“ Deine Nachbarin sieht ihn durch den Spion. 🚪 Würdest du rufen oder schweigen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "K",
+   "Er drückt gerade deine *Türklinke. *Bleib leise.",
+   "bigNotif",
+   {
+    "who": "Frau Weber",
+    "msg": "Er drückt gerade deine|Türklinke. Bleib leise.",
+    "time": "3:21",
+    "day": "Samstag, 12. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding",
+    "place": "SCHLAFZIMMER"
+   }
+  ],
+  [
+   "N",
+   "Frau Weber wohnt *gegenüber. Sie sieht ihn durch ihren *Spion.",
+   "bigNotif",
+   {
+    "who": "Frau Weber",
+    "msg": "Er drückt gerade deine|Türklinke. Bleib leise.",
+    "time": "3:21",
+    "day": "Samstag, 12. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *erstarrst im Bett. Unter der Tür *wandert Licht.",
+   "bed2",
+   {
+    "up": 1,
+    "empty": 1,
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Eine *Taschenlampe. Dunkle Jacke. *Kapuze.",
+   "chat",
+   {
+    "who": "Frau Weber",
+    "n": 2,
+    "msg": "Eine Taschenlampe.|Dunkle Jacke. Kapuze.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Heute Abend *klingelte es bei dir. Du hast *nicht geöffnet.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Jetzt *kniet er. Er schaut durch dein *Schlüsselloch.",
+   "chat",
+   {
+    "who": "Frau Weber",
+    "n": 2,
+    "msg": "Jetzt kniet er. Er schaut|durch dein Schlüsselloch.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *hältst den Atem an. Du bewegst dich *nicht.",
+   "mute",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Flüsternd. *Zehn Minuten.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter deiner Tür *knackt Metall auf Metall.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "lock"
+   }
+  ],
+  [
+   "K",
+   "Er klingelt *überall. Ich habe *aufgedrückt. Es tut mir *leid.",
+   "chat",
+   {
+    "who": "Frau Weber",
+    "n": 2,
+    "msg": "Er hat überall geklingelt.|Ich habe aufgedrückt.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er *prüft, wer nicht da ist. Dein *Schweigen sagt: Niemand zu Hause.",
+   "feet4",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schlägst *gegen die Tür. So *laut du kannst.",
+   "knock",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "hit"
+   }
+  ],
+  [
+   "N",
+   "Schritte. *Schnell. Die Treppe *runter. Dann Stille.",
+   "shadow",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "steps"
+   }
+  ],
+  [
+   "K",
+   "Er hat einen *Zettel an deine Tür geklebt.",
+   "chat",
+   {
+    "who": "Frau Weber",
+    "n": 2,
+    "msg": "Er hat einen Zettel an|deine Tür geklebt.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke fürs *Klopfen. Jetzt weiß ich, *wann du da bist.",
+   "chat",
+   {
+    "who": "Zettel",
+    "n": 2,
+    "msg": "Danke fürs Klopfen.|Jetzt weiß ich,|wann du da bist.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du rufen oder schweigen? Schreib es in die Kommentare. Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "HAUSTÜR NIE AUFDRÜCKEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

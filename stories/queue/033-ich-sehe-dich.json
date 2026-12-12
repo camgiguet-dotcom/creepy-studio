@@ -1,0 +1,333 @@
+{
+ "night": 33,
+ "title": "Ich sehe dich",
+ "format": "linear",
+ "clock": "03:07:40",
+ "rate": "+6%",
+ "caption": "„Neues Gerät in deinem WLAN: ich-sehe-dich.“ Du hast nichts Neues gekauft. 📶 Wann hast du zuletzt deine Geräteliste geprüft?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "R",
+   "Neues Gerät in deinem *WLAN: *ich-sehe-dich.",
+   "bigNotif",
+   {
+    "who": "Router",
+    "msg": "Neues Gerät im WLAN:|ich-sehe-dich",
+    "time": "3:07",
+    "day": "Samstag, 12. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding",
+    "place": "SCHLAFZIMMER"
+   }
+  ],
+  [
+   "N",
+   "Du hast *nichts Neues gekauft. Du wohnst *allein.",
+   "bigNotif",
+   {
+    "who": "Router",
+    "msg": "Neues Gerät im WLAN:|ich-sehe-dich",
+    "time": "3:07",
+    "day": "Samstag, 12. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *stehst auf. Barfuß. Im Dunkeln. Ganz *leise.",
+   "bed2",
+   {
+    "up": 1,
+    "empty": 1,
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Gerät umbenannt: *du-stehst-auf.",
+   "phone",
+   {
+    "who": "Router",
+    "info": [
+     "📶 du-stehst-auf · verbunden"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Du läufst in die *Küche. Dein Daumen *zittert. Dein Herz *rast.",
+   "kitchen",
+   {
+    "o": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Gerät umbenannt: *du-gehst-in-die-küche.",
+   "phone",
+   {
+    "who": "Router",
+    "info": [
+     "📶 du-gehst-in-die-küche · verbunden"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding"
+   }
+  ],
+  [
+   "R",
+   "Signal *sehr stark. Gerät *in deiner Wohnung.",
+   "phone",
+   {
+    "who": "Router",
+    "info": [
+     "📶 du-gehst-in-die-küche",
+     "Signal: sehr stark",
+     "Entfernung: unter 5 Meter"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "hit"
+   }
+  ],
+  [
+   "N",
+   "Hier ist *niemand. Aber irgendetwas *sieht dir zu. Gerade jetzt.",
+   "sofa",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du leuchtest die *Wände ab. Nichts. Dann die *Decke.",
+   "hall",
+   {
+    "z": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Letzte Woche tauschte ein Techniker die *Rauchmelder. Er brauchte *dein WLAN-Passwort. Für die Funkvernetzung.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Gerät umbenannt: *ja-der-rauchmelder.",
+   "phone",
+   {
+    "who": "Router",
+    "info": [
+     "📶 ja-der-rauchmelder · verbunden"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "hit"
+   }
+  ],
+  [
+   "N",
+   "Du zählst. *Flur. Bad. *Schlafzimmer. Drei Melder. Drei *Kameras. Alle sehen *dich.",
+   "bath",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "bed2",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du reißt den Melder im *Flur herunter. Dahinter sitzt *eine winzige Linse.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "glass"
+   }
+  ],
+  [
+   "R",
+   "Gerät getrennt: *ja-der-rauchmelder.",
+   "phone",
+   {
+    "who": "Router",
+    "info": [
+     "📶 ja-der-rauchmelder · getrennt"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Du atmest *aus. Aber die anderen *zwei hängen noch. Und *er sieht alles.",
+   "bed2",
+   {
+    "up": 1,
+    "empty": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neues Gerät verbunden: *der-im-schlafzimmer-bleibt.",
+   "phone",
+   {
+    "who": "Router",
+    "info": [
+     "📶 der-im-schlafzimmer-bleibt · verbunden"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "bed2",
+      {
+       "empty": 1
+      }
+     ]
+    ],
+    "fx": "hit"
+   }
+  ],
+  [
+   "N",
+   "Hast du Handwerkern schon mal dein WLAN-Passwort gegeben? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "GERÄTELISTE PRÜFEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "night": 34,
+ "title": "Bildschirmfreigabe",
+ "format": "linear",
+ "clock": "02:44:10",
+ "rate": "+6%",
+ "caption": "„Jemand sieht gerade deinen Bildschirm.“ Du hast nichts freigegeben. 📲 Hast du schon mal eine App nach einem Anruf installiert?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "R",
+   "Jemand *sieht gerade deinen *Bildschirm.",
+   "bigNotif",
+   {
+    "who": "Bildschirmfreigabe",
+    "msg": "Jemand sieht gerade|deinen Bildschirm.",
+    "time": "2:44",
+    "day": "Samstag, 12. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding",
+    "place": "SCHLAFZIMMER"
+   }
+  ],
+  [
+   "N",
+   "Du hast *nichts freigegeben. Dein Handy *liegt neben dir.",
+   "bigNotif",
+   {
+    "who": "Bildschirmfreigabe",
+    "msg": "Jemand sieht gerade|deinen Bildschirm.",
+    "time": "2:44",
+    "day": "Samstag, 12. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Display *leuchtet auf. Niemand *berührt es.",
+   "bed2",
+   {
+    "sleep": 0,
+    "phone": 1,
+    "vib": 1,
+    "up": 1,
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Fernwartung",
+       "n": 0
+      }
+     ]
+    ],
+    "fx": "vib"
+   }
+  ],
+  [
+   "N",
+   "Die Galerie öffnet sich. *Foto für Foto. Von selbst.",
+   "photo",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schöne Wohnung. Ich *scrolle gern durch dein *Leben.",
+   "chat",
+   {
+    "who": "Fernwartung",
+    "n": 2,
+    "msg": "Schöne Wohnung.|Ich scrolle durch dein Leben.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Heute Mittag *rief jemand an. Wegen eines *Pakets.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Balkon. Dritter Mai. Der *Schlüssel unter dem Blumentopf.",
+   "chat",
+   {
+    "who": "Fernwartung",
+    "n": 2,
+    "msg": "Balkon, 3. Mai. Der Schlüssel|unter dem Blumentopf.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wohnst im *Erdgeschoss. Die Balkontür ist *nur zugezogen.",
+   "sofa",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Draußen *scharrt ein Blumentopf über Stein.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "steps"
+   }
+  ],
+  [
+   "V",
+   "Danke. Der *passt noch.",
+   "chat",
+   {
+    "who": "Fernwartung",
+    "n": 2,
+    "msg": "Danke. Der Schlüssel|passt noch.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Du *flüsterst. Zehn Minuten.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Warum flüsterst du? Deine *Frontkamera ist *an. Du siehst *blass aus.",
+   "chat",
+   {
+    "who": "Fernwartung",
+    "n": 2,
+    "msg": "Deine Frontkamera ist an.|Du siehst blass aus.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Zustell-App. Zugriff: *Kamera, Fotos, *Bildschirm.",
+   "phone",
+   {
+    "who": "Zustell-App",
+    "info": [
+     "📦 Zustell-App · Kamera",
+     "📦 Zustell-App · Fotos",
+     "📦 Zustell-App · Bildschirm"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Du hast die App *nach dem Anruf installiert. Er musste *nie einbrechen. Du hast den *Schlüssel selbst fotografiert.",
+   "photo",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Balkontür *surrt. Das Licht *geht an.",
+   "shadow",
+   {
+    "empty": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ],
+    "fx": "lamp"
+   }
+  ],
+  [
+   "V",
+   "Bin schon im *Flur. Dein Foto war *sehr hilfreich.",
+   "chat",
+   {
+    "who": "Fernwartung",
+    "n": 2,
+    "msg": "Bin im Flur. Dein Foto|war sehr hilfreich.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du Apps nach Anrufen installiert? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "KEINE APP NACH ANRUF",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
