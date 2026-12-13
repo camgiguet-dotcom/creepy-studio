@@ -1,0 +1,332 @@
+{
+ "night": 36,
+ "title": "Entfernung",
+ "format": "linear",
+ "clock": "03:12:40",
+ "rate": "+6%",
+ "caption": "„Mach das Flurlicht aus. Ich bin 8 Meter weg.“ Die Nachricht kam von einem Match aus der Dating-App. 📍 Zeigt deine App auch die Entfernung? Ja oder nein?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Mach das *Flurlicht aus. Ich bin *acht Meter weg.",
+   "bigNotif",
+   {
+    "who": "Marc · 8 m entfernt",
+    "msg": "Mach das Flurlicht aus.|Ich bin 8 Meter weg.",
+    "fx": "ding",
+    "place": "SCHLAFZIMMER",
+    "time": "3:12",
+    "day": "Samstag, 12. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das ist *Marc. Dein Match aus der *Dating-App.",
+   "bigNotif",
+   {
+    "who": "Marc · 8 m entfernt",
+    "msg": "Mach das Flurlicht aus.|Ich bin 8 Meter weg.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast ihm gestern *Nein gesagt. Zum *Treffen.",
+   "bed2",
+   {
+    "up": 1,
+    "phone": 1,
+    "scared": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die App zeigt die *Entfernung. Gestern waren es *drei Kilometer.",
+   "phone",
+   {
+    "who": "Marc",
+    "info": [
+     "📍 3 Kilometer entfernt"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich sehe *dein Licht. Mach es *aus.",
+   "chat",
+   {
+    "who": "Marc · 8 m",
+    "n": 2,
+    "msg": "Ich sehe dein Licht.|Mach es aus.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du warst heute Abend *noch online. Er hat *alles gesehen.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "phone",
+      {
+       "who": "Marc",
+       "info": [
+        "📍 8 Meter entfernt"
+       ]
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest *alles aus. Du *kauerst im Dunkeln.",
+   "bed2",
+   {
+    "up": 1,
+    "scared": 1,
+    "cuts": [
+     [
+      "mute",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Jetzt sind es *fünf Meter.",
+   "chat",
+   {
+    "who": "Marc · 5 m",
+    "n": 2,
+    "msg": "Jetzt sind es fünf Meter.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Fünf Meter. Das ist *dein Treppenhaus.",
+   "shadow",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Sie brauchen *zwanzig Minuten.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Zwei Meter. Ich *höre dich atmen.",
+   "chat",
+   {
+    "who": "Marc · 2 m",
+    "n": 2,
+    "msg": "Zwei Meter.|Ich höre dich atmen.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter der Tür *bewegt sich ein Schatten.",
+   "doorShadow",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {
+       "n": 2
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher *kennt er dein Haus? Du hast ihm *nie die Adresse gegeben.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "karte",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er ist *gelaufen. Immer weiter, bis die Zahl *kleiner wurde.",
+   "karte",
+   {
+    "s": 2,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Erst *Kilometer. Dann Straße. Dann *Hausnummer. So findet man *jeden.",
+   "karte",
+   {
+    "s": 3,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "karte",
+      {
+       "s": 3
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bleibe *hier. Bis du *aufmachst.",
+   "chat",
+   {
+    "who": "Marc · 1 m",
+    "n": 2,
+    "msg": "Ich bleibe hier.|Bis du aufmachst.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du aufmachen? *Ja oder nein? Schreib es in die Kommentare. Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "ENTFERNUNG AUSBLENDEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

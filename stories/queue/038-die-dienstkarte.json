@@ -1,0 +1,282 @@
+{
+ "night": 38,
+ "title": "Die Dienstkarte",
+ "format": "linear",
+ "clock": "22:41:08",
+ "rate": "+6%",
+ "caption": "„Deine Karte war am Eingang. Du bist schon im Haus.“ Du machst Überstunden. Allein. Auf Etage fünf. 💼 Verstecken oder rennen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "R",
+   "Deine *Karte war am Eingang. Du bist *schon im Haus.",
+   "bigNotif",
+   {
+    "who": "Zutritt · Haus B",
+    "msg": "Deine Karte war am Eingang.|Du bist schon im Haus.",
+    "fx": "ding",
+    "place": "BÜRO",
+    "time": "22:41",
+    "day": "Donnerstag, 10. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du machst *Überstunden. Allein. Auf *Etage fünf.",
+   "bigNotif",
+   {
+    "who": "Zutritt · Haus B",
+    "msg": "Deine Karte war am Eingang.|Du bist schon im Haus.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Deine Karte liegt *vor dir auf dem Tisch. Heute in der *Kantine rempelte dich einer *an.",
+   "desk",
+   {
+    "p": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Aufzug *zwei fährt. Ziel: *Etage fünf.",
+   "chat",
+   {
+    "who": "Zutritt · Haus B",
+    "n": 2,
+    "msg": "Aufzug 2 fährt.|Ziel: Etage 5.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Surren *kommt näher. Der Aufzug *hält bei dir.",
+   "hall",
+   {
+    "shadow": 1,
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest den *Bildschirm aus. Du *kriechst unter den Tisch.",
+   "desk",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "mute",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Tür Etage fünf *geöffnet. Karte: *deine.",
+   "chat",
+   {
+    "who": "Zutritt · Haus B",
+    "n": 2,
+    "msg": "Tür Etage 5 geöffnet.|Karte: deine.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schritte im *Flur. Er *kennt den Weg.",
+   "shadow",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Hier die Pforte. Ich sehe *zwei Leute auf Etage fünf. Ich *rufe die Polizei.",
+   "chat",
+   {
+    "who": "Herr Kamm · Pforte",
+    "n": 2,
+    "msg": "Ich sehe zwei Leute auf|Etage 5. Polizei kommt.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Zehn Minuten. Das Herz *schlägt dir im Hals.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Schritte *bleiben stehen. Direkt vor *deinem Tisch.",
+   "feet4",
+   {
+    "n": 2,
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Kartenchip ist *nicht gestohlen. Er wurde *kopiert.",
+   "laptop",
+   {
+    "who": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Mann in der Kantine. Er stand *dicht an deiner Hose. Alte Karten lassen sich *im Vorbeigehen auslesen.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich habe *deine Karte gesperrt. Alle Türen sind *zu. Ihr seid *beide noch drin.",
+   "chat",
+   {
+    "who": "Herr Kamm · Pforte",
+    "n": 2,
+    "msg": "Karte gesperrt. Alle Türen|zu. Ihr seid beide drin.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {
+       "n": 2
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du dich *verstecken oder rennen? Schreib es in die Kommentare. Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "KARTE ABSCHIRMEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "night": 37,
+ "title": "Der Katzensitter",
+ "format": "linear",
+ "clock": "03:07:15",
+ "rate": "+6%",
+ "caption": "„Mimi schläft auf deinem Kissen. Ich liege daneben.“ Du liegst 400 Kilometer entfernt im Hotel. 🐈 Wen hast du schon mal in deine Kamera eingeladen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Mimi schläft auf deinem *Kissen. Ich liege *daneben.",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Mimi schläft auf deinem|Kissen. Ich liege daneben.",
+    "fx": "ding",
+    "place": "HOTEL",
+    "time": "3:07",
+    "day": "Freitag, 11. Dezember",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du liegst im *Hotel. In *Hannover. Deine Wohnung ist *leer.",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Mimi schläft auf deinem|Kissen. Ich liege daneben.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du öffnest die *Katzenkamera. Dein *Schlafzimmer. Dein Bett.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dort steht: *Urlaub bis Sonntag. Mimi ist *allein.",
+   "phone",
+   {
+    "who": "Katzenkamera",
+    "info": [
+     "🐈 Urlaub bis Sonntag"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Mimi ist da. Aber im *Flur steht jemand.",
+   "cam",
+   {
+    "m": "full",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Winke mal. Die App zeigt *mir, dass du zusiehst.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Winke mal. Die App zeigt|mir, dass du zusiehst.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst *Frau Bauer an. Sie hat den *Zweitschlüssel.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Sie nimmt nicht ab. Es ist *drei Uhr nachts.",
+   "mute",
+   {
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Du gibst *deine Adresse an.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "mute",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Mimi mag mich. Sie *kennt mich schon.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Mimi mag mich.|Sie kennt mich schon.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Streife *klingelt. Niemand macht *auf.",
+   "knock",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Sie schreiben: *Kein Einbruch. Alle Türen *abgeschlossen.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Abgeschlossen? Dann hat er *einen Schlüssel.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "cam",
+      {
+       "m": "mid"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Katzensitter von vor *drei Monaten. Der *Schlüssel ging nie zurück.",
+   "chat",
+   {
+    "who": "Jan · Katzensitter",
+    "n": 2,
+    "msg": "Danke für den Schlüssel!|Bis Sonntag, Jan.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Und in der Kamera-App? Du hast *Jan damals *eingeladen.",
+   "phone",
+   {
+    "who": "Katzenkamera",
+    "info": [
+     "👤 Du · aktiv",
+     "👤 Jan · aktiv"
+    ],
+    "since": "Zuschauer jetzt: 2",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bleibe *bis Sonntag. Das stand *bei dir.",
+   "chat",
+   {
+    "who": "Jan",
+    "n": 2,
+    "msg": "Ich bleibe bis Sonntag.|Das stand bei dir.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "cam",
+      {
+       "m": "full"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du auch jemanden *vergessen auszuladen? *Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "PRÜF DEINE ZUSCHAUER",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
