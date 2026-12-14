@@ -1,0 +1,328 @@
+{
+ "night": 41,
+ "title": "Die Zweitkarte",
+ "format": "linear",
+ "clock": "01:37:22",
+ "rate": "+6%",
+ "caption": "„Ihre zweite Zimmerkarte wurde gerade abgeholt.“ Du hast nie eine bestellt. 🏨 Schreibst du deine Zimmernummer auf offene Listen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "K",
+   "Ihre zweite *Zimmerkarte wurde gerade *abgeholt.",
+   "bigNotif",
+   {
+    "who": "Rezeption",
+    "msg": "Ihre zweite Zimmerkarte|wurde gerade abgeholt.",
+    "fx": "ding",
+    "place": "HOTELZIMMER",
+    "day": "Mittwoch, 16. Dezember",
+    "time": "1:37",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast *keine zweite Karte bestellt.",
+   "bigNotif",
+   {
+    "who": "Rezeption",
+    "msg": "Ihre zweite Zimmerkarte|wurde gerade abgeholt.",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "up": 1,
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du liegst allein in *Zimmer 412{vierhundertzwölf}.",
+   "bed2",
+   {
+    "up": 1,
+    "scared": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Flur *piept ein Schloss. Das *Lämpchen wird grün.",
+   "doorShadow",
+   {
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {
+       "n": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *drückst den Riegel fest. Deine Hände *zittern.",
+   "feet4",
+   {
+    "n": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Er sagte, er sei *Ihr Mann. Er kannte *Ihren Namen.",
+   "chat",
+   {
+    "who": "Rezeption",
+    "n": 2,
+    "msg": "Er sagte, er sei Ihr Mann.|Er kannte Ihren Namen.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du bist *nicht verheiratet. Du *reist allein.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Rezeption",
+       "n": 2,
+       "msg": "Er sagte, er sei Ihr Mann.|Er kannte Ihren Namen."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Klinke *senkt sich. Ganz *langsam.",
+   "knock",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Rezeption an. Niemand *hebt ab.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Bleiben Sie im Zimmer. Ich *rufe die Polizei.",
+   "chat",
+   {
+    "who": "Rezeption",
+    "n": 2,
+    "msg": "Bleiben Sie im Zimmer.|Ich rufe die Polizei.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Zimmer ist *still. Zu *still. Selbst der Flur *schweigt.",
+   "bed2",
+   {
+    "up": 1,
+    "scared": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter der Tür *atmet jemand. Er *wartet.",
+   "feet4",
+   {
+    "n": 1,
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher kennt er *deine Zimmernummer?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Beim Frühstück hast du dich *eingetragen. Name. *Zimmernummer. Auf einer *offenen Liste.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er stand *direkt hinter dir. Er hat *mitgelesen.",
+   "hall",
+   {
+    "shadow": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Eben fragte er, wann Sie *abreisen. Ich *habe es ihm gesagt.",
+   "chat",
+   {
+    "who": "Rezeption",
+    "n": 2,
+    "msg": "Er fragte, wann Sie abreisen.|Ich habe es ihm gesagt.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du die Zimmertür öffnen? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "ZIMMERNUMMER GEHEIM",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

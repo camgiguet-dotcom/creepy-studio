@@ -1,0 +1,329 @@
+{
+ "night": 40,
+ "title": "Das Sofa",
+ "format": "linear",
+ "clock": "01:44:19",
+ "rate": "+6%",
+ "caption": "„Deine Balkontür steht offen. Ich hab sie nicht zugemacht.“ Du hast heute nur ein Sofa verkauft. 🛋️ Würdest du Fremde in deine Wohnung lassen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Deine Balkontür steht *offen. Ich hab sie *nicht zugemacht.",
+   "bigNotif",
+   {
+    "who": "Sofa-Käufer",
+    "msg": "Deine Balkontür steht offen.|Ich hab sie nicht zugemacht.",
+    "fx": "ding",
+    "place": "SCHLAFZIMMER",
+    "day": "Dienstag, 15. Dezember",
+    "time": "1:44",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wohnst im *Erdgeschoss. Und du bist *allein.",
+   "bigNotif",
+   {
+    "who": "Sofa-Käufer",
+    "msg": "Deine Balkontür steht offen.|Ich hab sie nicht zugemacht.",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "up": 1,
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast heute ein *Sofa verkauft. Der Käufer war *nett.",
+   "sofa",
+   {
+    "place": "WOHNZIMMER",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "bed2",
+      {
+       "up": 1,
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Wohnzimmer *bewegt sich der Vorhang.",
+   "sofa",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Kalt bei dir. Ich *spüre den Wind.",
+   "chat",
+   {
+    "who": "Sofa-Käufer",
+    "n": 2,
+    "msg": "Kalt bei dir.|Ich spüre den Wind.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *stehst auf. Der Flur ist *dunkel.",
+   "hall",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "toes",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich *stehe da, wo dein Sofa stand.",
+   "chat",
+   {
+    "who": "Sofa-Käufer",
+    "n": 2,
+    "msg": "Ich stehe da,|wo dein Sofa stand.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *rennst zurück ins Schlafzimmer. Du drehst den *Schlüssel.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "bed2",
+      {
+       "up": 1,
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schritte. Im Flur. *Eine Diele nach der anderen.",
+   "feet4",
+   {
+    "n": 1,
+    "fx": "creak",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Schlafzimmer ist *links. Die Tür ist *dünn.",
+   "chat",
+   {
+    "who": "Sofa-Käufer",
+    "n": 2,
+    "msg": "Dein Schlafzimmer ist links.|Die Tür ist dünn.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher *weiß er das? Er war nur *im Flur.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Beim *Tragen hast du die Tür gehalten. Er *wollte kurz messen.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "sofa",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er ging allein ins *Wohnzimmer. Hinter den *Vorhang.",
+   "sofa",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dort *entriegelte er die Balkontür. Du *hast es nicht gesehen.",
+   "sofa",
+   {
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke fürs Sofa. Dein *Bett sieht noch *bequemer aus.",
+   "chat",
+   {
+    "who": "Sofa-Käufer",
+    "n": 2,
+    "msg": "Danke fürs Sofa.|Dein Bett sieht bequemer aus.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "sleep": 1
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du nach einem Verkauf deine Fenster prüfen? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "FENSTER PRÜFEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

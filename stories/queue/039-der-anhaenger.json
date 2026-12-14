@@ -1,0 +1,352 @@
+{
+ "night": 39,
+ "title": "Der Anhänger",
+ "format": "linear",
+ "clock": "02:51:08",
+ "rate": "+6%",
+ "caption": "„Danke für den Schlüssel. Er passt perfekt.“ Du hast ihn vor drei Tagen verloren. 🔑 Würdest du das Schloss tauschen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Danke für den *Schlüssel. Er passt *perfekt.",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Danke für den Schlüssel.|Er passt perfekt.",
+    "fx": "ding",
+    "place": "SCHLAFZIMMER",
+    "day": "Montag, 14. Dezember",
+    "time": "2:51",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast ihn vor *drei Tagen verloren. Mit dem *Anhänger.",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Danke für den Schlüssel.|Er passt perfekt.",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "up": 1,
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wohnst *allein. Niemand weiß, dass du *wach bist.",
+   "bed2",
+   {
+    "up": 1,
+    "scared": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Draußen an deiner *Tür kratzt *Metall im Schloss.",
+   "keys",
+   {
+    "fx": "creak",
+    "place": "FLUR",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich hab dich *gefunden. Dritter Stock. *Links.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Ich hab dich gefunden.|Dritter Stock. Links.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Schlüssel *dreht sich im Schloss.",
+   "key",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast den *Riegel vorgelegt. Die Tür *hält.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {
+       "n": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er drückt *dagegen. Der Rahmen *knackt.",
+   "knock",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Herz *schlägt gegen die Rippen. Du *wagst nicht zu atmen.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "feet4",
+      {
+       "n": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schade. Dann *warte ich. Ich hab *Zeit.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Schade. Dann warte ich.|Ich hab Zeit.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "feet4",
+      {
+       "n": 1
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schiebst die *Kommode vor die Tür.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher kennt er *deine Adresse?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Unbekannt",
+       "n": 2,
+       "msg": "Ich hab dich gefunden.|Dritter Stock. Links."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Am Schlüsselbund hängt ein *Anhänger. Mit einem *Sticker: Bei Fund scannen.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "phone",
+      {
+       "who": "Finder-Info",
+       "info": [
+        "🔑 Anhänger gescannt"
+       ]
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Finder-Info *abgerufen. Name, Straße, *Etage.",
+   "phone",
+   {
+    "who": "Finder-Info",
+    "info": [
+     "🔑 Anhänger gescannt",
+     "👤 Name · Straße · Etage"
+    ],
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast *selbst daraufgeschrieben, wo du *wohnst. Für den ehrlichen Finder.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Unbekannt",
+       "n": 2,
+       "msg": "Ich hab dich gefunden.|Dritter Stock. Links."
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich komme *wieder. Wenn du *schläfst. Der Schlüssel *passt ja.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Ich komme wieder.|Wenn du schläfst.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "sleep": 1
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du das Schloss tauschen? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "SCHLOSS TAUSCHEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
