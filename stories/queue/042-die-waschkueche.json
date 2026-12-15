@@ -1,0 +1,327 @@
+{
+ "night": 42,
+ "title": "Die Waschküche",
+ "format": "linear",
+ "clock": "00:23:41",
+ "rate": "+6%",
+ "caption": "„Deine Wäsche ist fertig. Ich habe sie gefaltet.“ Du schläfst im dritten Stock. 🧺 Hängst du Zettel mit deiner Nummer im Haus auf?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Deine Wäsche ist *fertig. Ich habe sie *gefaltet.",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Deine Wäsche ist fertig.|Ich habe sie gefaltet.",
+    "fx": "ding",
+    "place": "SCHLAFZIMMER",
+    "day": "Mittwoch, 16. Dezember",
+    "time": "0:23",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Deine Wäsche liegt *im Keller. Dort ist nachts *abgeschlossen.",
+   "bigNotif",
+   {
+    "who": "Unbekannt",
+    "msg": "Deine Wäsche ist fertig.|Ich habe sie gefaltet.",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "up": 1,
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *wohnst im dritten Stock. Allein.",
+   "bed2",
+   {
+    "up": 1,
+    "scared": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schreibst: Wer *bist du?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Unbekannt",
+       "n": 2,
+       "msg": "Wer bist du?"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein grauer Pulli liegt *oben. Er riecht *gut.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Dein grauer Pulli liegt oben.|Er riecht gut.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hat *deine Wäsche angefasst. Jedes *einzelne Teil.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "keller",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Treppenhaus geht das *Licht an. Zwei Stockwerke *tiefer.",
+   "shadow",
+   {
+    "empty": 1,
+    "fx": "lamp",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann das *nächste Licht. Und *das nächste.",
+   "shadow",
+   {
+    "fx": "lamp",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bringe sie *hoch. Leg dich *wieder hin.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Ich bringe sie hoch.|Leg dich wieder hin.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Eine Tür *klappt. Schritte. *Immer näher.",
+   "feet4",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Licht unter deiner Tür *wird dunkel. Jemand *steht davor.",
+   "feet4",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher *kennt er dich? Und *deine Tür?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Letzte Woche hat jemand deine Wäsche *rausgeworfen. Da hast du *einen Zettel geklebt.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "keller",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Name. Stockwerk. *Handynummer. Dritter Stock, *links.",
+   "desk",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "keller",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er wohnt *im Haus. Er hat *den Schlüssel.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke für den Zettel. Ich *klopfe nicht. Ich *warte.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Danke für den Zettel.|Ich klopfe nicht. Ich warte.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du die Tür öffnen? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "KEINE ZETTEL IM FLUR",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "night": 44,
+ "title": "Das Fundstück",
+ "format": "linear",
+ "clock": "02:08:30",
+ "rate": "+6%",
+ "caption": "„Ich habe dein Handy gefunden. Ich bringe es dir.“ Du hast ihm nie gesagt, wo du wohnst. 📱 Gibst du deine Adresse im Verloren-Modus an?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Ich habe dein Handy *gefunden. Ich bringe es *dir.",
+   "bigNotif",
+   {
+    "who": "Mein Handy",
+    "msg": "Ich habe dein Handy gefunden.|Ich bringe es dir.",
+    "fx": "ding",
+    "place": "SCHLAFZIMMER",
+    "day": "Freitag, 18. Dezember",
+    "time": "2:08",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast es *im Club verloren. Du bist *längst zu Hause.",
+   "bigNotif",
+   {
+    "who": "Mein Handy",
+    "msg": "Ich habe dein Handy gefunden.|Ich bringe es dir.",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "up": 1,
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du sitzt *mit dem alten Handy im Bett.",
+   "bed2",
+   {
+    "up": 1,
+    "scared": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Code ist *leicht. Vier Mal die Eins.",
+   "chat",
+   {
+    "who": "Mein Handy",
+    "n": 2,
+    "msg": "Dein Code ist leicht.|Vier Mal die Eins.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er ist *drin. Er sieht *alles.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Mein Handy",
+       "n": 2,
+       "msg": "Er sieht alles."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er liest *deine Nachrichten. Deine *Fotos. Deine Mutter.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Mama",
+       "n": 2,
+       "msg": "Schlaf gut, Schatz."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schönes Schlafzimmer. Das Foto *ist ganz neu.",
+   "chat",
+   {
+    "who": "Mein Handy",
+    "n": 2,
+    "msg": "Schönes Schlafzimmer.|Das Foto ist ganz neu.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "sleep": 1
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *hast es gestern Abend gemacht. Er *kennt dein Bett.",
+   "bed2",
+   {
+    "sleep": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "sleeper",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er ist nicht *im Club. Er ist *schon unterwegs.",
+   "cam",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich stehe an der *Haltestelle. Noch *zwei Minuten.",
+   "chat",
+   {
+    "who": "Mein Handy",
+    "n": 2,
+    "msg": "Ich stehe an der Haltestelle.|Noch zwei Minuten.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Draußen *quietscht das Gartentor. Dann *Schritte im Kies.",
+   "peep",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *sperrst das Handy per Fernzugriff. Nichts *passiert.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "phone",
+      {}
+     ],
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher *kennt er deine Adresse?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Mein Handy",
+       "n": 2,
+       "msg": "Woher weiß er das?"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast *den Verloren-Modus aktiviert. Mit *Straße und Hausnummer.",
+   "phone",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Bitte zurückbringen. *Belohnung. Er *bringt es dir.",
+   "phone",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke für die Adresse. Die *Belohnung hole ich mir *selbst.",
+   "chat",
+   {
+    "who": "Mein Handy",
+    "n": 2,
+    "msg": "Danke für die Adresse.|Die Belohnung hole ich mir.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du die Tür öffnen? Ja oder nein? Folge mir für die nächste Nacht.",
+   "end2",
+   {
+    "cta": "KEINE ADRESSE IM HANDY",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
