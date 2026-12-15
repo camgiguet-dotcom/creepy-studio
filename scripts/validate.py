@@ -5,9 +5,12 @@ for f in sys.argv[1:]:
     e=[];d=json.load(open(f));B=d['beats'];w=sum(len(b[1].split()) for b in B);ids=set()
     if d.get('format')=='linear':  # format réaliste sans choix (Camille, 2026-12-07)
         if not 135<=w<=165:e.append(f'{w} mots (135-165)')
-        if B[0][2]!='bigNotif' or not (B[0][3] if len(B[0])>3 else {}).get('msg'):e.append('1er beat : bigNotif avec msg (hook image 0)')
-        if B[0][0]=='N' or re.match(r'\s*es ist',B[0][1],re.I):e.append("1er beat : la voix de l'expéditeur lit le message, jamais « Es ist »")
-        if re.match(r'\s*nacht\s*\d',d.get('caption',''),re.I):e.append('caption : jamais « Nacht N » au début')
+        # 2026-12-15 (stats) : l'ouverture « bigNotif » figée a fait passer la rétention de 40-58 % à 17-29 % -> retour à l'ouverture des Nacht 21-26
+        x0=B[0][3] if len(B[0])>3 else {};x1=B[1][3] if len(B[1])>3 else {}
+        if B[0][0]!='N' or not re.match(r'\s*es ist \*?[\d:]+\{[^}]+\}( nachts)?\.',B[0][1],re.I) or not re.search(r'handy|klingelt|klopft|vibriert',B[0][1],re.I):e.append("1er beat : narrateur « Es ist *2:31{...} nachts. Dein Handy *vibriert. » (comme Nacht 24)")
+        if B[0][2]=='bigNotif' or B[1][2]=='bigNotif' or not x0.get('cuts'):e.append('1er beat : une scène qui bouge (bedTop vib, bed2…) + cuts, jamais bigNotif au début')
+        if B[1][0]=='N' or not x1.get('msg'):e.append("2e beat : la voix de l'expéditeur lit le message (chat/lockscreen avec msg)")
+        if not re.match(r'\s*nacht %s: '%d.get('night'),d.get('caption',''),re.I):e.append(f"caption : commence par « Nacht {d.get('night')}: »")
         if not any((b[3] if len(b)>3 else {}).get('fx') in ('vib','ding','ring','hit') for b in B[:2]):e.append('danger dans les 2 premiers beats (notification)')
         if B[-1][2]!='end2' or 'cta' not in (B[-1][3] if len(B[-1])>3 else {}):e.append('fin : end2 + cta')
         for k,b in enumerate(B):

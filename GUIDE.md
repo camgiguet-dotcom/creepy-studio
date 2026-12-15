@@ -2,7 +2,11 @@
 Model: stories/drafts/020-mitgelesen.json (read it completely before writing). Set "format":"linear". NO choices, NO deaths, NO rules, NO rewind, NO "Wie oft bist du gestorben". All text in natural spoken German, "du", present tense, sentences of 3 to 9 words. 140-160 words, 53-60 s. Goal: maximum retention.
 
 ## Structure (never change)
-1. HOOK, FRAME 0 (Camille 2026-12-09, most important rule): the FIRST beat is ALWAYS the shot "bigNotif" = the hero's phone in his hand, lock screen with ONE big notification that is instantly scary, readable from the very first frame (it is the TikTok cover). Options: "who" (sender, e.g. "Unbekannt", "Mama", "Du (eigene Nummer)", "Türkamera"), "msg" (2 short lines with |, max 30 characters each), "time" ("3:12", same as clock), "day" ("Mittwoch, 9. Dezember"), "fx":"ding" or "vib", "place", and "cuts":[["face",{"light":"#9fc4ff","scared":1}]]. The voice of the sender (V, K, O or R) READS the message as the very first words of the video. NEVER start with "Es ist ... nachts" (the clock is already shown at the top of the screen). Beat 2 = the one fact that makes it impossible (e.g. "Die Nachricht kommt von deiner eigenen Nummer." / "Du wohnst allein."), also on bigNotif or chat. The message must speak to the viewer ("du") and be specific and new: e.g. "Dreh dich nicht um. Ich stehe hinter dir." / "Warum schläfst du mit Licht im Flur?" / "Deine Tochter hat mir aufgemacht." Never reuse a hook message already used in stories/done.
+1. HOOK (STATS 2026-12-15, replaces the "bigNotif" rule of 2026-12-09): the bigNotif opening (static lock screen for 5 s) made retention collapse (YouTube: 40-58 % stayed -> 17-29 %; Instagram: 31-48 % swiped -> 55-76 %; views /5). Go back EXACTLY to the opening of Nacht 21-26 (model: stories/done/024-das-album.json):
+   - Beat 1 = narrator N: "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert." (or klingelt / es klopft), on a MOVING scene: "bedTop" with vib:1 (or bed2 phone:1 vib:1), fx "vib", place, and "cuts":[["lockscreen",{}]]. Never bigNotif in the first 2 beats.
+   - Beat 2 = the sender voice (V, K, O or R) READS the scary message, on "chat" (who, n:2, msg) with fx "ding" and a cut to the hero's scared face.
+   - Beat 3 = the one fact that makes it impossible ("Marc ist seit einem Jahr dein Ex." / "Du wohnst allein.").
+   The message must speak to the viewer ("du") and be specific and new: e.g. "Dreh dich nicht um. Ich stehe hinter dir." / "Warum schläfst du mit Licht im Flur?" Never reuse a hook message already used in stories/done.
 2. Escalation, 8-12 beats: each beat makes it worse (a new message, a sound, a light, a step, an object moved). No calm moment. Plant ONE small clue early that the viewer can notice.
 3. Resolution in the last 15 s: "Woher weiß er ...?" -> the realistic explanation the viewer did not expect but that is logical with the clue (e.g. a linked device, a shared location, a spare key, an old phone, a baby monitor app). The viewer must think: "this could happen to ME tonight".
 4. A last cold message that chills at once (one line).
@@ -42,6 +46,6 @@ You may add new shots only in src/extra.jsx (flat vector SVG, dark violet, rim l
 - Message lines: 30 characters maximum. The written message and the spoken line must say the same thing.
 - Scary, not funny. Short sentences. No empty pauses (gap <= 0.35).
 
-## Caption and numbers (Camille 2026-12-09)
-- The night number is NEVER shown or said at the start (no "Nacht N" on screen, not at the start of the caption): new viewers must not think they missed episodes.
-- caption = the hook message in quotes + one short line + a concrete question to comment + exactly 5 hashtags. Example: "„Dreh dich nicht um. Ich stehe hinter dir.“ Die Nachricht kam von deiner eigenen Nummer. 📱 Würdest du dich umdrehen? #horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte"
+## Caption and numbers (STATS 2026-12-15, replaces 2026-12-09)
+- The night number is back: caption starts with "Nacht N: " (N = "night") then the situation in ONE short sentence (not the quoted message), an emoji, a concrete question, exactly 5 hashtags. The YouTube title becomes "Nacht N: <title> 🌙 Überlebst du?" automatically. Videos with "Nacht N" had 5x more views than the quoted-message titles.
+- Example: "Nacht 24: Dein Ex lädt Fotos in euer Album hoch. Alle aus deiner Wohnung. 📸 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte"
