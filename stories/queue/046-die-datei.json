@@ -1,0 +1,307 @@
+{
+ "night": 46,
+ "title": "Die Datei",
+ "format": "linear",
+ "clock": "03:07:44",
+ "rate": "+6%",
+ "caption": "Nacht 46: Ein fremdes Handy schickt dir Fotos. Von dir. Im Schlaf. 📲 Hättest du angenommen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *3:07{drei Uhr sieben} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Fremdes Gerät sendet dir ein Foto. *du-schläfst.jpg{du schläfst}.",
+   "chat",
+   {
+    "who": "Datei empfangen",
+    "n": 2,
+    "msg": "Fremdes Gerät sendet dir|du-schläfst.jpg",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das geht nur per *Bluetooth. Höchstens zehn Meter.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Datei empfangen",
+       "n": 2,
+       "msg": "Fremdes Gerät sendet dir|du-schläfst.jpg"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das nächste Haus ist *dreißig Meter weg.",
+   "living",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er ist *hier. In deiner Wohnung. *Jetzt.",
+   "hall",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du setzt dich auf. Sofort kommt die *nächste Datei.",
+   "bedTop",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neue Datei: *jetzt-sitzt-du.jpg{jetzt sitzt du}.",
+   "chat",
+   {
+    "who": "Datei empfangen",
+    "n": 2,
+    "msg": "Fremdes Gerät sendet dir|jetzt-sitzt-du.jpg",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du denkst an *vorhin. Du warst kurz beim *Müll.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Zwei Minuten. Die Wohnungstür war nur *angelehnt.",
+   "doorGap",
+   {
+    "handle": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neue Datei: *bleib-im-bett.jpg{bleib im Bett}.",
+   "chat",
+   {
+    "who": "Datei empfangen",
+    "n": 2,
+    "msg": "Fremdes Gerät sendet dir|bleib-im-bett.jpg",
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter der Tür wandert ein *Licht. Ein Handy.",
+   "feet4",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du öffnest das erste Foto. Dein Bett. Von der *Tür aus.",
+   "bedTop",
+   {
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Aufgenommen um *1:48. Da hast du schon *geschlafen.",
+   "chat",
+   {
+    "who": "du-schläfst.jpg",
+    "n": 2,
+    "msg": "Aufgenommen um 01:48",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hat dich *angesehen. Und du hast *nichts gemerkt.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "bedTop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er war schon in deiner Wohnung. Er stand an deinem *Bett.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "bedTop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke für die *offene Tür. Ich *bleibe, bis du *schläfst.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Danke für die offene Tür.|Ich bleibe, bis du schläfst.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du die Tür abgeschlossen? Ja oder nein? Folge mir für Nacht siebenundvierzig.",
+   "end2",
+   {
+    "cta": "TÜR ABSCHLIESSEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

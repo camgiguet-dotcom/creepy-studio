@@ -1,0 +1,311 @@
+{
+ "night": 47,
+ "title": "Der Handsender",
+ "format": "linear",
+ "clock": "02:14:29",
+ "rate": "+6%",
+ "caption": "Nacht 47: Das Tor deiner Tiefgarage öffnet sich. Mit deinem Sender. 🚗 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:14{zwei Uhr vierzehn} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Tiefgaragentor geöffnet. Handsender: *Stellplatz vierzehn. *Dein* Platz.",
+   "chat",
+   {
+    "who": "Hausverwaltung",
+    "n": 2,
+    "msg": "Tiefgarage: Tor geöffnet.|Sender: Stellplatz 14.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Sender liegt im *Handschuhfach. Dein Auto steht *draußen.",
+   "keys",
+   {
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1,
+       "who": 0
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Aufzug angefordert. *Vierter Stock.",
+   "chat",
+   {
+    "who": "Hausverwaltung",
+    "n": 2,
+    "msg": "Aufzug angefordert.|Etage 4.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wohnst im *vierten Stock. Im Schacht *brummt es leise.",
+   "hall",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Aufzug *hält. Die Tür geht auf. Dann *Stille.",
+   "stairsDown",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Du *flüsterst deine Adresse.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Sie brauchen *zehn Minuten.",
+   "heart",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schleichst zur Tür. Durch den *Spion siehst du *niemanden.",
+   "peephole",
+   {
+    "who": 0,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Flurlicht vierter Stock *ausgeschaltet.",
+   "chat",
+   {
+    "who": "Hausverwaltung",
+    "n": 2,
+    "msg": "Flurlicht Etage 4|ausgeschaltet.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "peephole",
+      {
+       "who": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Dunkeln *steht jemand. Direkt vor deiner *Tür.",
+   "doorGap",
+   {
+    "handle": 1,
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Dielen *knarren. Er drückt die *Klinke.",
+   "feet4",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher hat er den *Sender? Letzte Woche. Dein *Seitenfenster.",
+   "street",
+   {
+    "car": 1,
+    "who": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es fehlte *nichts, dachtest du. Du hast nie nach dem *Sender gesucht.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Handschuhfach lag auch dein *Fahrzeugschein. Mit deiner *Adresse.",
+   "keys",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke für die *Adresse. Der Aufzug war *schnell.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Danke für die Adresse.|Der Aufzug war schnell.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du gewusst, was in deinem Handschuhfach liegt? Folge mir für Nacht achtundvierzig.",
+   "end2",
+   {
+    "cta": "LEER DEIN HANDSCHUHFACH",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

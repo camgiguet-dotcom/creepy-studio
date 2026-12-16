@@ -1,0 +1,296 @@
+{
+ "night": 45,
+ "title": "Der Dachboden",
+ "format": "linear",
+ "clock": "02:48:11",
+ "rate": "+6%",
+ "caption": "Nacht 45: Dein Nachbar hört Schritte über deiner Wohnung. Du wohnst im obersten Stock. 🚪 Hättest du nach oben geschaut?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:48{zwei Uhr achtundvierzig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Da läuft jemand über *deiner Decke. Du wohnst doch ganz *oben.",
+   "chat",
+   {
+    "who": "Herr Wolf",
+    "n": 2,
+    "msg": "Da läuft jemand über deiner|Decke. Du wohnst ganz oben.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Über dir ist nur der *Dachboden. Er ist seit Jahren *abgeschlossen.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du denkst an letzte Woche. Dein *Brot war weg. Wieder.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann *knarrt es. Direkt über deinem Bett.",
+   "heart",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Es bewegt sich. *Richtung Flur.",
+   "chat",
+   {
+    "who": "Herr Wolf",
+    "n": 2,
+    "msg": "Es bewegt sich.|Richtung Flur.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "In deinem Flur ist die *Bodenluke. Du hast sie nie benutzt.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schleichst hin. Das *Schloss hängt offen.",
+   "hall",
+   {
+    "z": 1,
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Luke *knackt. Ein Spalt *Dunkelheit.",
+   "hall",
+   {
+    "z": 2,
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Geh *weg von der Luke. *Sofort!",
+   "chat",
+   {
+    "who": "Herr Wolf",
+    "n": 2,
+    "msg": "Geh weg von der Luke.|Sofort!",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst ins Schlafzimmer. Stuhl vor die *Tür.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Draußen *knarren die Dielen. Schritt für *Schritt.",
+   "feet4",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher kommt er? Der Schlüssel hängt im *Keller. Am offenen Brett.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "keller",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er wohnt *über dir. Und isst *dein Brot.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "bedTop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Die Luke lasse ich *offen. Ich bin gleich *wieder da.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Die Luke lasse ich offen.|Gute Nacht.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du nach oben geschaut? Ja oder nein? Folge mir für Nacht sechsundvierzig.",
+   "end2",
+   {
+    "cta": "PRÜF DEINE DECKE",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
