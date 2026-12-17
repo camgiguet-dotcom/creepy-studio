@@ -1,0 +1,280 @@
+{
+ "night": 48,
+ "title": "Der Saugroboter",
+ "format": "linear",
+ "clock": "02:53:11",
+ "rate": "+6%",
+ "caption": "Nacht 48: Dein Saugroboter fährt nachts auf dein Bett zu. Dabei ist er ausgeschaltet. 🤖 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:53{zwei Uhr dreiundfünfzig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Saugroboter *fährt gerade auf dein Bett zu.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Dein Saugroboter fährt|gerade auf dein Bett zu.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Aber der Roboter steht im Flur. Er ist *aus. Du hast ihn *selbst ausgeschaltet.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann hörst du es. Ein leises *Summen. Direkt vor deiner *Tür.",
+   "feet4",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Er hat eine *Kamera. Ich sehe dein *Bett.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Er hat eine Kamera.|Ich sehe dein Bett.",
+    "cuts": [
+     [
+      "bed2",
+      {
+       "up": 1,
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er *stößt gegen die Tür. Immer wieder. Du öffnest die *App.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Live-Ansicht aktiv. Nutzer: *Zwei.",
+   "phone",
+   {
+    "who": "Saugroboter",
+    "info": [
+     "🤖 Roboter · Flur · aktiv",
+     "👤 Du",
+     "👤 Vormieter · online"
+    ],
+    "fx": "ding"
+   }
+  ],
+  [
+   "N",
+   "Zwei Nutzer? Du hast die Wohnung *möbliert übernommen. Mit Roboter.",
+   "phone",
+   {
+    "who": "Saugroboter",
+    "info": [
+     "🤖 Roboter · Flur · aktiv",
+     "👤 Du",
+     "👤 Vormieter · online"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hat den *Zugang nie verloren. Er kennt deine *Karte. Deine Zeiten.",
+   "living",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Badfenster ist seit Tagen *gekippt.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Dein Badfenster ist|seit Tagen gekippt.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hörst es *erst jetzt. Im Bad *knackt* es. Das Fenster *geht auf.",
+   "bath",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Roboter war *nie* das Ziel. Er ließ dich nur zur *falschen* Tür schauen.",
+   "hall",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hältst die Klinke *fest. Schritte im Flur. Dann *Stille.",
+   "doorShadow",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke für die Karte. Schlafzimmer links. Ich bin *schon da.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Danke für die Karte.|Schlafzimmer, links.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du zuerst zur Tür oder zum Bad geschaut? Folge mir für Nacht neunundvierzig.",
+   "end2",
+   {
+    "cta": "LÖSCH ALTE ZUGÄNGE",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,281 @@
+{
+ "night": 50,
+ "title": "Der Spind",
+ "format": "linear",
+ "clock": "03:11:42",
+ "rate": "+6%",
+ "caption": "Nacht 50: Dein Freund schreibt, er steht vor der Tür. Dabei hat er Nachtschicht. 🔑 Würdest du aufmachen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *3:11{drei Uhr elf} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schatz, mach auf. Ich *stehe vor der Tür.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Lars",
+    "n": 2,
+    "msg": "Schatz, mach auf.|Ich stehe vor der Tür.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Aber Lars hat *Nachtschicht. Er kommt erst um *sechs.",
+   "bed2",
+   {
+    "up": 1,
+    "scared": 1,
+    "empty": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schreibst: Du bist *früher da? Er antwortet *sofort.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Lars",
+       "n": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ja. Beeil dich. Es ist *kalt hier draußen.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Lars",
+    "n": 2,
+    "msg": "Ja. Beeil dich.|Es ist kalt hier draußen.",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schleichst in den Flur. Unter der Tür *bewegt sich ein *Schatten.",
+   "feet4",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schreibst: Wie heißt *unser Kater? Keine Antwort. Dann: *Mach auf.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Lars",
+       "n": 2,
+       "msg": "Mach auf."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Handy *klingelt. Unbekannte Nummer. *Station vier.",
+   "call",
+   {
+    "who": "Klinik Station 4",
+    "fx": "ring",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bin's. Mach *nicht auf! Mein Spind ist *aufgebrochen. Handy, *Schlüssel, alles weg.",
+   "call",
+   {
+    "who": "Klinik Station 4",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Mann vor der Tür hat *Lars' Handy. Und *Lars' Schlüssel.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "In Lars' Handy steht: Zuhause, mit Herz. Dazu *deine Adresse.",
+   "phone",
+   {
+    "who": "Lars ❤️",
+    "info": [
+     "📍 Zuhause ❤️",
+     "Adresse gespeichert"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Metall im Schloss. Der Schlüssel *passt. Die Tür *öffnet sich einen Spalt.",
+   "doorGap",
+   {
+    "handle": 1,
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die *Kette hält. Du rufst die *Polizei. Vier Minuten.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "heart",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Gut, dass du die Kette vorgelegt hast, *Schatz. Ich habe *Zeit.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Lars",
+    "n": 2,
+    "msg": "Gut, dass du die Kette|vorgelegt hast, Schatz.",
+    "cuts": [
+     [
+      "doorGap",
+      {
+       "handle": 1
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du aufgemacht? Ja oder nein? Folge mir für Nacht einundfünfzig.",
+   "end2",
+   {
+    "cta": "VEREINBART EIN CODEWORT",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "night": 49,
+ "title": "Der Mietwagen",
+ "format": "linear",
+ "clock": "02:19:04",
+ "rate": "+6%",
+ "caption": "Nacht 49: Dein Handy verbindet sich nachts mit einem Mietwagen. Er steht vor deinem Haus. 🚗 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:19{zwei Uhr neunzehn} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Dein Handy hat sich mit *Mietwagen-Polo verbunden. Entfernung: *drei Meter.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Bluetooth",
+    "n": 2,
+    "msg": "Verbunden mit|Mietwagen-Polo|Entfernung: 3 Meter",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Auto hast du vor *zwei Monaten gemietet. Und *zurückgegeben.",
+   "keys",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schleichst zum Fenster. Unten steht ein *Polo. Das Licht ist *an.",
+   "street",
+   {
+    "car": 1,
+    "who": 0,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Auto *sitzt jemand. Er schaut *nach oben. Direkt zu *dir.",
+   "street",
+   {
+    "car": 1,
+    "who": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Navigation: Ziel *erreicht. Zuhause.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Mietwagen-Polo",
+    "n": 2,
+    "msg": "Navigation:|Ziel erreicht. Zuhause.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er steigt aus. Die Autotür *schlägt zu. Unten geht die *Haustür auf.",
+   "hall",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jemand hat ihm *aufgedrückt. Du weißt nicht, *wer.",
+   "stairsDown",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Handy *klingelt. Eine *fremde Nummer.",
+   "call",
+   {
+    "who": "Unbekannt",
+    "fx": "ring",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du erinnerst dich. Im Auto hast du dein Handy *gekoppelt. Für die Musik.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Wagen hat sich *alles gemerkt. Deine Kontakte. Deine Nummer. Dein *Zuhause.",
+   "phone",
+   {
+    "who": "Mietwagen-Polo",
+    "info": [
+     "📱 Dein Handy · gekoppelt",
+     "📍 Ziel: Zuhause",
+     "📞 Kontakte kopiert"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast die Kopplung nie *gelöscht. Der nächste Mieter hat nur *Zuhause* gedrückt.",
+   "street",
+   {
+    "car": 1,
+    "who": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Treppenhaus *knarrt* die Stufe. Dann die nächste. Dann *deine* Etage.",
+   "stairs",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dritter Stock, links. Ich habe deine Nummer aus dem *Auto. Mach auf.",
+   "chat",
+   {
+    "fx": "ding",
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Dritter Stock, links.|Deine Nummer war im Auto.",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du je dein Handy aus einem Mietwagen gelöscht? Folge mir für Nacht fünfzig.",
+   "end2",
+   {
+    "cta": "LÖSCH ALTE KOPPLUNGEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
