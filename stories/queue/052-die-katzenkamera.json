@@ -1,0 +1,305 @@
+{
+ "night": 52,
+ "title": "Die Katzenkamera",
+ "format": "linear",
+ "clock": "02:31:44",
+ "rate": "+6%",
+ "caption": "Nacht 52: Deine Mitbewohnerin im Urlaub sieht einen Mann in ihrem Zimmer. Neben deinem. 🐈 Hättest du abgeschlossen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Wach auf! In meinem Zimmer *steht ein Mann!",
+   "chat",
+   {
+    "who": "Sarah",
+    "n": 2,
+    "msg": "Wach auf! In meinem Zimmer|steht ein Mann!",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Sarah ist seit Montag auf *Teneriffa. Ihr Zimmer liegt *neben deinem.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du warst heute Abend *nur kurz einkaufen. Zehn Minuten.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Ich sehe ihn auf der *Katzenkamera. Er steht *still.",
+   "chat",
+   {
+    "who": "Sarah",
+    "n": 2,
+    "msg": "Ich sehe ihn auf der|Katzenkamera. Er steht still.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hörst *Atmen. Direkt hinter der *Wand.",
+   "heart",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Er hat die *Hand an der Wand. An *deiner Wand.",
+   "chat",
+   {
+    "who": "Sarah",
+    "n": 2,
+    "msg": "Er hat die Hand an der Wand.|An deiner Wand.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Du *flüsterst.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Sie brauchen *neun Minuten. Neun *lange Minuten.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Er schaut in die *Kamera. Er *lächelt.",
+   "chat",
+   {
+    "who": "Sarah",
+    "n": 2,
+    "msg": "Er schaut in die Kamera.|Er lächelt.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Zimmer hat *kein Schloss. Nur eine *Klinke.",
+   "doorGap",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Ich spule zurück. Er ist seit *siebzehn Uhr da.",
+   "chat",
+   {
+    "who": "Sarah",
+    "n": 2,
+    "msg": "Ich spule zurück.|Er ist seit 17 Uhr da.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast die Tür *nur zugezogen. Sarahs Zimmer war *leer.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Flur *knarrt das Parkett. Ein Schritt. *Noch einer.",
+   "feet4",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Die Kamera ist *aus. Er steht an *deiner Tür.",
+   "chat",
+   {
+    "who": "Sarah",
+    "n": 2,
+    "msg": "Die Kamera ist aus.|Er steht an deiner Tür.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schließt du nachts deine Tür ab? Ja oder nein? Folge mir für Nacht dreiundfünfzig.",
+   "end2",
+   {
+    "cta": "SCHLIESS AB",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

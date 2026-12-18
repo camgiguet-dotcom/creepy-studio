@@ -1,0 +1,305 @@
+{
+ "night": 51,
+ "title": "Das Meeting",
+ "format": "linear",
+ "clock": "02:31:09",
+ "rate": "+6%",
+ "caption": "Nacht 51: Ein Fremder schreibt dir, dein Laptop sei noch an. Er sieht dein Wohnzimmer. 💻 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schöne *Couch. Dein Laptop ist noch *an.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Schöne Couch.|Dein Laptop ist noch an.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Laptop steht im *Wohnzimmer. Du liegst im *Bett.",
+   "laptop",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du öffnest die *Meeting-App. Zwei Teilnehmer. Ein *Gast. Seit neun Uhr morgens.",
+   "phone",
+   {
+    "who": "Dein Meeting-Raum",
+    "info": [
+     "📹 Du · Kamera an",
+     "👤 Gast · seit 9:02 Uhr"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Drei Kaffee. *Zweimal geweint. Ich sehe *alles.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Drei Kaffee. Zweimal geweint.|Ich sehe alles.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du tippst: *Wer bist du?",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Wer bist du?"
+   }
+  ],
+  [
+   "V",
+   "Komm doch ins *Wohnzimmer. Ich seh dir *gern zu.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Komm doch ins Wohnzimmer.|Ich seh dir gern zu.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Laptop schaut genau auf deine *Wohnungstür.",
+   "hall",
+   {
+    "z": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Riegel ist *nicht vorgelegt. Ich *sehe ihn.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Dein Riegel ist offen.|Ich sehe ihn.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du müsstest durch den Flur. Direkt durch *sein Bild.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rührst dich *nicht. Dein Herz schlägt *laut.",
+   "heart",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wie kommt ein Fremder in dein *Meeting?",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "phone",
+      {
+       "who": "Dein Meeting-Raum",
+       "info": [
+        "📹 Du · Kamera an",
+        "👤 Gast · seit 9:02 Uhr"
+       ]
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Dauer-Link steht in jeder *Mail-Signatur. Ohne *Warteraum.",
+   "phone",
+   {
+    "who": "Dein Meeting-Raum",
+    "info": [
+     "🔗 Dauer-Link · für alle offen",
+     "⏳ Warteraum: aus"
+    ],
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er sieht dein *Wohnzimmer. Und den *Brief auf dem Tisch. Mit deiner *Adresse.",
+   "living",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "sofa",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Weberstraße vierzehn. Dritter Stock. Ich bin *gleich da.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Weberstraße vierzehn.|Dritter Stock. Bin gleich da.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Klappst du nachts deinen Laptop zu? Ja oder nein? Folge mir für Nacht zweiundfünfzig.",
+   "end2",
+   {
+    "cta": "KLAPP DEN LAPTOP ZU",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

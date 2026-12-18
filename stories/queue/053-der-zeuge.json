@@ -1,0 +1,310 @@
+{
+ "night": 53,
+ "title": "Der Zeuge",
+ "format": "linear",
+ "clock": "02:31:27",
+ "rate": "+6%",
+ "caption": "Nacht 53: Ein Nachbar warnt dich, jemand sei in deiner Küche. Du kennst ihn nicht. 🔦 Würdest du liegen bleiben?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "In deiner *Küche läuft jemand. Mit *Taschenlampe.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "In deiner Küche läuft jemand|mit Taschenlampe.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wohnst *allein. Die Küche liegt direkt *neben dir.",
+   "kitchen",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich sehe es von *meinem Balkon. Bleib *liegen.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Ich sehe es von meinem Balkon.|Bleib liegen.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaust aus dem Fenster. Gegenüber *alles dunkel. Kein Licht.",
+   "street",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hörst eine *Schranktür. Dann *Klirren. Dann Schritte.",
+   "kitchen",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Er nimmt deinen *Schlüsselbund. Er steckt ihn *ein.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Er nimmt deinen Schlüsselbund.|Er steckt ihn ein.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "keys",
+      {
+       "h": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Keine Angst. Ich habe die *Polizei gerufen.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Ich habe die Polizei gerufen.|Bleib einfach liegen.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wählst trotzdem den *Notruf. Du *flüsterst.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Zu Ihrer Adresse liegt *kein Notruf vor.",
+   "cop",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Und das Haus gegenüber steht seit *Oktober leer.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "street",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es gibt keinen Nachbarn. Keinen *Balkon. Keine *Zeugen. Nur *dich.",
+   "street",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hat dir nur geschrieben, damit du *still im Bett *liegen bleibst.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Bleib einfach liegen.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Küchentür *schließt sich. Der Flur *knarrt.",
+   "feet4",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Gut so. Du *machst das richtig. Ich bin *gleich bei dir.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Gut so. Du machst das richtig.|Ich bin gleich bei dir.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du liegen bleiben? Ja oder nein? Folge mir für Nacht vierundfünfzig.",
+   "end2",
+   {
+    "cta": "NICHT LIEGEN BLEIBEN",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
