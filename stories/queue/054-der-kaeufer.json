@@ -1,0 +1,322 @@
+{
+ "night": 54,
+ "title": "Der Käufer",
+ "format": "linear",
+ "clock": "02:31:07",
+ "rate": "+6%",
+ "caption": "Nacht 54: Ein Fremder schreibt dir, er habe dein altes Handy gekauft. Er liest deine Notizen. 📱 Hast du deins zurückgesetzt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich habe dein altes Handy *gekauft. Ich lese deine *Notizen.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Ich habe dein altes Handy|gekauft. Ich lese deine|Notizen.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast es vor einer Woche *verkauft. Er ist ein *Fremder.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Unbekannt",
+       "n": 2,
+       "msg": "Ich habe dein altes Handy|gekauft. Ich lese deine|Notizen."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ersatzschlüssel unter dem *Blumentopf. Zweiter Stock. *Stimmt das?",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Ersatzschlüssel: Blumentopf.|Zweiter Stock. Stimmt das?",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Topf steht *wirklich vor deiner Tür. Seit *Jahren.",
+   "keys",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du stehst auf. *Barfuß. Der Flur ist *dunkel.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Draußen im Treppenhaus *knarrt eine Stufe.",
+   "shadow",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Der Haustürcode stand auch *dabei. Er hat *funktioniert.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Haustürcode: 1987.|Hat funktioniert.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "stairsDown",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unten *piept die Haustür. Er ist *schon im Haus.",
+   "stairsDown",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schiebst die *Kette vor. Deine Hände *zittern.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du öffnest deine *Notizen. Eine neue Zeile *erscheint.",
+   "phone",
+   {
+    "who": "Notizen",
+    "info": [
+     "📝 Ersatzschlüssel: Blumentopf",
+     "📝 Haustürcode: 1987",
+     "📝 Neu: Sie hat die Kette vorgelegt"
+    ],
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er schreibt in *deine Notizen. Auf *deinem* Konto.",
+   "phone",
+   {
+    "who": "Notizen",
+    "info": [
+     "📝 Haustürcode: 1987",
+     "📝 Neu: Sie hat die Kette vorgelegt"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast das Handy nie *abgemeldet. Dein Konto *lief weiter.",
+   "phone",
+   {
+    "who": "Konto",
+    "info": [
+     "📱 Altes Handy · verkauft · aktiv"
+    ],
+    "since": "Noch angemeldet seit 8 Tagen",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jede Notiz. Jede *Adresse. Jedes Passwort. *Alles synchron.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "phone",
+      {
+       "who": "Konto",
+       "info": [
+        "📱 Altes Handy · verkauft · aktiv"
+       ],
+       "since": "Noch angemeldet seit 8 Tagen"
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke für den Code. Der Blumentopf auch. Ich komme *wieder.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Danke für den Code.|Ich komme wieder.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du dein altes Handy abgemeldet? Folge mir für Nacht fünfundfünfzig.",
+   "end2",
+   {
+    "cta": "PRÜF DEIN ALTES HANDY",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

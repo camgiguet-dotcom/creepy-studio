@@ -1,0 +1,274 @@
+{
+ "night": 56,
+ "title": "Der Techniker",
+ "format": "linear",
+ "clock": "02:31:07",
+ "rate": "+6%",
+ "caption": "Nacht 56: Um halb drei steht der Techniker der Hausverwaltung vor deiner Tür. Du hast niemanden bestellt. 🔧 Würdest du aufmachen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bin der Techniker. Ich stehe vor deiner *Tür. Mach *auf.",
+   "chat",
+   {
+    "who": "Hausverwaltung",
+    "n": 2,
+    "msg": "Ich bin der Techniker.|Ich stehe vor deiner Tür.|Mach auf.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es ist *halb drei. Die Hausverwaltung schreibt dir *nie.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Hausverwaltung",
+       "n": 2,
+       "msg": "Ich bin der Techniker.|Ich stehe vor deiner Tür.|Mach auf."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Heute hing ein *Zettel im Treppenhaus. Wartung. Bei Fragen: diese *Nummer.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaust durch den *Spion. Ein Mann. Eine *Warnweste.",
+   "peep",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Alle anderen Mieter haben schon *geöffnet. Nur du *nicht.",
+   "chat",
+   {
+    "who": "Hausverwaltung",
+    "n": 2,
+    "msg": "Alle anderen haben schon|geöffnet. Nur du nicht.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Treppenhaus *klappt eine Tür. Dann *noch eine.",
+   "stairsDown",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Herr Krüger hat geöffnet. Jetzt *kenne ich seine Wohnung.",
+   "chat",
+   {
+    "who": "Hausverwaltung",
+    "n": 2,
+    "msg": "Herr Krüger hat geöffnet.|Jetzt kenne ich seine|Wohnung.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die echte *Hausverwaltung an. Nur die *Mailbox. Bis *acht Uhr.",
+   "call",
+   {
+    "who": "Hausverwaltung",
+    "fx": "ring",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er klopft nicht. Er *wartet. Sein Schatten *steht unter deiner Tür.",
+   "feet4",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du vergleichst die Nummer. Auf dem *Zettel. Im Chat. *Dieselbe.",
+   "chat",
+   {
+    "who": "Hausverwaltung",
+    "n": 2,
+    "msg": "Zettel im Treppenhaus:|dieselbe Nummer",
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Hausverwaltung hat den Zettel *nie aufgehängt. *Er* hat es getan.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "peep",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich habe Zeit. Der Zettel hängt *noch. Irgendwann *öffnet jemand.",
+   "chat",
+   {
+    "who": "Hausverwaltung",
+    "n": 2,
+    "msg": "Ich habe Zeit. Der Zettel|hängt noch. Irgendwann|öffnet jemand.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du aufmachen? Ja oder nein? Folge mir für Nacht siebenundfünfzig.",
+   "end2",
+   {
+    "cta": "MACH NIE AUF",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

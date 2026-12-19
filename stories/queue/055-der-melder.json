@@ -1,0 +1,318 @@
+{
+ "night": 55,
+ "title": "Der Melder",
+ "format": "linear",
+ "clock": "02:31:07",
+ "rate": "+6%",
+ "caption": "Nacht 55: Dein Bewegungsmelder meldet jemanden in deiner Küche. Du wohnst allein. 🚨 Würdest du nachsehen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Bewegung erkannt: *Küche. Dein Handy ist im *Schlafzimmer.",
+   "chat",
+   {
+    "who": "Bewegungsmelder",
+    "n": 2,
+    "msg": "Bewegung erkannt: Küche.|Dein Handy: Schlafzimmer.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wohnst *allein. Die Tür ist *abgeschlossen.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hörst *nichts. Nur dein *Herz.",
+   "heart",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *hältst den Atem an. Dein Handy *leuchtet im Dunkeln.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "bedTop",
+      {
+       "dark": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Bewegung erkannt: *Bad.",
+   "chat",
+   {
+    "who": "Bewegungsmelder",
+    "n": 2,
+    "msg": "Bewegung erkannt: Bad.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "hall",
+      {
+       "shadow": 1
+      }
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst die *Polizei. Du *flüsterst. Sie brauchen *zehn Minuten.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jemand geht *langsam durch deine *Wohnung. Ganz ohne Eile.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Bewegung erkannt: *Flur.",
+   "chat",
+   {
+    "who": "Bewegungsmelder",
+    "n": 2,
+    "msg": "Bewegung erkannt: Flur.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du denkst nach. Heute war der *Monteur da. Für die *Küche.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er ging am Nachmittag. Du hast die *Tür gehört. Aber hast du ihn *gehen sehen?",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Nachtmodus startet erst um *zwei Uhr. Vorher war er *still.",
+   "phone",
+   {
+    "who": "Melder",
+    "info": [
+     "🌙 Nachtmodus · aktiv ab 02:00",
+     "🚪 Küche · Bad · Flur"
+    ],
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er ist nie gegangen. Er hat die Tür nur *zugezogen.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Deinen Namen und deine Nummer hatte er vom *Auftragszettel.",
+   "phone",
+   {
+    "who": "Auftrag",
+    "info": [
+     "📋 Küchenmontage",
+     "Kundin: Du · Handynummer"
+    ],
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Schlafzimmer hat keinen *Melder. Ich bin *schon da.",
+   "chat",
+   {
+    "who": "Monteur",
+    "n": 2,
+    "msg": "Dein Schlafzimmer hat|keinen Melder. Ich bin da.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du nachsehen? Ja oder nein? Folge mir für Nacht sechsundfünfzig.",
+   "end2",
+   {
+    "cta": "PRÜF DEINE TÜR",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
