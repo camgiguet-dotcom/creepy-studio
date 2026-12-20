@@ -1,0 +1,248 @@
+{
+ "night": 0,
+ "title": "Das Kellerabteil",
+ "format": "linear",
+ "opening": "treppenhaus",
+ "clock": "21:47:12",
+ "rate": "+6%",
+ "caption": "Nacht 0: In deinem Kellerabteil steht ein fremder Laptop. Er zeigt deine Wohnung. 🔑 Würdest du deinen Schlüssel abgeben?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Im Keller brennt *Licht. In *deinem Abteil.",
+   "keller",
+   {
+    "place": "KELLER",
+    "fx": "creak",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Schloss hängt *offen. Du hast es gestern *abgeschlossen.",
+   "key",
+   {
+    "fx": "lock",
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Zwischen deinen Kisten steht ein *Laptop. Er läuft *noch.",
+   "laptop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Bildschirm: deine *Wohnungstür. Live. Sie steht *offen.",
+   "doorShadow",
+   {
+    "place": "DEINE WOHNUNG",
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jemand geht durch dein *Wohnzimmer. Ganz *ruhig.",
+   "living",
+   {
+    "who": 1,
+    "fx": "steps",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er nimmt deine *Jacke vom Haken.",
+   "coat",
+   {
+    "cuts": [
+     [
+      "living",
+      {
+       "who": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Handy liegt *oben. Auf dem *Küchentisch.",
+   "kitchen",
+   {
+    "place": "KELLER",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann bleibt er stehen. Und schaut genau in die *Kamera.",
+   "cam",
+   {
+    "m": "full",
+    "fx": "static",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Keller geht das Licht *aus.",
+   "sw",
+   {
+    "on": 0,
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Bleib ruhig *unten. Ich bin gleich *fertig.",
+   "laptop",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "keller",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher hat er einen *Schlüssel? Du denkst an den *Aushang im Flur.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Heizung ablesen. Das ganze Haus gab die Schlüssel beim *Hausmeister ab.",
+   "knock",
+   {
+    "cuts": [
+     [
+      "krause",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Laptop öffnet sich eine *Liste. Zwölf Wohnungen. Elf sind *abgehakt.",
+   "phone",
+   {
+    "who": "Hausmeister",
+    "info": [
+     "✅ Wohnung 11 · erledigt",
+     "🔑 Wohnung 12 · heute"
+    ],
+    "cuts": [
+     [
+      "mute",
+      {}
+     ]
+    ],
+    "head": "SCHLÜSSELLISTE",
+    "status": "12 Wohnungen"
+   }
+  ],
+  [
+   "N",
+   "Nur deine *nicht. Über dir knarrt die *Treppe.",
+   "stairsDown",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke fürs *Runterkommen. Jetzt fehlt nur noch der *Keller.",
+   "shadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du deinen Schlüssel *abgeben? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER HAT DEINEN SCHLÜSSEL?"
+   }
+  ]
+ ]
+}

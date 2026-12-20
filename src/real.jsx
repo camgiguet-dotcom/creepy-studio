@@ -3,6 +3,8 @@ import {cl,ez,rnd} from './kit.jsx';
 // FORMAT 2 (2026-12-07) : scènes réalistes, style 2D cinéma (nuit, lumière de téléphone, silhouettes sans visage).
 // Chaque plan : ({t,T,x,clock,hist}) => <g> dans 1080x1920. Sujets au-dessus de y=1250 (sous-titres en bas).
 const F='Inter';
+// date du jour de fabrication (= jour de publication), avant : « 9. Dezember » figé sur toutes les vidéos
+export const today=()=>new Intl.DateTimeFormat('de-DE',{weekday:'long',day:'numeric',month:'long',timeZone:'Europe/Berlin'}).format(new Date());
 let uid=0;const U=p=>p+(++uid%100000);
 const Grad=({id,stops,x2=0,y2=1,r})=>r?<radialGradient id={id} cx=".5" cy=".5" r=".5">{stops.map(([o,c,a=1],i)=><stop key={i} offset={o} stopColor={c} stopOpacity={a}/>)}</radialGradient>:<linearGradient id={id} x1="0" y1="0" x2={x2} y2={y2}>{stops.map(([o,c,a=1],i)=><stop key={i} offset={o} stopColor={c} stopOpacity={a}/>)}</linearGradient>;
 export const Light=({x,y,rx,ry=rx,c,o=1})=>{const id=U('l');return <g opacity={o}><defs><Grad id={id} r stops={[[0,c,.9],[.35,c,.35],[1,c,0]]}/></defs><ellipse cx={x} cy={y} rx={rx} ry={ry} fill={`url(#${id})`}/></g>};
@@ -34,7 +36,7 @@ export const Phone=({t,T,x,clock,hist=[],children})=>{const ring=x.n===0;const i
   {/* fond */}
   <rect x={176} y={420} width={728} height={1100} fill="#0d0f14"/>
   {Array.from({length:40},(_,i)=><circle key={i} cx={200+rnd(i)*680} cy={440+rnd(i+9)*1060} r={3} fill="#1a1d26"/>)}
-  {x.info&&<g><text x={540} y={500} fontFamily={F} fontWeight={700} fontSize={34} fill="#9aa3b5" textAnchor="middle">VERKNÜPFTE GERÄTE</text>{x.info.map((row,i)=>{const hot=/aktiv/i.test(row);const a=cl((t-.15*i)/.2);return <g key={i} opacity={a}><rect x={210} y={560+i*150} width={660} height={120} rx={24} fill={hot?'#3a1418':'#1b1e28'} stroke={hot?'#e8283c':'none'} strokeWidth={4}/><text x={250} y={634+i*150} fontFamily={F} fontSize={36} fill={hot?'#ff6b78':'#e8eaf2'}>{row}</text></g>})}{x.since&&<text x={540} y={620+x.info.length*150} fontFamily={F} fontWeight={700} fontSize={44} fill="#ff6b78" textAnchor="middle" opacity={cl(t/.2)}>{x.since}</text>}</g>}
+  {x.info&&<g><text x={540} y={500} fontFamily={F} fontWeight={700} fontSize={34} fill="#9aa3b5" textAnchor="middle">{x.head||'VERKNÜPFTE GERÄTE'}</text>{x.info.map((row,i)=>{const hot=/aktiv/i.test(row);const a=cl((t-.15*i)/.2);return <g key={i} opacity={a}><rect x={210} y={560+i*150} width={660} height={120} rx={24} fill={hot?'#3a1418':'#1b1e28'} stroke={hot?'#e8283c':'none'} strokeWidth={4}/><text x={250} y={634+i*150} fontFamily={F} fontSize={36} fill={hot?'#ff6b78':'#e8eaf2'}>{row}</text></g>})}{x.since&&<text x={540} y={620+x.info.length*150} fontFamily={F} fontWeight={700} fontSize={44} fill="#ff6b78" textAnchor="middle" opacity={cl(t/.2)}>{x.since}</text>}</g>}
   {!x.info&&laid.map(([m,L,yy],i)=><Bubble key={i} y={yy} lines={L} me={m.me} o={i===laid.length-1&&cur?cl(t/.12):.85} s={i===laid.length-1&&cur?.85+.15*ez(t/.18):1}/>)}
   {ring&&<g transform="translate(118 1150)"><rect width={150} height={80} rx={40} fill="#262833"/>{[0,1,2].map(i=><circle key={i} cx={42+i*34} cy={40} r={10} fill="#c9cdd8" opacity={.35+.65*Math.max(0,Math.sin(T*9-i*.9))}/>)}</g>}
   <rect x={200} y={1530} width={600} height={74} rx={37} fill="#1d2029"/><text x={240} y={1578} fontFamily={F} fontSize={30} fill="#6c7385">Nachricht</text><circle cx={850} cy={1567} r={37} fill="#1f6f5c"/>
@@ -51,7 +53,7 @@ const lockscreen=({t,T,x,clock})=>{const sh=vibA(x,t);const a=ez(t/.25);return <
  <Shake t={T} a={sh}><g transform={`rotate(${-3+Math.sin(T*.6)} 540 900)`}><rect x={150} y={170} width={780} height={1500} rx={96} fill="#0c0c10" stroke="#2b2d36" strokeWidth={10}/>
  <defs><linearGradient id="wp" x1="0" y1="0" x2=".6" y2="1"><stop offset="0" stopColor="#1b2350"/><stop offset=".6" stopColor="#3a1f4d"/><stop offset="1" stopColor="#0d0f1c"/></linearGradient></defs>
  <rect x={176} y={196} width={728} height={1448} rx={74} fill="url(#wp)"/>
- <text x={540} y={420} fontFamily={F} fontSize={34} fill="#dfe3ff" textAnchor="middle">{x.day||'Dienstag, 9. Dezember'}</text>
+ <text x={540} y={420} fontFamily={F} fontSize={34} fill="#dfe3ff" textAnchor="middle">{x.day||today()}</text>
  <text x={540} y={600} fontFamily={F} fontWeight={700} fontSize={190} fill="#f4f5ff" textAnchor="middle">{(clock||'02:47').slice(0,5)}</text>
  <g opacity={a} transform={`translate(0 ${30*(1-a)})`}><rect x={208} y={700} width={664} height={170+wrap(x.msg).length*44} rx={40} fill="#ffffff" opacity={.16}/><rect x={240} y={732} width={56} height={56} rx={14} fill={x.avatar||'#3aa35b'}/><text x={318} y={772} fontFamily={F} fontWeight={700} fontSize={32} fill="#fff">{x.who||'Nachricht'}</text><text x={840} y={772} fontFamily={F} fontSize={26} fill="#dfe3ff" textAnchor="end">jetzt</text>{wrap(x.msg).map((l,i)=><text key={i} x={244} y={840+i*44} fontFamily={F} fontSize={36} fill="#fff">{l}</text>)}</g>
  </g></Shake>
@@ -82,7 +84,7 @@ const bedTop=({t,T,x})=>{const br=Math.sin(T*1.6);const glow=x.dark?0:1;const sh
  <rect x={200} y={310} width={330} height={190} rx={60} fill="#d9d6e6"/><rect x={550} y={310} width={330} height={190} rx={60} fill="#d4d1e2"/>
  <rect x={200} y={310} width={330} height={190} rx={60} fill="#5b6aa0" opacity={.45}/><rect x={550} y={310} width={330} height={190} rx={60} fill="#5b6aa0" opacity={.45}/>
  {/* lui (gauche) : dort sur le côté, dos tourné */}
- <g transform={`translate(360 ${420+2*br})`}><path d="M-150 120 Q-160 40 -60 20 L80 20 Q170 40 160 140 Z" fill="#4a3f57"/><g transform="translate(-10 -40) rotate(-12)"><ellipse rx={66} ry={78} fill="#c28f72"/><g transform="translate(6 -8)"><Hair c="#2a1d17"/></g><path d="M-60 30 q-14 22 4 34" stroke="#a87660" strokeWidth={10} fill="none"/></g></g>
+ {!x.solo&&<g><g transform={`translate(360 ${420+2*br})`}><path d="M-150 120 Q-160 40 -60 20 L80 20 Q170 40 160 140 Z" fill="#4a3f57"/><g transform="translate(-10 -40) rotate(-12)"><ellipse rx={66} ry={78} fill="#c28f72"/><g transform="translate(6 -8)"><Hair c="#2a1d17"/></g><path d="M-60 30 q-14 22 4 34" stroke="#a87660" strokeWidth={10} fill="none"/></g></g></g>}
  {/* toi (droite) : tête + bras qui tient le téléphone */}
  <g transform="translate(720 420)"><path d="M-150 130 Q-150 40 -60 26 L70 26 Q160 40 160 140 Z" fill="#5a4a6e"/><g transform="translate(0 -40) rotate(6)"><ellipse rx={64} ry={76} fill="#d3a487"/><g transform="translate(-4 -14)"><Hair c="#6b3f26" len={1.4}/></g></g></g>
  {/* couette */}
