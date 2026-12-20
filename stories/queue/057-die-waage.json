@@ -1,0 +1,289 @@
+{
+ "night": 57,
+ "title": "Die Waage",
+ "format": "linear",
+ "clock": "02:31:07",
+ "rate": "+6%",
+ "caption": "Nacht 57: Deine Waage meldet 84 Kilo. Du wiegst 60 und wohnst allein. ⚖️ Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neue Messung: *84,2{vierundachtzig Komma zwei} Kilo. Benutzer: *Gast.",
+   "chat",
+   {
+    "who": "Waage",
+    "n": 2,
+    "msg": "Neue Messung: 84,2 kg|Benutzer: Gast",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wiegst *sechzig Kilo. Du wohnst *allein.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Waage",
+       "n": 2,
+       "msg": "Neue Messung: 84,2 kg|Benutzer: Gast"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Waage steht im *Bad. Ein paar Schritte von deinem Bett.",
+   "bath",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hörst *nichts. Nur dein Herz.",
+   "heart",
+   {
+    "fx": "breath",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter deiner Tür geht *Licht an. Das Badlicht.",
+   "feet4",
+   {
+    "fx": "lamp",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neue Messung: *83,9{dreiundachtzig Komma neun} Kilo. Benutzer: *Gast.",
+   "chat",
+   {
+    "who": "Waage",
+    "n": 2,
+    "msg": "Neue Messung: 83,9 kg|Benutzer: Gast",
+    "fx": "ding",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du öffnest den Verlauf. *Einundzwanzig Messungen. Alle von *Gast.",
+   "chat",
+   {
+    "who": "Waage",
+    "n": 2,
+    "msg": "21 Messungen: Gast|Immer um 11:20 Uhr",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jeden Tag um *elf. Wenn du im *Büro bist.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der *Vormieter. Lukas. Er hat nie den *Schlüssel abgegeben.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Waage hat er *dagelassen. Er wiegt sich auf *seiner Waage.",
+   "bath",
+   {
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du solltest in *Hamburg sein. Du bist *früher gekommen.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "bedTop",
+      {
+       "dark": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er wohnt *tagsüber bei dir. *Niemand weiß, dass du da bist.",
+   "sofa",
+   {
+    "z": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Badlicht geht *aus. Dann *Schritte. Zu deiner Tür.",
+   "shadow",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bin kein Gast. Ich *wohne hier. Du bist nur *zu Besuch.",
+   "chat",
+   {
+    "who": "Unbekannt",
+    "n": 2,
+    "msg": "Ich bin kein Gast.|Ich wohne hier.|Du bist nur zu Besuch.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du die Schlösser getauscht? Ja oder nein? Folge mir für Nacht achtundfünfzig.",
+   "end2",
+   {
+    "cta": "TAUSCH DEIN SCHLOSS",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

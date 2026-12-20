@@ -1,0 +1,320 @@
+{
+ "night": 58,
+ "title": "Lenas Stimme",
+ "format": "linear",
+ "clock": "02:31:07",
+ "rate": "+6%",
+ "caption": "Nacht 58: Deine Schwester steht vor der Tür. Sie liegt in Köln im Bett. 🎙️ Hättest du aufgemacht?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Ich bin's, Lena. Handy weg. Ich *stehe unten. Mach auf!",
+   "chat",
+   {
+    "who": "Lena (neue Nummer)",
+    "n": 2,
+    "msg": "Ich bin's, Lena. Handy weg.|Ich stehe unten. Mach auf!",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Lena schrieb um zehn: Gute Nacht. Aus *Köln. Du wohnst in *Stuttgart.",
+   "chat",
+   {
+    "who": "Lena",
+    "n": 2,
+    "msg": "Gute Nacht! Bin im Bett.|Gruß aus Köln",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die *Gegensprechanlage klingelt. Lang.",
+   "hall",
+   {
+    "fx": "bell",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Schwesterchen? *Mach auf. Mir ist *kalt.",
+   "chat",
+   {
+    "who": "Haustür",
+    "n": 2,
+    "msg": "Schwesterchen? Mach auf.|Mir ist kalt.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das ist *Lenas Stimme. Jedes Wort. Sogar ihr *Lachen.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "hall",
+      {
+       "shadow": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst sie an. Es *klingelt. Und klingelt.",
+   "call",
+   {
+    "who": "Lena",
+    "fx": "ring",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "heart",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Warum rufst du mich *an? Ich stehe doch *vor dir.",
+   "chat",
+   {
+    "who": "Haustür",
+    "n": 2,
+    "msg": "Warum rufst du mich an?|Ich stehe doch vor dir.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann ruft *Lena zurück. Verschlafen. *Echt.",
+   "call",
+   {
+    "who": "Lena",
+    "fx": "ring",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Was ist los? Ich liege seit *elf im Bett. In *Köln.",
+   "chat",
+   {
+    "who": "Lena",
+    "n": 2,
+    "msg": "Was ist los? Ich liege|seit elf im Bett. In Köln.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann *redet da unten *nicht Lena.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Fünf Sekunden aus ihren *Storys reichen. Eine Stimme *zum Nachbauen.",
+   "laptop",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Lenas Konto ist *übernommen. Er kennt deine *Adresse aus ihren Chats.",
+   "phone",
+   {
+    "who": "Lena",
+    "fx": "vib",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ],
+     [
+      "laptop",
+      {
+       "who": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Neue Nummer. *Handy weg. Das war der erste *Satz.",
+   "chat",
+   {
+    "who": "Lena (neue Nummer)",
+    "n": 2,
+    "msg": "Ich bin's, Lena. Handy weg.|Ich stehe unten. Mach auf!",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es klingelt wieder. Dann *Schritte im Treppenhaus.",
+   "shadow",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Nicht schlimm, Schwesterchen. *Jemand aus dem Haus macht *immer auf.",
+   "chat",
+   {
+    "who": "Haustür",
+    "n": 2,
+    "msg": "Nicht schlimm.|Jemand aus dem Haus|macht immer auf.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du auf Lenas Stimme reinfallen? Ja oder nein? Folge mir für Nacht neunundfünfzig.",
+   "end2",
+   {
+    "cta": "SPRICH EIN CODEWORT AB",
+    "fx": "hit"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "night": 59,
+ "title": "Die Laufrunde",
+ "format": "linear",
+ "clock": "02:31:07",
+ "rate": "+6%",
+ "caption": "Nacht 59: Ein Fremder schreibt dir, wie du gestern gelaufen bist. Er war dicht hinter dir. 🏃 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es ist *2:31{zwei Uhr einunddreißig} nachts. Dein Handy *vibriert.",
+   "bedTop",
+   {
+    "vib": 1,
+    "fx": "vib",
+    "place": "SCHLAFZIMMER",
+    "cuts": [
+     [
+      "lockscreen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du bist gestern *schneller gelaufen. Ich war *dreißig Meter hinter dir.",
+   "chat",
+   {
+    "who": "Tobi",
+    "n": 2,
+    "msg": "Du bist gestern schneller|gelaufen. Ich war nur|dreißig Meter hinter dir.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du bist *allein gelaufen. Im Dunkeln. *Keiner war da.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "chat",
+      {
+       "who": "Tobi",
+       "n": 2,
+       "msg": "Ich war nur|dreißig Meter hinter dir."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Rote Mütze. Graue Jacke. Dein linker Schuh war *offen.",
+   "chat",
+   {
+    "who": "Tobi",
+    "n": 2,
+    "msg": "Rote Mütze. Graue Jacke.|Linker Schuh offen.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "hall",
+      {
+       "shadow": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du kennst *keinen Tobi. Du *kennst nur die Strecke.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dienstag, Donnerstag, Samstag. Immer *sechs Uhr fünfzehn.",
+   "cal",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dienstag ist in vier Stunden. Ich *wärme mich schon auf.",
+   "chat",
+   {
+    "who": "Tobi",
+    "n": 2,
+    "msg": "Dienstag ist in vier Stunden.|Ich wärme mich schon auf.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du öffnest die *Lauf-App. Dein Profil ist *öffentlich.",
+   "lockscreen",
+   {
+    "who": "Lauf-App",
+    "msg": "Morgenlauf · 6,2 km|Öffentlich",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Start: *Weberstraße vierzehn. Ziel: Weberstraße vierzehn.",
+   "chat",
+   {
+    "who": "Lauf-App",
+    "n": 2,
+    "msg": "Start: Weberstraße 14|Ziel: Weberstraße 14",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jeder sieht die Karte. Jeder sieht: Dein Lauf *beginnt vor deiner Tür.",
+   "outside",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Tobi folgt dir seit *einundzwanzig Tagen.",
+   "chat",
+   {
+    "who": "Lauf-App",
+    "n": 2,
+    "msg": "Tobi folgt dir|seit 21 Tagen.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er kennt deine *Zeiten. Deine Route. Deinen *Startpunkt.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unten fällt die *Haustür ins Schloss. Schritte *im Treppenhaus.",
+   "shadow",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Sonnenaufgangsfoto. Zweiter Stock. *Fenster links.",
+   "chat",
+   {
+    "who": "Tobi",
+    "n": 2,
+    "msg": "Dein Sonnenaufgangsfoto.|Zweiter Stock. Fenster links.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neue Aktivität von *Tobi. Start: *deine Haustür. Dauer: läuft noch.",
+   "chat",
+   {
+    "who": "Lauf-App",
+    "n": 2,
+    "msg": "Neue Aktivität: Tobi|Start: deine Haustür|Dauer: läuft noch",
+    "fx": "ding",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ist dein Lauf öffentlich? Ja oder nein? Folge mir für Nacht sechzig.",
+   "end2",
+   {
+    "cta": "PRÜF DEIN PROFIL",
+    "fx": "hit"
+   }
+  ]
+ ]
+}
