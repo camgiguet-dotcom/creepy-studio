@@ -1,0 +1,209 @@
+{
+ "night": 61,
+ "title": "Die Garderobe",
+ "format": "linear",
+ "opening": "heimweg",
+ "clock": "18:20:10",
+ "rate": "+6%",
+ "caption": "Nacht 61: Auf dem Heimweg tritt jemand genau in deine Spuren im Schnee. Dein Mantel piept. 🧥 Wann hast du zuletzt deine Jacke durchsucht?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Neben deinen *Spuren im Schnee läuft *eine zweite.",
+   "snow",
+   {
+    "place": "HALTESTELLE",
+    "fx": "steps",
+    "cuts": [
+     [
+      "tracks",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Heute früh hast du eine *Warnung weggewischt. Unbekanntes *Gerät.",
+   "lockscreen",
+   {
+    "who": "Handy",
+    "msg": "Unbekanntes Gerät|reist mit dir.",
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst um die *Ecke. Die Schritte *rennen mit.",
+   "run",
+   {
+    "place": "STRASSE",
+    "car": 1,
+    "cuts": [
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *stehst still. Die Schritte *auch. Zwanzig Meter *hinter dir.",
+   "outside",
+   {
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Hausflur *wartest du. Dann *piept dein Mantel.",
+   "hall",
+   {
+    "place": "HAUSFLUR",
+    "fx": "ding",
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schüttelst ihn *aus. Nichts. Dann tastest du das *Futter.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "cal",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Saum steckt etwas *Hartes. Mit fremdem *Faden eingenäht.",
+   "coat",
+   {
+    "light": "#9fc4ff",
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es ist kein Knopf. Es ist ein *Sender. Klein wie eine *Münze.",
+   "ausweis",
+   {
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Weihnachtsfeier. Dein Mantel hing *drei Stunden. In der *Garderobe.",
+   "friends",
+   {
+    "cuts": [
+     [
+      "dinner",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Gerät gefunden. Standort: *bei dir. Gesendet seit: *drei Tagen.",
+   "phone",
+   {
+    "who": "Handy",
+    "head": "GEFUNDENE GERÄTE",
+    "info": [
+     "📍 Unbekannt · bei dir",
+     "🕐 Seit 3 Tagen"
+    ],
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unten *schlägt die Haustür. Langsame Schritte im *Treppenhaus.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "place": "TREPPENHAUS",
+    "fx": "creak",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wirfst ihn in den *Müll. Zu *spät. Er kennt deine Tür.",
+   "trash",
+   {
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Wirf ihn *ruhig weg. Dritter Stock, *links. Ich bin *gleich da.",
+   "shadow",
+   {
+    "empty": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wann hast du zuletzt deine Jacke *durchsucht? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "PRÜF DEINEN MANTEL"
+   }
+  ]
+ ]
+}

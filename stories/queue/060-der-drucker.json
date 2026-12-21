@@ -1,0 +1,219 @@
+{
+ "night": 60,
+ "title": "Der Drucker",
+ "format": "linear",
+ "opening": "arbeit",
+ "clock": "22:15:40",
+ "rate": "+6%",
+ "caption": "Nacht 60: Im leeren Büro druckt der Drucker Fotos von dir. Von deinem Auto und deiner Haustür. 🖨️ Würdest du den Zettel am Gerät abnehmen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Der Drucker springt *an. Du hast nichts *gedruckt.",
+   "desk",
+   {
+    "place": "BÜRO",
+    "fx": "hit",
+    "cuts": [
+     [
+      "run",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Am Gerät klebt ein *Zettel. Besucher drucken per *Mail.",
+   "ausweis",
+   {
+    "fx": "ding",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das erste Blatt zeigt *dein Auto. Auf deinem *Parkplatz.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das zweite zeigt deine *Haustür. Von *draußen.",
+   "outside",
+   {
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das dritte: dein *Küchenfenster. Mit *Licht.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "wave",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das vierte zeigt *dieses Büro. Von *innen.",
+   "cam",
+   {
+    "m": "full",
+    "fx": "static",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Flur geht das *Licht aus. Eine Lampe nach der *anderen.",
+   "sw",
+   {
+    "on": 0,
+    "fx": "hit",
+    "cuts": [
+     [
+      "stairsDown",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst zur *Glastür. Sie ist *verriegelt.",
+   "run",
+   {
+    "place": "FLUR",
+    "fx": "lock",
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Neuer Druckauftrag. Absender: *Besucher. Inhalt: *du, gerade eben.",
+   "chat",
+   {
+    "who": "Drucker",
+    "n": 2,
+    "msg": "Neuer Druckauftrag:|Foto von dir. Jetzt.",
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter dem Glas *steht jemand. Er hält ein *Handy hoch.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher kennt er *alles? Du denkst an den *Zettel.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "photo",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jeder Besucher darf *drucken. Auch der Praktikant, den du *nicht übernommen hast.",
+   "sit2",
+   {
+    "place": "BÜRO",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er saß *monatelang an deinem Nebentisch. Er kennt *jeden Weg.",
+   "list",
+   {
+    "empty": 1,
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Der Aufzug *kommt. Setz dich *hin. Ich habe dir etwas *gedruckt.",
+   "doorGap",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "cop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du den Zettel am Drucker *abnehmen? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "DRUCKER SICHERN"
+   }
+  ]
+ ]
+}

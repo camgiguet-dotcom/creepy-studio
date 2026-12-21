@@ -1,0 +1,202 @@
+{
+ "night": 62,
+ "title": "Der Samstagsgast",
+ "format": "linear",
+ "opening": "morgen",
+ "clock": "06:40:30",
+ "rate": "+6%",
+ "caption": "Nacht 62: Samstagmorgen ist deine Kaffeemaschine schon warm. Du hast sie nicht angemacht. ☕ Hast du das Schloss deiner Wohnung tauschen lassen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Die Kaffeemaschine ist noch *warm. Du hast sie nicht *angemacht.",
+   "kitchen",
+   {
+    "o": 1,
+    "place": "KÜCHE",
+    "fx": "ding",
+    "cuts": [
+     [
+      "sink",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Neben der Spüle steht eine *Tasse. Mit *Lippenabdruck.",
+   "sink",
+   {
+    "cuts": [
+     [
+      "dinner",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Stuhl ist *schief gerückt. Das Brot ist *angeschnitten.",
+   "dinner",
+   {
+    "cuts": [
+     [
+      "sit2",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Müll liegt eine *Tüte. Vom Bäcker. Für *Wendt, dritter Stock.",
+   "trash",
+   {
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gehst durch die *Wohnung. Das Bad ist *feucht.",
+   "bath",
+   {
+    "place": "BAD",
+    "cuts": [
+     [
+      "mirror",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Flur *glänzen nasse Schuhabdrücke. Sie führen zur *Wohnungstür.",
+   "hall",
+   {
+    "place": "FLUR",
+    "cuts": [
+     [
+      "feet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Tür war *abgeschlossen. Der Schlüssel steckt *noch.",
+   "key",
+   {
+    "fx": "lock",
+    "h": 1,
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter der Tür schiebt sich ein *Zettel. Saubere *Handschrift.",
+   "slip",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Die Tasse steht *links. Nicht *rechts. Seit *acht Jahren.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "place": "TREPPENHAUS",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf deinem Briefkasten klebt *noch ein Name. Nicht *deiner.",
+   "ausweis",
+   {
+    "cuts": [
+     [
+      "photo",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Vormieter. Die Hausverwaltung hat das *Schloss nie *getauscht.",
+   "krause",
+   {
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter dir *knarrt ein Stuhl. Es riecht nach *Kaffee und nasser Wolle.",
+   "sofaBack",
+   {
+    "who": 1,
+    "place": "KÜCHE",
+    "cuts": [
+     [
+      "living",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Setz dich. Der Kaffee wird *kalt. Ich bin *Herr Wendt.",
+   "shadow",
+   {
+    "empty": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du das Schloss deiner Wohnung *tauschen lassen? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SCHLOSS TAUSCHEN"
+   }
+  ]
+ ]
+}
