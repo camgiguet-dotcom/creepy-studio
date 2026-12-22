@@ -1,0 +1,216 @@
+{
+ "night": 64,
+ "title": "Die Rückbank",
+ "format": "linear",
+ "opening": "kamera",
+ "clock": "13:15:40",
+ "rate": "+6%",
+ "caption": "Nacht 64: Deine Dashcam zeigt einen Mann auf deinem Rücksitz. Er liest deine Papiere. 🚗 Hättest du deinen Wagen abgeschlossen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Die Dashcam meldet *Bewegung. Auf deinem *Rücksitz.",
+   "cam",
+   {
+    "m": "full",
+    "place": "KANTINE",
+    "fx": "ding",
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Auto steht im Parkhaus. Heute früh *blinkte nichts. Du hast nicht *hingesehen.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "keys",
+      {
+       "h": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ein Mann sitzt *ganz ruhig. Er isst ein *Brötchen.",
+   "cam",
+   {
+    "m": "full",
+    "cuts": [
+     [
+      "dinner",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann öffnet er das *Handschuhfach. Er liest deinen *Fahrzeugschein.",
+   "ausweis",
+   {
+    "fx": "static",
+    "cuts": [
+     [
+      "cam",
+      {
+       "m": "full"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er fotografiert deine *Adresse. Dann den *Parkausweis. Mit deinem Namen.",
+   "bon",
+   {
+    "cuts": [
+     [
+      "ausweis",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst die *Rampe runter. Dein Auto steht ganz *hinten.",
+   "run",
+   {
+    "place": "PARKHAUS",
+    "fx": "steps",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du drückst auf den *Schlüssel. Der Blinker bleibt *dunkel.",
+   "keys",
+   {
+    "h": 1,
+    "fx": "lock",
+    "cuts": [
+     [
+      "key",
+      {
+       "h": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Sitz liegt dein *Parkausweis. Mit einem *Zettel.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter dir hallen *Schritte. Zwischen den *Säulen steht ein Schatten.",
+   "feet4",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ein Störsender. Er blockt dein *Funksignal. Jeder Wagen in der Reihe bleibt *offen.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "keller",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er braucht nur *einen offenen Wagen. Mit einer *Adresse im Handschuhfach.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst zum *Aufzug. Er fährt ohne dich *hoch.",
+   "run",
+   {
+    "cuts": [
+     [
+      "sw",
+      {
+       "on": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke für die *Adresse, Jana. Dein Auto *bringe ich dir. Heute Abend. Vor deine *Tür.",
+   "doorGap",
+   {
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hättest du den Wagen *abgeschlossen? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "PRÜF DEIN AUTO"
+   }
+  ]
+ ]
+}

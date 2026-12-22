@@ -1,0 +1,203 @@
+{
+ "night": 65,
+ "title": "Die Rückwand",
+ "format": "linear",
+ "opening": "geraeusch",
+ "clock": "23:58:10",
+ "rate": "+6%",
+ "caption": "Nacht 65: In deinem Schrank klopft es. Die Nachbarwohnung ist leer. 🚪 Hast du je hinter deinen Schrank geschaut?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Im Schrank *klopft es. Dreimal. Dann *wartet es.",
+   "closet",
+   {
+    "place": "FLUR",
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Schrank steht an der Wand zur *Nachbarwohnung. Die seit Wochen *leer ist.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du legst das *Ohr ans Holz. Jemand *atmet. Ganz nah.",
+   "closet",
+   {
+    "z": 2,
+    "cuts": [
+     [
+      "feet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Bügel *klirren. Der Schrank *wackelt. Von *innen.",
+   "closet",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du reißt die Tür *auf. Die Kleider *hängen still. Die Rückwand ist *warm.",
+   "closet",
+   {
+    "z": 1,
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst ins *Wohnzimmer. Hinter dir fällt ein *Bügel.",
+   "sofa",
+   {
+    "place": "WOHNZIMMER",
+    "fx": "steps",
+    "cuts": [
+     [
+      "living",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Vermieter schreibt: Nebenan *vermietet. Ferienwohnung. Ab *heute.",
+   "lockscreen",
+   {
+    "who": "Vermieter",
+    "msg": "Nebenan ab heute|vermietet. Kurzzeit.",
+    "cuts": [
+     [
+      "tv",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das war früher *eine Wohnung. Dein Schrank steht vor einem *Durchgang. Nur zugestellt.",
+   "photo",
+   {
+    "cuts": [
+     [
+      "friends",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hat den Durchgang *gefunden. Der Gast von *nebenan. Er war schon in deinem *Schlafzimmer.",
+   "wecker",
+   {
+    "cuts": [
+     [
+      "under",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Klopfen wechselt. Jetzt an der *Wohnungstür. Leise. *Höflich.",
+   "knock",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaust durch den *Spion. Ein Mann mit *Koffer. Er lächelt *freundlich.",
+   "peephole",
+   {
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er wartet nicht *länger. Du hast heute *nicht abgeschlossen. Der Knauf *dreht sich.",
+   "key",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bleibe bis *Sonntag. Lass den Schrank einfach *offen. Ich komme *durch.",
+   "shadow",
+   {
+    "empty": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "closet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du je *hinter deinen Schrank geschaut? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SCHAU HINTER DEN SCHRANK"
+   }
+  ]
+ ]
+}

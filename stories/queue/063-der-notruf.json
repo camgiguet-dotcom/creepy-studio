@@ -1,0 +1,217 @@
+{
+ "night": 63,
+ "title": "Der Notruf",
+ "format": "linear",
+ "opening": "treppenhaus",
+ "clock": "19:48:20",
+ "rate": "+6%",
+ "caption": "Nacht 63: Der Aufzug bleibt stehen. Eine Stimme aus dem Lautsprecher kennt deinen Vornamen. 🛗 Würdest du den Notknopf drücken?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Der Aufzug *bleibt stehen. Zwischen dem dritten und *vierten Stock.",
+   "well",
+   {
+    "place": "TREPPENHAUS",
+    "fx": "creak",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Notruf verbunden. Bitte *bleiben Sie ruhig.",
+   "radio",
+   {
+    "cuts": [
+     [
+      "sw",
+      {
+       "on": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Hallo Jana. Fünfter Stock, *links. Wie jeden *Freitag.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "radio",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast keinen Knopf *gedrückt. Er blinkt *trotzdem. Jemand hat ihn *ausgelöst.",
+   "sw",
+   {
+    "on": 1,
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du trägst freitags *Wein. Heute zwei *Flaschen. Für wen?",
+   "bon",
+   {
+    "cuts": [
+     [
+      "trash",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Über dir *kratzt es. Die Lampe flackert *aus.",
+   "well",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "sw",
+      {
+       "on": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du suchst die *Kamera. Ein schwarzes *Auge. Neben dem Spiegel.",
+   "cam",
+   {
+    "m": "full",
+    "cuts": [
+     [
+      "mirror",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich sehe dich *seit Monaten. Du zuckst immer bei *Stockwerk drei.",
+   "cam",
+   {
+    "m": "full",
+    "fx": "static",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter dir *öffnet sich eine Tür. Jemand rennt die *Treppe hoch.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "fx": "steps",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Wartungsfirma. Er sieht jede *Kamera. Er hält jeden *Aufzug an. Nachts *allein.",
+   "laptop",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Und er hat den *Generalschlüssel. Der Lift *ruckelt. Die Tür geht *auf.",
+   "key",
+   {
+    "h": 1,
+    "fx": "lock",
+    "cuts": [
+     [
+      "keller",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Deine Wohnungstür steht *offen. Im Flur brennt *Licht.",
+   "doorGap",
+   {
+    "place": "WOHNUNG",
+    "cuts": [
+     [
+      "hall",
+      {
+       "shadow": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Willkommen zu Hause, Jana. Ich habe den *Wein schon *geöffnet.",
+   "shadow",
+   {
+    "empty": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Würdest du im Aufzug den *Notknopf drücken? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER SIEHT DEINEN LIFT?"
+   }
+  ]
+ ]
+}
