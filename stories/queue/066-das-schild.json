@@ -1,0 +1,218 @@
+{
+ "night": 66,
+ "title": "Das Schild",
+ "format": "linear",
+ "opening": "fenster",
+ "clock": "20:12:05",
+ "rate": "+6%",
+ "caption": "Nacht 66: Gegenüber hält jemand ein Schild mit deinem Namen hoch. 🪟 Hast du ein Foto von deinem Fenster online?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Gegenüber hält jemand ein *Schild hoch. Darauf steht *dein Name.",
+   "sofaBack",
+   {
+    "place": "WOHNZIMMER",
+    "fx": "hit",
+    "cuts": [
+     [
+      "wave",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dritter Stock. Genau auf *deiner Höhe. Im Zimmer ist es *dunkel.",
+   "street",
+   {
+    "cuts": [
+     [
+      "living",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gehst in die *Küche. Dein Handy *summt. Unbekannte Nummer.",
+   "kitchen",
+   {
+    "fx": "vib",
+    "place": "KÜCHE",
+    "cuts": [
+     [
+      "lockscreen",
+      {
+       "who": "Unbekannt",
+       "msg": "Zieh den Vorhang|nicht zu."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Zieh den Vorhang *nicht zu. Ich sehe dich so *gern.",
+   "hall",
+   {
+    "cuts": [
+     [
+      "wave",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du löschst das *Licht. Er richtet eine *Lampe auf sein Schild.",
+   "sw",
+   {
+    "on": 0,
+    "place": "WOHNZIMMER",
+    "fx": "hit",
+    "cuts": [
+     [
+      "wave",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jetzt steht dort deine *Straße. Deine *Hausnummer. Dein Stock.",
+   "sofaBack",
+   {
+    "cuts": [
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Seit Montag schreiben dir *Fremde. Du hast keinem *geantwortet.",
+   "laptop",
+   {
+    "cuts": [
+     [
+      "mute",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann ist sein Fenster *leer. Unten *schlägt eine Tür.",
+   "wave",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schritte im Treppenhaus. *Stockwerk für Stockwerk. Sie werden *langsamer.",
+   "stairsDown",
+   {
+    "fx": "steps",
+    "place": "TREPPENHAUS",
+    "empty": 1,
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schleichst zur *Tür. Im Spion: *niemand.",
+   "outside",
+   {
+    "place": "WOHNUNGSTÜR",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter der Tür rutscht ein *Blatt durch. Dein *Inserat. Ausgedruckt.",
+   "slip",
+   {
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wohnungstausch. Dein Foto vom *Fenster. Mit Straße und *Kirchturm.",
+   "laptop",
+   {
+    "place": "WOHNZIMMER",
+    "cuts": [
+     [
+      "sofaBack",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Foto verriet das Haus. Er mietete die *Ferienwohnung gegenüber.",
+   "street",
+   {
+    "cuts": [
+     [
+      "wave",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Tausch angenommen, Mara. Ich stehe *vor deiner Tür.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du dein *Fenster schon mal fotografiert? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WAS ZEIGT DEIN FOTO?"
+   }
+  ]
+ ]
+}

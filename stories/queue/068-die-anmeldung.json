@@ -1,0 +1,202 @@
+{
+ "night": 68,
+ "title": "Die Anmeldung",
+ "format": "linear",
+ "opening": "behauptung",
+ "clock": "09:10:20",
+ "rate": "+6%",
+ "caption": "Nacht 68: Laut Amt wohnt in deiner Wohnung ein fremder Mann. 🏠 Wen hast du nie abgemeldet?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Laut Amt wohnt in deiner Wohnung ein *Herr Kruse.",
+   "ausweis",
+   {
+    "place": "BÜRGERAMT",
+    "fx": "ding",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Beamtin dreht den *Bildschirm. Seit neun Jahren *gemeldet. Bei dir.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "ausweis",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du kennst den Namen. Briefe für *Kruse. Du wirfst sie *immer weg.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst zum *Haus. Am Klingelschild klebt ein *zweiter Name.",
+   "street",
+   {
+    "place": "HAUSTÜR",
+    "fx": "steps",
+    "car": 1,
+    "cuts": [
+     [
+      "outside",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Briefkasten liegt ein *Zettel. Handschrift. *Bin wieder da.",
+   "slip",
+   {
+    "place": "TREPPENHAUS",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Deine Tür ist *nicht abgeschlossen. Drinnen *läuft Wasser.",
+   "doorGap",
+   {
+    "fx": "creak",
+    "place": "WOHNUNG",
+    "cuts": [
+     [
+      "bath",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf deinem Sofa liegt ein *fremder Mantel. Im Flur *nasse Schuhe.",
+   "sofa",
+   {
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du bist die *Neue, oder? Keine Sorge. Ich war nur *lange weg.",
+   "shadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst raus. Rufst die *Polizei. Er *wartet im Flur.",
+   "run",
+   {
+    "place": "TREPPENHAUS",
+    "cuts": [
+     [
+      "stairsDown",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Beamte *prüft den Eintrag. Er sieht dich *lange an.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Vormieter wurde nie *abgemeldet. Er kam nie *zurück. Bis heute.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "ausweis",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Zehn Jahre kam meine *Post an. Du hast mich nie *zurückgeschickt.",
+   "hall",
+   {
+    "place": "WOHNUNG",
+    "shadow": 1,
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke. Ich wusste, ich *wohne noch hier.",
+   "doorGap",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Weißt du, wer unter deiner *Adresse gemeldet ist? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER IST GEMELDET?"
+   }
+  ]
+ ]
+}

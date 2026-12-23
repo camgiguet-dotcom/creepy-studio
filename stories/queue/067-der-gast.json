@@ -1,0 +1,212 @@
+{
+ "night": 67,
+ "title": "Der Gast",
+ "format": "linear",
+ "opening": "stimme",
+ "clock": "13:05:40",
+ "rate": "+6%",
+ "caption": "Nacht 67: Im Videocall sagt ein Unbekannter, was hinter dir passiert. 💻 Ist dein Hintergrund wirklich sicher?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Mia, hinter dir geht gerade die *Tür auf.",
+   "laptop",
+   {
+    "place": "ARBEITSZIMMER",
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du drehst dich *um. Die Tür ist *zu. Wie immer.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Bildschirm: acht *Kacheln. Eine ist grau. Name: *Gast.",
+   "sit2",
+   {
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Dein Hintergrund ist *unscharf. Aber deine *Brille nicht.",
+   "mute",
+   {
+    "fx": "ding",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er sieht den *Hof in deinen Gläsern. Den Fahrradständer. Die *rote Tonne.",
+   "street",
+   {
+    "place": "HAUS",
+    "cuts": [
+     [
+      "outside",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wohnst im *Erdgeschoss. Das weiß er *jetzt.",
+   "outside",
+   {
+    "cuts": [
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Bleib sitzen. Ich bin *gleich am Fenster.",
+   "shadow",
+   {
+    "place": "ARBEITSZIMMER",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du klappst den *Laptop zu. Es wird *still.",
+   "laptop",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "sw",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann *klopft es. Nicht am Fenster. In deinem *Flur.",
+   "knock",
+   {
+    "fx": "hit",
+    "place": "FLUR",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Terrassentür steht *offen. Du hast heute früh *gelüftet.",
+   "doorGap",
+   {
+    "cuts": [
+     [
+      "living",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Einladungslink stand im *Firmenblog. Öffentlich. Jeder durfte *rein.",
+   "laptop",
+   {
+    "place": "ARBEITSZIMMER",
+    "cuts": [
+     [
+      "cal",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er wartete, bis jemand die *Kamera anmacht. Dann kam er *zum Haus.",
+   "street",
+   {
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Laptop *leuchtet es auf. Du hast ihn *zugeklappt.",
+   "laptop",
+   {
+    "fx": "hit",
+    "who": 1,
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke fürs Einladen, Mia. Das Meeting ist *beendet. Alle sind *raus. Nur du nicht.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du schon *nachgesehen, was hinter dir im Bild ist? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "PRÜF DEINEN HINTERGRUND"
+   }
+  ]
+ ]
+}
