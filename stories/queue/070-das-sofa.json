@@ -1,0 +1,199 @@
+{
+ "night": 70,
+ "title": "Das Sofa",
+ "format": "linear",
+ "opening": "klopfen",
+ "clock": "15:50:10",
+ "rate": "+6%",
+ "caption": "Nacht 70: Ein Mann klopft wegen des verschenkten Sofas. Zwei Stunden zu früh. 🛋️ Was zeigen deine Anzeigenfotos?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es klopft. Viermal. *Langsam. Du erwartest *niemanden.",
+   "knock",
+   {
+    "place": "FLUR",
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Guckloch: ein Mann mit *Spanngurten. Er sagt: *Wegen des Sofas.",
+   "peephole",
+   {
+    "cuts": [
+     [
+      "sofa",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast das Sofa *verschenkt. Abholung ist erst um *achtzehn Uhr.",
+   "living",
+   {
+    "place": "WOHNZIMMER",
+    "cuts": [
+     [
+      "tv",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich bin früher da. Das Sofa, der *Fernseher. Der Rest steht *ja im Bild.",
+   "doorGap",
+   {
+    "fx": "steps",
+    "place": "FLUR",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Welcher Rest? Du holst deine *Anzeige hervor. Zwanzig *Fotos. Alles von dir.",
+   "phone",
+   {
+    "who": "Anzeige",
+    "head": "SOFA ZU VERSCHENKEN",
+    "info": [
+     "📷 20 Fotos · Wohnung",
+     "📍 Straße und Hausnummer"
+    ],
+    "status": "online",
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Zweitschlüssel liegt *unterm Blumentopf. Im Foto. *Mit Pfeil.",
+   "photo",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Draußen hebt jemand den *Topf. Dann dreht sich der *Schlüssel.",
+   "key",
+   {
+    "fx": "lock",
+    "place": "FLUR",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schließt dich im *Bad ein. Im Flur schleift das *Sofa.",
+   "bath",
+   {
+    "place": "BAD",
+    "shadow": 1,
+    "fx": "creak",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "In der Anzeige stand: tagsüber *nie jemand da. Heute bist du *krank.",
+   "shadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast Lage und *Zeiten selbst verraten. Für ein *altes Sofa.",
+   "laptop",
+   {
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Polizei braucht *zwölf Minuten. Er trägt das Sofa *in drei hinunter.",
+   "cop",
+   {
+    "place": "TREPPENHAUS",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke fürs Verschenken. Ich war schon *dreimal hier. Beim nächsten Mal *bleibe ich.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "place": "FLUR",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Was sieht man auf *deinen Fotos im Netz? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WAS ZEIGEN DEINE FOTOS?"
+   }
+  ]
+ ]
+}

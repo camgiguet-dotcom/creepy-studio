@@ -1,0 +1,192 @@
+{
+ "night": 71,
+ "title": "Der Mantel",
+ "format": "linear",
+ "opening": "heimweg",
+ "clock": "22:40:15",
+ "rate": "+6%",
+ "caption": "Nacht 71: Dein Mantel kommt aus der Reinigung. Plötzlich piept er im Takt deiner Schritte. 🧥 Wer steckt in deinen Taschen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Aus deiner Jacke *piept es. Im Takt deiner *Schritte.",
+   "street",
+   {
+    "place": "HALTESTELLE",
+    "fx": "ding",
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du bleibst stehen. Hinter dir bleiben *Schritte stehen.",
+   "feet4",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Piepen kommt aus dem *Futter. Der Mantel kam *heute. Aus der *Reinigung.",
+   "coat",
+   {
+    "cuts": [
+     [
+      "profile",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst zur Brücke. Ein Mann *folgt. Er rennt *nicht. Immer zehn Meter.",
+   "run",
+   {
+    "place": "BRÜCKE",
+    "cuts": [
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Handy meldet: *unbekannter Tracker. Er *bewegt sich mit dir.",
+   "phone",
+   {
+    "who": "Sicherheit",
+    "head": "TRACKER IN DER NÄHE",
+    "info": [
+     "📍 Unbekannt · 8 Meter",
+     "🔊 Ton abspielen"
+    ],
+    "status": "folgt dir seit 18:02",
+    "cuts": [
+     [
+      "karte",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du reißt das Futter auf. Ein *Plättchen. Kaum größer als eine *Münze.",
+   "coat",
+   {
+    "cuts": [
+     [
+      "trash",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wirfst alles in den *Mülleimer. Der Mann *bleibt stehen. Er schaut dir *nach.",
+   "trash",
+   {
+    "fx": "static",
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er braucht den *Tracker nicht mehr. Er weiß, *wo du wohnst.",
+   "street",
+   {
+    "place": "HAUSTÜR",
+    "cuts": [
+     [
+      "outside",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Treppenhaus brennt *Licht. Auf der dritten Stufe *sitzt jemand.",
+   "stairsDown",
+   {
+    "place": "TREPPENHAUS",
+    "fx": "creak",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Abholschein steht deine *Adresse. Mit *Datum und Uhrzeit.",
+   "bon",
+   {
+    "cuts": [
+     [
+      "photo",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Reinigung. Ein Mitarbeiter, der Mäntel *annimmt. Und *Zettel schreibt.",
+   "cop",
+   {
+    "place": "WOHNUNG",
+    "cuts": [
+     [
+      "ausweis",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Den Mantel haben Sie *weggeworfen. Ich habe ihn *gerettet. Machen Sie *auf.",
+   "peephole",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "knock",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wer hat zuletzt in deine *Taschen gesehen? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WAS STECKT IN DEINEM MANTEL?"
+   }
+  ]
+ ]
+}

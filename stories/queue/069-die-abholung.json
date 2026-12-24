@@ -1,0 +1,218 @@
+{
+ "night": 69,
+ "title": "Die Abholung",
+ "format": "linear",
+ "opening": "gegenstand",
+ "clock": "17:35:20",
+ "rate": "+6%",
+ "caption": "Nacht 69: An der Abholstation liegen Kabelbinder, die du nie bestellt hast. 📦 Wer ist noch auf deinem Konto?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Die Abholstation gibt dir *Kabelbinder. Du hast nichts *bestellt.",
+   "bon",
+   {
+    "place": "SUPERMARKT",
+    "fx": "ding",
+    "cuts": [
+     [
+      "store",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "In der Tüte: *Klebeband, Handschuhe, eine *Plane. Bezahlt über dein *Haushaltskonto.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "In der App steht die Bestellung. Besteller: *Jonas. Abholer: *du.",
+   "phone",
+   {
+    "who": "Jonas",
+    "head": "BESTELLUNG",
+    "info": [
+     "📦 Kabelbinder, Plane, Band",
+     "👤 Jonas · Abholung: du"
+    ],
+    "status": "abgeholt",
+    "cuts": [
+     [
+      "store",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du warst *schnell. Fahr jetzt *nach Hause.",
+   "lockscreen",
+   {
+    "who": "Jonas",
+    "msg": "Du warst schnell.|Fahr jetzt nach Hause.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem *Parkplatz geht ein Mann neben dir. Im *selben Takt.",
+   "street",
+   {
+    "car": 1,
+    "place": "PARKPLATZ",
+    "fx": "steps",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schließt dein Auto auf. Er *tippt ans Fenster. Er lächelt *freundlich.",
+   "key",
+   {
+    "fx": "lock",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du fährst *los. Ein Scheinwerfer bleibt *hinter dir. Fünf Kilometer lang.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Treppenhaus fährt der Aufzug *nach oben. Ohne dich.",
+   "well",
+   {
+    "place": "TREPPENHAUS",
+    "fx": "creak",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Vor deiner Tür steht eine *Kiste. Dein Name. *Seine Schrift.",
+   "slip",
+   {
+    "place": "WOHNUNG",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Drinnen brennt *Licht. Der Fernseher *läuft. Im Flur liegt *Klebeband. Bis zur *Küche.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "sit2",
+      {}
+     ],
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jonas zog vor zwei Jahren *aus. Das Haushaltskonto *löschte keiner.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "photo",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er bestellt, du *holst ab. Er musste nur *warten.",
+   "laptop",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Brav. Jetzt fehlt nur noch *du. Mach *bitte auf.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wann hast du zuletzt *geprüft, wer auf deinem Konto *angemeldet ist? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER IST NOCH ANGEMELDET?"
+   }
+  ]
+ ]
+}
