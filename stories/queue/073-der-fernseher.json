@@ -1,0 +1,210 @@
+{
+ "night": 73,
+ "title": "Der Fernseher",
+ "format": "linear",
+ "opening": "kamera",
+ "clock": "22:55:20",
+ "rate": "+6%",
+ "caption": "Nacht 73: In der Ferienwohnung zeigt der Fernseher dich selbst. Von hinten. 📺 Suchst du Ferienwohnungen nach Kameras ab?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Im Fernseher siehst du *dich. Von *hinten.",
+   "tv",
+   {
+    "fx": "static",
+    "place": "FERIENHAUS",
+    "cuts": [
+     [
+      "sit2",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Vor zehn Minuten kamst du an. Der Schlüssel lag in der *Box am Waldrand.",
+   "snow",
+   {
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hebst die Hand. Auf dem Bildschirm hebt sich *eine Hand.",
+   "sit2",
+   {
+    "z": 1,
+    "cuts": [
+     [
+      "tv",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du drehst dich um. Nur die *Decke. Und ein *Rauchmelder.",
+   "hall",
+   {
+    "place": "WOHNZIMMER",
+    "cuts": [
+     [
+      "living",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Tisch liegt ein *Zettel. Bitte den Fernseher nicht *ausschalten.",
+   "bon",
+   {
+    "cuts": [
+     [
+      "tv",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest ihn *aus. Im ganzen Haus geht das Licht *aus.",
+   "sw",
+   {
+    "on": 0,
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter dir *knarrt eine Treppe. Der Vermieter sagte: *kein Keller.",
+   "stairsDown",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Fernseher geht von allein *an. Jetzt zeigt er deinen *Flur.",
+   "tv",
+   {
+    "e": 1,
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Bild steht *jemand. Direkt vor der *Schlafzimmertür.",
+   "doorShadow",
+   {
+    "place": "FLUR",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Bitte den Fernseher nicht *ausmachen. Sonst muss ich *hochkommen.",
+   "chat",
+   {
+    "who": "Vermieter",
+    "n": 2,
+    "msg": "Bitte nicht ausmachen.|Sonst muss ich hochkommen.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Kameras hängen in den *Rauchmeldern. Sein Fernseher zeigt *alle Zimmer.",
+   "laptop",
+   {
+    "place": "UNTEN",
+    "cuts": [
+     [
+      "tv",
+      {}
+     ],
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er wohnt im *Stock darunter. Schon beim *Einchecken sieht er dir zu.",
+   "stairsDown",
+   {
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Gute Nacht, Anna. Ich *lasse das Licht *an.",
+   "chat",
+   {
+    "who": "Vermieter",
+    "n": 2,
+    "msg": "Gute Nacht, Anna.|Ich lasse das Licht an.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Suchst du Ferienwohnungen nach *Kameras ab? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SCHAU ZUR DECKE"
+   }
+  ]
+ ]
+}

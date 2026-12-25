@@ -1,0 +1,224 @@
+{
+ "night": 72,
+ "title": "Die zwölfte Puppe",
+ "format": "linear",
+ "opening": "arbeit",
+ "clock": "07:10:30",
+ "rate": "+6%",
+ "caption": "Nacht 72: Im Laden steht morgens eine Puppe zu viel. Und sie bewegt sich. 🪞 Klebt bei dir der Code unter der Kasse?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Die Ladentür steht *offen. Die Alarmanlage ist *aus.",
+   "key",
+   {
+    "fx": "lock",
+    "place": "MODEGESCHÄFT",
+    "cuts": [
+     [
+      "store",
+      {
+       "dark": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Gestern standen *elf Puppen im Laden. Heute stehen dort *zwölf.",
+   "store",
+   {
+    "dark": 1,
+    "fx": "creak",
+    "cuts": [
+     [
+      "list",
+      {
+       "z": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die zwölfte trägt kein *Preisschild. Nur einen dunklen *Mantel.",
+   "store",
+   {
+    "dark": 1,
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter der Kasse klebt der *Zettel mit dem Alarmcode. Wie *immer.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter dir *knackt es. Eine Puppe steht *näher als eben.",
+   "feet4",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "store",
+      {
+       "dark": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Funkgerät auf der Kasse *rauscht. Dann spricht *jemand.",
+   "radio",
+   {
+    "talk": 1,
+    "fx": "static",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Nicht rufen. Du musst nur *warten. Gleich ist es *Viertel nach.",
+   "radio",
+   {
+    "talk": 1,
+    "cuts": [
+     [
+      "wecker",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst zum Lager. Hinter dir gehen die *Lampen aus. Eine nach der *anderen.",
+   "run",
+   {
+    "fx": "hit",
+    "place": "LAGER",
+    "cuts": [
+     [
+      "sw",
+      {
+       "on": 0
+      }
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Tageskasse liegt im *Tresor. Er öffnet automatisch um *Viertel nach.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hat nicht auf *dich gewartet. Nur auf das *Zeitschloss.",
+   "wecker",
+   {
+    "on": 1,
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher kannte er den *Code? Jeder Kunde sieht den *Zettel beim Bezahlen.",
+   "bon",
+   {
+    "place": "LADEN",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er stand die ganze Nacht *still. Zwischen den Puppen. Du hast sie *nie gezählt.",
+   "store",
+   {
+    "dark": 1,
+    "cuts": [
+     [
+      "list",
+      {}
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke fürs *Aufschließen. Der Zettel war *nett. Bleib einfach stehen. Wie die *anderen.",
+   "radio",
+   {
+    "talk": 1,
+    "fx": "static",
+    "cuts": [
+     [
+      "store",
+      {
+       "dark": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Klebt bei dir der *Code unter der Kasse? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WO STEHT DEIN CODE?"
+   }
+  ]
+ ]
+}

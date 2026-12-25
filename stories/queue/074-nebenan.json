@@ -1,0 +1,201 @@
+{
+ "night": 74,
+ "title": "Nebenan",
+ "format": "linear",
+ "opening": "geraeusch",
+ "clock": "11:20:30",
+ "rate": "+6%",
+ "caption": "Nacht 74: Aus der leeren Wohnung nebenan klopft es. Du klopfst zurück. 🚪 Weißt du sicher, wer nebenan wohnt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Hinter der *Wand klopft es. Nebenan wohnt seit Monaten *niemand.",
+   "sofaBack",
+   {
+    "fx": "hit",
+    "place": "WOHNZIMMER",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann *kratzt etwas. Ganz nah an der *Steckdose.",
+   "sofa",
+   {
+    "z": 1,
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Flurlicht *flackert. Als ob jemand den *Schalter dreht.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "sw",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du klopfst *zurück. Einmal. Es klopft *einmal zurück.",
+   "knock",
+   {
+    "cuts": [
+     [
+      "sofaBack",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Treppenhaus fällt *Licht unter die Nachbartür. Die Tür war *immer zu.",
+   "slip",
+   {
+    "place": "TREPPENHAUS",
+    "fx": "creak",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Neben der Klinke hängt der *Schlüsselkasten vom Makler. Seit *Monaten.",
+   "keys",
+   {
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann siehst du *Schuhe im Spalt. Sie stehen ganz *still.",
+   "doorGap",
+   {
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich höre dein *Fernsehen seit Tagen. Mach doch mal *leiser.",
+   "peephole",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Schlüsselkasten *steht offen. Der Code war *null null null null.",
+   "keys",
+   {
+    "h": 1,
+    "place": "TREPPENHAUS",
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er wohnt ohne Vertrag *nebenan. Die Wand dazwischen ist *dünn.",
+   "stairsDown",
+   {
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du läufst zurück und schließt *ab. Zweimal. Dann *knackt dein Schloss.",
+   "key",
+   {
+    "fx": "lock",
+    "place": "FLUR",
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hat den *Zweitschlüssel vom Makler. Für *beide Wohnungen.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "knock",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke fürs *Leisesein, Lena. Ab jetzt *teilen wir uns die Wand.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Weißt du *sicher, wer nebenan wohnt? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER WOHNT NEBENAN?"
+   }
+  ]
+ ]
+}
