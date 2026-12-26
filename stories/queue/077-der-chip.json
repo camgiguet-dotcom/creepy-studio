@@ -1,0 +1,211 @@
+{
+ "night": 77,
+ "title": "Der Chip",
+ "format": "linear",
+ "opening": "behauptung",
+ "clock": "19:05:45",
+ "rate": "+6%",
+ "caption": "Nacht 77: Laut Fitnessstudio warst du heute schon dreimal da. Du stehst zum ersten Mal an der Theke. 🏋️ Wer kann deinen Chip ersetzen lassen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Laut Rezeption warst du heute schon *dreimal hier.",
+   "desk",
+   {
+    "fx": "ding",
+    "place": "STUDIO",
+    "cuts": [
+     [
+      "ausweis",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Mitarbeiter dreht den Bildschirm. Drei Einträge. Alle mit *deinem Chip.",
+   "laptop",
+   {
+    "cuts": [
+     [
+      "list",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der letzte Eintrag: *Umkleide. Vor zehn Minuten. Du standest *auf dem Parkplatz.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "run",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gehst in die *Umkleide. Dein Spind steht *offen.",
+   "hall",
+   {
+    "place": "UMKLEIDE",
+    "fx": "creak",
+    "cuts": [
+     [
+      "closet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Innen klebt ein *Polaroid. Deine Wohnungstür. Mit *Datum von heute.",
+   "friends",
+   {
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jemand nutzt seit Wochen *deinen Zugang. Er trainiert, duscht und *wartet.",
+   "bath",
+   {
+    "place": "DUSCHE",
+    "cuts": [
+     [
+      "mirror",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Spiegel steht in *Dampfschrift: Wie war das *Training?",
+   "mirror",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "bath",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst zum Ausgang. Das Drehkreuz *piept. Und sperrt dich *ein.",
+   "run",
+   {
+    "fx": "lock",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter dir *piept es noch einmal. Jemand zieht *deinen Chip.",
+   "ausweis",
+   {
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ein Ersatzchip kostet fünf Euro. Name und Geburtstag *genügen. Beides stand in *deinem Profil.",
+   "phone",
+   {
+    "who": "Mein Profil",
+    "info": [
+     "🎂 Geburtstag: 12. März",
+     "🏋️ Studio: Mitglied"
+    ],
+    "head": "ÖFFENTLICHES PROFIL",
+    "status": "sichtbar",
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "list",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Parkplatz springt ein *Motor an. Scheinwerfer *erfassen dich.",
+   "street",
+   {
+    "place": "PARKPLATZ",
+    "fx": "hit",
+    "car": 1,
+    "cuts": [
+     [
+      "outside",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jemand steigt aus. Er trägt eine *Sporttasche. Genau *wie deine.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Gutes Training, Sven. Ich übernehme *deinen Platz. Auch in *deiner Wohnung.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wer kann *deine Mitgliedskarte ersetzen lassen? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SCHÜTZ DEINEN CHIP"
+   }
+  ]
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "night": 75,
+ "title": "Die Brötchentüte",
+ "format": "linear",
+ "opening": "morgen",
+ "clock": "08:05:30",
+ "rate": "+6%",
+ "caption": "Nacht 75: Jeden Morgen hängt eine Tüte an deiner Tür. Du hast nie etwas bestellt. 🥐 Wer kennt deinen Türcode?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "An deiner Klinke hängt eine *Tüte. Frische Brötchen. Noch *warm.",
+   "outside",
+   {
+    "fx": "creak",
+    "place": "HAUSTÜR",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast nichts *bestellt. Drin liegt ein Zettel mit *deinem Namen.",
+   "bon",
+   {
+    "cuts": [
+     [
+      "keys",
+      {
+       "h": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du gehst immer um *acht. Ich *kenne deinen Morgen.",
+   "bon",
+   {
+    "fx": "ding",
+    "cuts": [
+     [
+      "wecker",
+      {}
+     ],
+     [
+      "leave",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gehst in die *Küche. Auf dem Tisch steht *noch eine Tüte.",
+   "kitchen",
+   {
+    "place": "KÜCHE",
+    "fx": "hit",
+    "cuts": [
+     [
+      "dinner",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Brot ist *warm. Jemand war vor *Minuten hier.",
+   "sink",
+   {
+    "cuts": [
+     [
+      "hall",
+      {
+       "shadow": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du prüfst das Schloss. Kein *Kratzer. Es ist *heil.",
+   "key",
+   {
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter der Tür schiebt sich ein *Zettel durch. Dann *Schritte.",
+   "slip",
+   {
+    "place": "FLUR",
+    "fx": "steps",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ],
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Hast du *gut geschlafen? Ich habe dir *Milch mitgebracht.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wie kommt er *rein? Du erinnerst dich an dein *Probeabo.",
+   "phone",
+   {
+    "who": "Brötchenbote",
+    "info": [
+     "🥐 Probeabo · 4 Wochen",
+     "📝 Hinweis: Tresorcode 4471"
+    ],
+    "head": "BESTELLUNG",
+    "status": "aktiv",
+    "cuts": [
+     [
+      "mute",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Feld Hinweis stand dein *Tresorcode. Der Ersatzschlüssel hängt *außen an der Wand.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "well",
+      {}
+     ],
+     [
+      "list",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst zur Tür. Der Tresor steht *offen. Der Schlüssel ist *weg.",
+   "run",
+   {
+    "place": "TREPPENHAUS",
+    "fx": "lock",
+    "cuts": [
+     [
+      "outside",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jeder Ex-Mitarbeiter des Boten kennt *die Codes.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter dir *knarrt ein Stuhl. Es riecht nach *warmem Brot.",
+   "shadow",
+   {
+    "place": "KÜCHE",
+    "fx": "steps",
+    "cuts": [
+     [
+      "sit2",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke für den *Code, Nora. Frühstück gibt es jetzt *zu zweit.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wer außer dir kennt den Code deines *Schlüsseltresors? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WECHSLE DEINEN CODE"
+   }
+  ]
+ ]
+}

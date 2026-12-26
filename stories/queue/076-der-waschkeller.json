@@ -1,0 +1,219 @@
+{
+ "night": 76,
+ "title": "Der Waschkeller",
+ "format": "linear",
+ "opening": "treppenhaus",
+ "clock": "21:15:25",
+ "rate": "+6%",
+ "caption": "Nacht 76: Im Waschkeller läuft eine Maschine. In der Trommel liegt deine Wäsche. 🧺 Zählst du, was dir fehlt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Im Waschkeller läuft *Maschine drei. Du hast *nichts angestellt.",
+   "stairsDown",
+   {
+    "fx": "creak",
+    "place": "WASCHKELLER",
+    "empty": 1,
+    "cuts": [
+     [
+      "keller",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Bullauge dreht sich ein *roter Pullover. Du hast ihn *verloren.",
+   "coat",
+   {
+    "cuts": [
+     [
+      "trash",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Maschine *stoppt. Die Trommel ist voll. Alles *gehört dir.",
+   "closet",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Schal. Deine Socken. Das Trikot, das aus dem *Trockenraum verschwand.",
+   "coat",
+   {
+    "cuts": [
+     [
+      "photo",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter dir *quietscht eine Tür. Der Trockenraum steht *offen.",
+   "doorGap",
+   {
+    "place": "TROCKENRAUM",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf den Leinen hängen *deine Sachen. Dahinter bewegt sich ein *Schatten.",
+   "shadow",
+   {
+    "empty": 1,
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du willst raus. Die Kellertür ist *zu. Du hattest sie *offen gelassen.",
+   "run",
+   {
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Licht geht *aus. Nur die Maschine *leuchtet.",
+   "sw",
+   {
+    "fx": "hit",
+    "on": 0,
+    "cuts": [
+     [
+      "keller",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Programm beendet. Deine Wäsche ist *fertig, Tobias.",
+   "bon",
+   {
+    "place": "WASCHKELLER",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er kennt deinen *Namen. Auf jedem Teil klebt dein *Etikett.",
+   "ausweis",
+   {
+    "cuts": [
+     [
+      "friends",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Keller hat einen *Hinterausgang. Die Brandschutztür schließt seit *Jahren nicht.",
+   "street",
+   {
+    "place": "TIEFGARAGE",
+    "car": 1,
+    "cuts": [
+     [
+      "snow",
+      {}
+     ],
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Verwaltung weiß es. Er schläft im *Hausmeisterraum.",
+   "list",
+   {
+    "cuts": [
+     [
+      "krause",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf der Treppe *knarrt es. Schritte kommen *näher.",
+   "stairsDown",
+   {
+    "fx": "steps",
+    "place": "TREPPE",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Bleib. Ich bin *fast fertig. Nur der Pullover *fehlt noch. Den du *trägst.",
+   "shadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du je *gezählt, was dir im Keller fehlt? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "ZÄHL DEINE WÄSCHE"
+   }
+  ]
+ ]
+}
