@@ -1,0 +1,206 @@
+{
+ "night": 79,
+ "title": "Der Nachtfunk",
+ "format": "linear",
+ "opening": "stimme",
+ "clock": "04:10:15",
+ "rate": "+6%",
+ "caption": "Nacht 79: Du bist allein im Lager. Auf dem Funkgerät spricht jemand mit dir. 📻 Hat dein Ex-Kollege noch Schlüssel?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "V",
+   "Tim, bleib *stehen. Hinter dir *atmet jemand.",
+   "radio",
+   {
+    "place": "LAGERHALLE",
+    "fx": "static",
+    "talk": 1,
+    "cuts": [
+     [
+      "store",
+      {
+       "dark": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Halle ist *leer. Du hast um zehn *abgeschlossen. Du bist *allein.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "cam",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Funkgerät *knackt. Es ist Kanal zwei. Euer *Notkanal.",
+   "radio",
+   {
+    "talk": 1,
+    "cuts": [
+     [
+      "list",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Geh zum *Ladetor. Ganz *langsam. Ich *führe dich.",
+   "run",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gehst. Du hast *keine Wahl. Hinter dir *knarren Sohlen.",
+   "feet",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Tablet siehst du *dich. Und einen Mann *hinter dir.",
+   "cam",
+   {
+    "m": "full",
+    "fx": "static",
+    "cuts": [
+     [
+      "laptop",
+      {
+       "who": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er trägt ein *Funkgerät. Es ist auf *deinen Kanal gestellt.",
+   "shadow",
+   {
+    "cuts": [
+     [
+      "radio",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Zweite Tür *rechts. Da bist du *sicher. Versprochen.",
+   "doorShadow",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du drückst gegen das *Tor. Dein Chip *piept. Gesperrt.",
+   "key",
+   {
+    "place": "LADETOR",
+    "fx": "lock",
+    "cuts": [
+     [
+      "ausweis",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Vorgänger Dirk wurde *entlassen. Nach deinem *Bericht über ihn.",
+   "list",
+   {
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Funkgerät, Schlüssel, Code: Er gab *nichts zurück. Niemand *fragte danach.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du siehst nur noch *eine Tür. Dahinter *brennt Licht.",
+   "doorGap",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "store",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Gute Schicht, Tim. Dein Bericht war *gründlich. Jetzt schreibe ich *meinen.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hat dein Ex-Kollege noch *Schlüssel? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SCHLÜSSEL ZURÜCKFORDERN"
+   }
+  ]
+ ]
+}

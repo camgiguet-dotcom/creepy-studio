@@ -1,0 +1,220 @@
+{
+ "night": 80,
+ "title": "Der Lieferwagen",
+ "format": "linear",
+ "opening": "fenster",
+ "clock": "10:25:15",
+ "rate": "+6%",
+ "caption": "Nacht 80: Seit Montag steht ein Lieferwagen vor deinem Haus. Er reagiert auf dich. 🚐 Liegt deine Stromabrechnung offen im Briefkasten?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Der weiße Lieferwagen *steht wieder da. Seit *Montag.",
+   "wave",
+   {
+    "place": "WOHNZIMMER",
+    "fx": "hit",
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Scheiben sind *beklebt. Es steigt nie *jemand aus.",
+   "sofaBack",
+   {
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest die *Spülmaschine an. Im Wagen geht ein *Licht an.",
+   "kitchen",
+   {
+    "fx": "ding",
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest sie *aus. Das Licht *geht aus.",
+   "sw",
+   {
+    "on": 0,
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er weiß, wann du *duschst. Wann du *gehst. Wann du *schläfst.",
+   "bath",
+   {
+    "cuts": [
+     [
+      "hall",
+      {}
+     ],
+     [
+      "bed2",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du löschst *alle Lichter. Zehn Sekunden Stille. Dann *klingelt es.",
+   "black",
+   {
+    "place": "FLUR",
+    "fx": "ring",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Spion: ein *Overall. Ein Tablet. Und *kein Gesicht.",
+   "peephole",
+   {
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Zählerkontrolle, Frau Berger. Sie sind *heute länger zu *Hause.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher *kennt er deinen Namen? Du denkst an den *Brief im Briefkasten.",
+   "bon",
+   {
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Zählernummer und *Name standen *offen auf der Abrechnung.",
+   "ausweis",
+   {
+    "cuts": [
+     [
+      "phone",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Portal zeigt den *Stromverbrauch. Jede Viertelstunde. Er liest *dein Leben wie einen Kalender.",
+   "phone",
+   {
+    "who": "Portal",
+    "info": [
+     "🕘 10:15 · 0,00 kWh",
+     "🕘 10:00 · 0,40 kWh"
+    ],
+    "head": "VERBRAUCH LIVE",
+    "status": "Wohnung 4",
+    "cuts": [
+     [
+      "list",
+      {}
+     ],
+     [
+      "stairs",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Seit Montag *wartet er auf den *Moment. Wenn du *nicht zu Hause bist.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Samstags gehst du sonst *um zehn. Ich *warte einfach weiter.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Liegt deine *Stromabrechnung offen im Briefkasten? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "ZÄHLERNUMMER SCHÜTZEN"
+   }
+  ]
+ ]
+}

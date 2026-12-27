@@ -1,0 +1,208 @@
+{
+ "night": 78,
+ "title": "Der Sender",
+ "format": "linear",
+ "opening": "heimweg",
+ "clock": "17:52:40",
+ "rate": "+6%",
+ "caption": "Nacht 78: Hinter dir klingelt ein Fahrrad. Niemand sitzt drauf. 🚲 Suchst du gebrauchte Sachen nach Sendern ab?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Hinter dir *klingelt ein Fahrrad. Schon *dreimal. Da ist *niemand.",
+   "street",
+   {
+    "place": "RADWEG",
+    "fx": "ding",
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schiebst dein Rad. *Gebraucht gekauft. Vor einer *Woche.",
+   "bon",
+   {
+    "cuts": [
+     [
+      "feet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Klingeln hält *Abstand. Bleibst du stehen, *schweigt es.",
+   "feet",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du biegst ab. Es biegt *eine Sekunde später ab.",
+   "shadow",
+   {
+    "cuts": [
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst los. Das Klingeln *rennt mit.",
+   "run",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "An der Haustür *klemmt dein Schlüssel. Hinter dir *bremst es.",
+   "outside",
+   {
+    "place": "HAUSTÜR",
+    "fx": "lock",
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du stolperst in den *Flur. Die Tür fällt *zu.",
+   "stairsDown",
+   {
+    "place": "HAUSFLUR",
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Draußen wird es *still. Dein Handy meldet etwas *Seltsames.",
+   "phone",
+   {
+    "who": "Handy",
+    "info": [
+     "📍 Unbekannter Sender",
+     "Bewegt sich mit dir"
+    ],
+    "head": "SICHERHEITSHINWEIS",
+    "status": "seit 7 Tagen",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ein Sender. In deiner *Sattelstütze. Seit dem *Kauf.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Verkäufer wusste *immer, wo sein Rad steht. Jetzt weiß er, wo du *wohnst.",
+   "list",
+   {
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Bei der Übergabe nanntest du *deinen Namen. Den Rest lieferte der *Sender.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "photo",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Flur *klingelt es. Direkt vor deiner *Tür.",
+   "doorShadow",
+   {
+    "fx": "ding",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke, Lea. Jetzt kenne ich *deine Tür. Ich klingele *gleich noch mal.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Suchst du gebrauchte *Sachen nach Sendern ab? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SUCH DEIN RAD AB"
+   }
+  ]
+ ]
+}
