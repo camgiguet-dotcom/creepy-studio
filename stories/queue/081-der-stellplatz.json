@@ -1,0 +1,251 @@
+{
+ "night": 81,
+ "title": "Der Stellplatz",
+ "format": "linear",
+ "opening": "gegenstand",
+ "clock": "16:50:35",
+ "rate": "+6%",
+ "caption": "Nacht 81: Im Briefkasten liegt ein Autoschlüssel. Du hast kein Auto. 🅿️ Wem hast du etwas vermietet?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Im Briefkasten liegt ein *Autoschlüssel. Du hast *kein Auto.",
+   "keys",
+   {
+    "h": 1,
+    "fx": "lock",
+    "place": "HAUSFLUR",
+    "cuts": [
+     [
+      "outside",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Am Anhänger steht *Stellplatz vierzehn. Das ist *dein Platz.",
+   "keys",
+   {
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unten in der Tiefgarage blinken *Rücklichter. Genau auf *deinem Platz.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "place": "TIEFGARAGE",
+    "fx": "ding",
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Scheiben sind *beschlagen. Der Motor ist *noch warm.",
+   "street",
+   {
+    "car": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "feet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Beifahrersitz liegt ein *Notizbuch. Darin steht *dein Alltag.",
+   "cam",
+   {
+    "m": "full",
+    "cuts": [
+     [
+      "mute",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Montag, sieben Uhr vierzig: *Wohnung verlassen. Dienstag, achtzehn Uhr fünfzehn: *zurück.",
+   "wecker",
+   {
+    "cuts": [
+     [
+      "leave",
+      {}
+     ],
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Licht geht *aus. Reihe für *Reihe.",
+   "sw",
+   {
+    "on": 0,
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schritte. Sie kommen *näher. Direkt auf *dich zu.",
+   "feet4",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "run",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Nicht erschrecken, Jan. Ich wollte nur den *Schlüssel zurückgeben.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Woher kennt er dich? Im Sommer hast du den *Platz vermietet. Online. An einen *Fremden.",
+   "phone",
+   {
+    "who": "Stellplatzbörse",
+    "info": [
+     "🅿️ Stellplatz 14 · 60 € im Monat",
+     "✅ Vermietet bis Dezember"
+    ],
+    "head": "MEINE ANZEIGE",
+    "status": "aktiv",
+    "place": "WOHNUNG",
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast es *vergessen. Er hat nichts *vergessen.",
+   "living",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "sofaBack",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Von diesem Platz sieht er deinen *Hauseingang. Und dein *Küchenfenster.",
+   "wave",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "outside",
+      {}
+     ],
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er hält dir den *Schlüssel hin. Du nimmst ihn *nicht.",
+   "keys",
+   {
+    "h": 1,
+    "place": "TIEFGARAGE",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ],
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ich verlängere *unbefristet, Jan. Die Aussicht ist *zu gut.",
+   "shadow",
+   {
+    "empty": 1,
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Prüfst du, wer deinen *Stellplatz nutzt? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER NUTZT DEINEN PLATZ?"
+   }
+  ]
+ ]
+}

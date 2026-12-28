@@ -1,0 +1,242 @@
+{
+ "night": 82,
+ "title": "Der dritte Teilnehmer",
+ "format": "linear",
+ "opening": "kamera",
+ "clock": "12:40:20",
+ "rate": "+6%",
+ "caption": "Nacht 82: Im Videocall ist ein dritter Teilnehmer. Du kennst ihn nicht. 💻 Klebst du deine Kamera ab?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Im Call steht: *Teilnehmer drei. Du kennst nur *zwei.",
+   "laptop",
+   {
+    "fx": "ding",
+    "place": "HOMEOFFICE",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Dritte hat die *Kamera aus. Er nennt sich *Support.",
+   "chat",
+   {
+    "who": "Support",
+    "n": 2,
+    "msg": "Bitte nicht auflegen.|Ich bin gleich fertig.",
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast keinen *Support gerufen. Du klappst den Laptop *zu.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "sit2",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Kamera-Lampe *leuchtet weiter. Obwohl der Deckel *zu ist.",
+   "laptop",
+   {
+    "who": 0,
+    "fx": "static",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Maus wandert *allein. Sie öffnet den Ordner *Wohnung.",
+   "phone",
+   {
+    "who": "Ordner",
+    "info": [
+     "📁 Mietvertrag.pdf",
+     "📁 Flur_Schlüsselschale.jpg"
+    ],
+    "head": "DATEIEN",
+    "status": "Fernzugriff",
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du trägst den Laptop in den *Flur. Dort piept er *dreimal.",
+   "hall",
+   {
+    "place": "FLUR",
+    "fx": "ding",
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "*Schöner Flur, Sven. Dein Reserveschlüssel liegt *links.",
+   "chat",
+   {
+    "who": "Support",
+    "n": 2,
+    "msg": "Schöner Flur, Sven.|Der Schlüssel liegt links.",
+    "fx": "hit",
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es klingelt. Zweimal. Kurz und *höflich.",
+   "knock",
+   {
+    "fx": "ring",
+    "place": "WOHNUNGSTÜR",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Spion steht ein Mann mit *Headset. Er sieht *direkt in die Linse.",
+   "peephole",
+   {
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Herr Wolf, Support. Ihr Rechner ist *infiziert. Ich hole ihn *ab.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ],
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wie kennt er dich? Du hast *selbst angerufen. Die Nummer stand in einem *Pop-up.",
+   "sofaBack",
+   {
+    "place": "HOMEOFFICE",
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ],
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gabst ihm *Zugang. Für fünf Minuten. Er blieb *vier Tage.",
+   "wecker",
+   {
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er kennt dein *Konto. Deine Zeiten. Und jetzt deine *Tür.",
+   "key",
+   {
+    "fx": "lock",
+    "place": "WOHNUNGSTÜR",
+    "cuts": [
+     [
+      "keys",
+      {}
+     ],
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Ihr Rechner geht nie *wirklich aus. Ich bin *noch drin, Herr Wolf.",
+   "laptop",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Klebst du ein Pflaster über deine *Kamera? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "KLEB DIE KAMERA AB"
+   }
+  ]
+ ]
+}

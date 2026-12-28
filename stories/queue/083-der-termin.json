@@ -1,0 +1,227 @@
+{
+ "night": 83,
+ "title": "Der Termin",
+ "format": "linear",
+ "opening": "morgen",
+ "clock": "09:05:10",
+ "rate": "+6%",
+ "caption": "Nacht 83: Deine Küche ist geputzt. Du hast nicht geputzt. 🧽 Kennst du alle, die einen Schlüssel haben?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Die Küche riecht nach *Reiniger. Du hast *nicht geputzt.",
+   "kitchen",
+   {
+    "fx": "creak",
+    "place": "KÜCHE",
+    "cuts": [
+     [
+      "sink",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Deine Teller stehen *nach Größe sortiert. Das machst *du nie.",
+   "sink",
+   {
+    "cuts": [
+     [
+      "dinner",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Bad hängt ein *weißes Handtuch. Du besitzt *keins.",
+   "bath",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "mirror",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Tür war von innen *verriegelt. Das Schloss ist *unbeschädigt.",
+   "key",
+   {
+    "fx": "lock",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf dem Boden: *nasse Fußspuren. Sie führen aus deinem *Schlafzimmer.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "feet",
+      {}
+     ],
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "In deinem Schrank hängt ein *blauer Kittel. Er gehört *nicht dir.",
+   "closet",
+   {
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Treppenhaus rauscht *Wasser. Jemand *wischt. Ganz leise.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "place": "TREPPENHAUS",
+    "fx": "steps",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Handy zeigt Mamas *Weihnachtsgeschenk. Zwölf Reinigungstermine. Mit *Schlüsselbox.",
+   "phone",
+   {
+    "who": "Mama",
+    "info": [
+     "🎁 Reinigungs-Abo · 12 Termine",
+     "🔑 Schlüsselbox im Hausflur"
+    ],
+    "head": "GESCHENK",
+    "status": "aktiv",
+    "cuts": [
+     [
+      "mute",
+      {}
+     ],
+     [
+      "krause",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Firma hat ihn *entlassen. Den Code der Schlüsselbox *nie geändert.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "outside",
+      {}
+     ],
+     [
+      "wecker",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Schritte kommen *hoch. Ein Eimer klappert *vor deiner Tür.",
+   "outside",
+   {
+    "fx": "steps",
+    "place": "WOHNUNGSTÜR",
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Entschuldigung, Mia. Ich habe meinen *Eimer vergessen.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter der Tür schiebt sich ein *Zettel. Nächster Termin: *Mittwoch, vier Uhr früh.",
+   "slip",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ],
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schlaf gut, Mia. Ich putze *leise.",
+   "shadow",
+   {
+    "empty": 1,
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Kennst du alle, die einen *Schlüssel zu deiner Wohnung haben? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER HAT EINEN SCHLÜSSEL?"
+   }
+  ]
+ ]
+}
