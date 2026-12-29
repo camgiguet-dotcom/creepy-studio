@@ -1,0 +1,206 @@
+{
+ "night": 84,
+ "title": "Das Klingelschild",
+ "format": "linear",
+ "opening": "klopfen",
+ "clock": "23:21:10",
+ "rate": "+6%",
+ "caption": "Nacht 84: Nachts ruft ein Mann durch deine Tür nach einer Frau, die hier nicht wohnt. 🔔 Steht noch dein alter Name am Klingelschild?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es klopft dreimal. Jemand ruft *„Sandra!“",
+   "peephole",
+   {
+    "place": "FLUR",
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du heißt *nicht Sandra. Du wohnst erst seit *zwei Wochen hier.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "feet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Sandra, mach *auf. Ich sehe dein *Licht.",
+   "doorShadow",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst: Hier wohnt keine *Sandra. Er schweigt. Dann *lacht er leise.",
+   "outside",
+   {
+    "cuts": [
+     [
+      "knock",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Du bist doch *da. Dein Schatten steht im *Türspalt.",
+   "doorGap",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "hall",
+      {
+       "shadow": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Etwas wird *abgestellt. Direkt vor deiner Tür. Es raschelt *Plastik.",
+   "slip",
+   {
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Spion: ein *Paket. Auf dem Etikett steht *Retoure Köln, S. Brandt.",
+   "peephole",
+   {
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Die Brandt ist vor ihm *geflohen. Er sucht sie seit *Monaten.",
+   "krause",
+   {
+    "place": "TREPPENHAUS",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "An deiner Klingel steht noch *Brandt. Der Vermieter hat das Schild nie *getauscht.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "place": "WOHNUNGSTÜR",
+    "cuts": [
+     [
+      "keys",
+      {
+       "h": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Bote hat nach dem Schild *geliefert. Auf dem Etikett steht Sandras *neue Adresse.",
+   "bon",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er liest das Etikett *laut vor. Dann schweigt er. Ganz *zufrieden.",
+   "slip",
+   {
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Paket wird *hochgehoben. Dann *knarrt die Treppe.",
+   "shadow",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Köln also. Das schaffe ich noch *heute Nacht.",
+   "doorShadow",
+   {
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Steht noch dein *alter Name am Klingelschild? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER STEHT AN DEINER KLINGEL?"
+   }
+  ]
+ ]
+}

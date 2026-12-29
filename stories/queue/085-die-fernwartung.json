@@ -1,0 +1,215 @@
+{
+ "night": 85,
+ "title": "Die Fernwartung",
+ "format": "linear",
+ "opening": "arbeit",
+ "clock": "14:35:40",
+ "rate": "+6%",
+ "caption": "Nacht 85: Mittags bewegt sich im leeren Büro deine Maus. Jemand steuert deinen Rechner. 💻 Hast du schon mal ein Fremdprogramm installiert?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Im leeren Büro bewegt sich *deine Maus. Ganz *von allein.",
+   "desk",
+   {
+    "place": "BÜRO",
+    "fx": "static",
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Kollegen essen *unten. Du warst nur *kurz am Kopierer.",
+   "hall",
+   {
+    "place": "BÜROFLUR",
+    "cuts": [
+     [
+      "run",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Ein Fenster öffnet sich. Deine *Gehaltsabrechnung. Dann dein *Bankkonto.",
+   "laptop",
+   {
+    "place": "BÜRO",
+    "fx": "hit",
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Passwort tippt sich *selbst ein. Buchstabe für *Buchstabe.",
+   "laptop",
+   {
+    "cuts": [
+     [
+      "keys",
+      {
+       "h": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die kleine Lampe der Kamera *leuchtet. Jemand sieht *dich an.",
+   "cam",
+   {
+    "m": "full",
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Bankkonto zeigt eine *Überweisung. Sie ist *schon halb fertig.",
+   "laptop",
+   {
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du ziehst den Stecker. Der Bildschirm *bleibt an.",
+   "desk",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "sw",
+      {
+       "on": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst in die Teeküche. Dein Handy *klingelt dort.",
+   "run",
+   {
+    "place": "TEEKÜCHE",
+    "fx": "steps",
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Guten Tag, hier der *IT-Support. Bleiben Sie bitte am *Platz.",
+   "phone",
+   {
+    "who": "Unbekannt",
+    "head": "ANRUF",
+    "info": [
+     "📞 IT-Support · läuft",
+     "👁 Kamera · an"
+    ],
+    "status": "verbunden",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Heute früh hat dich *ein Mann angerufen. Du hast sein Programm *installiert.",
+   "desk",
+   {
+    "cuts": [
+     [
+      "wecker",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Fernwartung. Dein Rechner hängt im *Firmennetz. Er sieht *alles.",
+   "laptop",
+   {
+    "place": "BÜRO",
+    "cuts": [
+     [
+      "mute",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er braucht dich nur *kurz weg vom Platz. Dann kommt er zu dir.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schönes blaues Hemd, übrigens. Bleiben Sie *sitzen.",
+   "cam",
+   {
+    "m": "full",
+    "fx": "static",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du schon mal ein *Fremdprogramm installiert? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "PRÜF DEINE PROGRAMME"
+   }
+  ]
+ ]
+}

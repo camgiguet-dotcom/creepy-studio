@@ -1,0 +1,221 @@
+{
+ "night": 86,
+ "title": "Die Heimfahrt",
+ "format": "linear",
+ "opening": "heimweg",
+ "clock": "17:05:20",
+ "rate": "+6%",
+ "caption": "Nacht 86: Seit dem Supermarkt rollt ein Auto ohne Licht hinter dir her. 🚗 Hängt dein Ex noch an deinem Fahrdienst-Konto?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Seit dem Supermarkt rollt ein Auto *hinter dir. Ohne *Licht.",
+   "street",
+   {
+    "car": 1,
+    "place": "PARKPLATZ",
+    "fx": "steps",
+    "cuts": [
+     [
+      "feet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gehst *schneller. Der Motor auch. Im *selben Takt.",
+   "snow",
+   {
+    "place": "STRASSE",
+    "cuts": [
+     [
+      "street",
+      {
+       "car": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du biegst ab. Das Auto *biegt ab. Die Scheinwerfer *gehen an.",
+   "street",
+   {
+    "car": 1,
+    "fx": "hit",
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Fenster fährt *herunter. Ein Mann beugt sich *heraus.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er wirkt *freundlich. Zu freundlich. Seine Hand liegt *schon am Türgriff.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Lena? Steig *ein. Es ist alles *bezahlt.",
+   "feet4",
+   {
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du kennst ihn *nicht. Du hast *keine Fahrt bestellt.",
+   "face",
+   {
+    "light": "#9fc4ff",
+    "scared": 1,
+    "cuts": [
+     [
+      "keys",
+      {
+       "h": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du läufst quer durch den *Park. Hinter dir schlägt eine *Autotür zu.",
+   "snow",
+   {
+    "place": "PARK",
+    "fx": "steps",
+    "cuts": [
+     [
+      "feet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst zur Haustür. Der Schlüssel *klemmt.",
+   "outside",
+   {
+    "place": "HAUSTÜR",
+    "fx": "lock",
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Frau Roth? Ihre Fahrt ist *bezahlt. Von Marc. Er wartet schon *oben.",
+   "hall",
+   {
+    "shadow": 1,
+    "place": "HAUSFLUR",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Marc, dein Ex. Du hast ihn nie vom *Fahrdienst-Konto gelöscht. Er sieht *jeden Standort.",
+   "phone",
+   {
+    "who": "Marc",
+    "head": "FAHRDIENST-KONTO",
+    "info": [
+     "👤 Marc · Mitnutzer",
+     "📍 Live-Standort · an"
+    ],
+    "status": "aktiv",
+    "cuts": [
+     [
+      "sofa",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im vierten Stock geht *dein Licht an. Jemand *winkt.",
+   "wave",
+   {
+    "fx": "hit",
+    "place": "STRASSE",
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Komm hoch, Lena. Ich habe *Tee gemacht.",
+   "lockscreen",
+   {
+    "who": "Marc",
+    "msg": "Komm hoch, Lena.|Ich hab Tee gemacht.",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hängt dein Ex noch an *deinem Fahrdienst-Konto? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER SIEHT DEINE FAHRTEN?"
+   }
+  ]
+ ]
+}
