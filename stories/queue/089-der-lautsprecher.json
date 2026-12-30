@@ -1,0 +1,214 @@
+{
+ "night": 89,
+ "title": "Der Lautsprecher",
+ "format": "linear",
+ "opening": "stimme",
+ "clock": "20:35:40",
+ "rate": "+6%",
+ "caption": "Nacht 89: Dein Lautsprecher begrüßt dich mit dem Namen deiner Vormieterin. 🔊 Hast du bei deinem Einzug alles zurückgesetzt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "R",
+   "Willkommen zurück, *Elke. Dein Besuch wartet im *Wohnzimmer.",
+   "kitchen",
+   {
+    "place": "KÜCHE",
+    "fx": "ding",
+    "cuts": [
+     [
+      "living",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du heißt *nicht Elke. Und im Wohnzimmer wartet *niemand.",
+   "sofaBack",
+   {
+    "cuts": [
+     [
+      "sofa",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du wohnst seit *zwei Wochen hier. Elke war deine *Vormieterin.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "coat",
+      {}
+     ],
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Der Besuch ist *angekommen. Soll ich die *Haustür öffnen?",
+   "lamp",
+   {
+    "on": 1,
+    "fx": "ding",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du sagst *nein. Unten *summt trotzdem der Türöffner.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "place": "FLUR",
+    "fx": "lock",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schritte im *Treppenhaus. Langsam. Sie bleiben vor *deiner Tür stehen.",
+   "feet4",
+   {
+    "n": 2,
+    "fx": "steps",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Elke? Ich weiß, dass du *da bist. Mach *auf. Wir reden *nur. Ganz in Ruhe.",
+   "peephole",
+   {
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Frau Krause flüstert vom Stock *drüber: Der Mann sucht Elke *seit einem Jahr.",
+   "krause",
+   {
+    "place": "TREPPENHAUS",
+    "cuts": [
+     [
+      "stairsDown",
+      {}
+     ],
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wie hat er *sie gefunden? Dein Handy zeigt *eine Liste.",
+   "phone",
+   {
+    "who": "Lautsprecher",
+    "head": "HAUSHALT-KONTO",
+    "info": [
+     "👤 Elke · Admin",
+     "👤 Dieter · Mitglied"
+    ],
+    "status": "Gerät online",
+    "place": "KÜCHE",
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Elke ließ den Lautsprecher *zurück. Das Konto *blieb. Dieter sieht, wo das *Gerät online geht.",
+   "laptop",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "sw",
+      {}
+     ],
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das *Türschloss hängt im selben *Konto. Du hörst ein *Klicken.",
+   "key",
+   {
+    "place": "FLUR",
+    "fx": "lock",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "R",
+   "Wohnungstür *entsperrt. Willkommen *zurück, Dieter.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du bei deinem Einzug *jedes Gerät zurückgesetzt? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SETZ ALLES ZURÜCK"
+   }
+  ]
+ ]
+}

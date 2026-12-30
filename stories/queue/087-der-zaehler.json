@@ -1,0 +1,206 @@
+{
+ "night": 87,
+ "title": "Der Zähler",
+ "format": "linear",
+ "opening": "geraeusch",
+ "clock": "06:52:30",
+ "rate": "+6%",
+ "caption": "Nacht 87: Im Treppenhaus piept es, sobald du das Wasser aufdrehst. 🚿 Weißt du, wer deinen Zähler ausliest?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Im Treppenhaus *piept es. Immer wenn du das *Wasser aufdrehst.",
+   "bath",
+   {
+    "place": "BAD",
+    "fx": "hit",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du drehst zu. *Stille. Du drehst auf. Es *piept wieder.",
+   "sink",
+   {
+    "cuts": [
+     [
+      "bath",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Gestern lag ein *Zettel im Briefkasten. Ablesung. Ohne *Firmennamen.",
+   "bon",
+   {
+    "place": "FLUR",
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schleichst zur *Tür. Durch den Spion siehst du eine *Schulter.",
+   "hall",
+   {
+    "shadow": 1,
+    "fx": "steps",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "In seiner Hand *leuchtet ein Display. Es zeigt *deine Wohnung.",
+   "phone",
+   {
+    "who": "Ablesedienst",
+    "head": "ZÄHLERDATEN",
+    "info": [
+     "🚿 06:38 · Wasser an",
+     "🏠 Wohnung 7 · zu Hause"
+    ],
+    "status": "live",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er sieht, wann du *duschst. Wann du *kochst. Wann du *nicht da bist.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "sofaBack",
+      {}
+     ],
+     [
+      "outside",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Kissen liegt *schief. Gestern Mittag. Du warst im *Büro.",
+   "coat",
+   {
+    "cuts": [
+     [
+      "feet",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Frau Berger? Sie sind doch sonst *nie da. Machen Sie *kurz auf.",
+   "peephole",
+   {
+    "place": "TREPPENHAUS",
+    "cuts": [
+     [
+      "well",
+      {}
+     ],
+     [
+      "stairsDown",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du antwortest *nicht. Du drehst das Wasser *ab. Das Piepen *stoppt.",
+   "sink",
+   {
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Draußen bleibt es *still. Dann knarrt die *Treppe. Ganz *langsam. Nach unten.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "fx": "creak",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Auf der Fußmatte liegt ein *Zettel. Mit Uhrzeit.",
+   "slip",
+   {
+    "g": 1,
+    "place": "FLUR",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Nächste Ablesung: *Mittwoch, neun Uhr. Wasser *aus. Wohnung leer.",
+   "slip",
+   {
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Weißt du, wer deinen *Wasserzähler ausliest? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER LIEST DEINEN ZÄHLER?"
+   }
+  ]
+ ]
+}

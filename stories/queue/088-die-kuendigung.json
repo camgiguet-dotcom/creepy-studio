@@ -1,0 +1,224 @@
+{
+ "night": 88,
+ "title": "Die Kündigung",
+ "format": "linear",
+ "opening": "behauptung",
+ "clock": "12:50:40",
+ "rate": "+6%",
+ "caption": "Nacht 88: Laut Hausverwaltung hast du gekündigt. Drinnen läuft schon die Besichtigung. 🔑 Wer liest heimlich deine Mails mit?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "R",
+   "Laut Hausverwaltung hast du *gekündigt. Zum *Monatsende.",
+   "outside",
+   {
+    "place": "HAUSTÜR",
+    "fx": "ring",
+    "cuts": [
+     [
+      "keys",
+      {
+       "h": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Mittagspause. Du stehst vor deiner *Tür. Der Schlüssel *dreht nicht.",
+   "key",
+   {
+    "place": "HAUSFLUR",
+    "fx": "lock",
+    "cuts": [
+     [
+      "doorK",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Drinnen läuft ein *Staubsauger. Dann *Stimmen. Fremde.",
+   "doorGap",
+   {
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Und hier die *Küche. Die Mieterin lässt *alles zurück.",
+   "kitchen",
+   {
+    "place": "WOHNUNG",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Tür geht einen *Spalt auf. Ein Mann mit *Mappe. Er lächelt *freundlich.",
+   "doorGap",
+   {
+    "place": "HAUSFLUR",
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ],
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Frau Behrens hat per *Mail gekündigt. Heute um *sechs. Warten Sie bitte *draußen.",
+   "hall",
+   {
+    "shadow": 1,
+    "cuts": [
+     [
+      "cop",
+      {}
+     ],
+     [
+      "stairsDown",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst bei der Verwaltung an. Eine Frau liest dir die *Mail vor. Von *deiner Adresse.",
+   "call",
+   {
+    "who": "Hausverwaltung",
+    "cuts": [
+     [
+      "krause",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Antwort ging an eine *zweite Adresse. Dort liest jemand *mit.",
+   "phone",
+   {
+    "who": "Mail",
+    "head": "WEITERLEITUNG",
+    "info": [
+     "📧 Alle Mails → jonas.k",
+     "✅ aktiv seit März"
+    ],
+    "status": "aktiv",
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Jonas. Dein *Ex-Mitbewohner. Beim Umzug hast du ihm *geholfen. Er richtete die *Weiterleitung ein.",
+   "photo",
+   {
+    "nr": "7",
+    "cuts": [
+     [
+      "friends",
+      {}
+     ],
+     [
+      "sit2",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er fand nie eine *Wohnung. Deine war *billig. Groß. Mit *Balkon.",
+   "wave",
+   {
+    "place": "STRASSE",
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Oben geht am *Küchenfenster das Licht an. Jemand *winkt.",
+   "wave",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "sofaBack",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Herr Kern ist der *neue Mieter. Er wartet im *Wohnzimmer. Schon seit *heute früh.",
+   "doorShadow",
+   {
+    "place": "HAUSFLUR",
+    "cuts": [
+     [
+      "living",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Willkommen zu Hause, Mara. Ich habe dein *Bett schon *bezogen.",
+   "lockscreen",
+   {
+    "who": "Jonas",
+    "msg": "Willkommen zu Hause, Mara.|Dein Bett ist bezogen.",
+    "cuts": [
+     [
+      "stairsDown",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Wer liest heimlich *deine Mails mit? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "PRÜF DEINE WEITERLEITUNG"
+   }
+  ]
+ ]
+}
