@@ -1,0 +1,184 @@
+{
+ "night": 92,
+ "title": "Das Gerüst",
+ "format": "linear",
+ "opening": "klopfen",
+ "clock": "15:10:05",
+ "rate": "+6%",
+ "caption": "Nacht 92: Samstag klopft ein Mann am Fenster im vierten Stock. Er steht auf dem Gerüst. 🪟 Lässt du bei Bauarbeiten die Balkontür offen?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Es klopft am *Fenster. Im *vierten Stock.",
+   "sofa",
+   {
+    "place": "WOHNZIMMER",
+    "fx": "hit",
+    "cuts": [
+     [
+      "wave",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Draußen hängt ein *Gerüst. Das stand *gestern noch nicht da.",
+   "snow",
+   {
+    "day": 1,
+    "cuts": [
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es klopft *wieder. Drei Mal. Ein *Schatten schiebt sich vorbei.",
+   "shadow",
+   {
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter der Gardine steht ein *Mann. In *Arbeitsjacke. Er winkt dir *zu.",
+   "wave",
+   {
+    "cuts": [
+     [
+      "sofaBack",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du gehst in den *Flur. Frau Krause steht schon *dort. Sie ist *blass.",
+   "krause",
+   {
+    "place": "FLUR",
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "K",
+   "Heute ist *Samstag. Die Firma arbeitet nur *wochentags. Das ist kein *Handwerker.",
+   "krause",
+   {
+    "cuts": [
+     [
+      "stairsDown",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er klettert *Balkon für Balkon. Und klopft. Wer *aufmacht, ist zu Hause.",
+   "snow",
+   {
+    "day": 1,
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Dritten hat *niemand geöffnet. Seine Balkontür *steht jetzt offen.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "fx": "creak",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du *schließt deine Balkontür ab. Das Gerüst *wackelt. Er ist *schon da.",
+   "key",
+   {
+    "fx": "lock",
+    "cuts": [
+     [
+      "feet4",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Aushang im Hausflur: Gerüst bis zum *vierten Stock. Balkontüren *tagsüber offen halten.",
+   "list",
+   {
+    "cuts": [
+     [
+      "photo",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das hat er *gelesen. Samstags kommt *niemand. Nur *er.",
+   "outside",
+   {
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Samstags arbeitet hier *keiner. Mach *auf. Ich sehe *dich doch.",
+   "peephole",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Lässt du bei Bauarbeiten die *Balkontür offen? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "GERÜST VOR DEM HAUS?"
+   }
+  ]
+ ]
+}

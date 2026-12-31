@@ -1,0 +1,216 @@
+{
+ "night": 91,
+ "title": "Die Lampen",
+ "format": "linear",
+ "opening": "fenster",
+ "clock": "18:20:35",
+ "rate": "+6%",
+ "caption": "Nacht 91: Gegenüber geht jedes Mal dein Licht an. Eine Sekunde nach deinem. 💡 Löschst du dein Konto, bevor du etwas verkaufst?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Im Fenster gegenüber geht *dein Licht an. Eine *Sekunde später.",
+   "sofaBack",
+   {
+    "place": "WOHNUNG",
+    "fx": "hit",
+    "cuts": [
+     [
+      "wave",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest die Stehlampe *aus. Drüben wird es *auch dunkel.",
+   "sw",
+   {
+    "on": 0,
+    "cuts": [
+     [
+      "lamp",
+      {
+       "on": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest sie *wieder an. Drüben leuchtet es *ebenfalls.",
+   "lamp",
+   {
+    "on": 1,
+    "fx": "ding",
+    "cuts": [
+     [
+      "sofaBack",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im dunklen Fenster steht ein *Mann. Er hebt die *Hand. Wie zum *Gruß.",
+   "wave",
+   {
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du ziehst den *Vorhang zu. Das Flurlicht geht *trotzdem an. Von *allein.",
+   "hall",
+   {
+    "place": "FLUR",
+    "fx": "ding",
+    "cuts": [
+     [
+      "sw",
+      {
+       "on": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Bad *blinkt es. Kurz. Lang. Kurz. Wie ein *Signal.",
+   "bath",
+   {
+    "fx": "ding",
+    "cuts": [
+     [
+      "lamp",
+      {
+       "on": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Lampen-App zeigt ein *neues Gerät. Verbunden seit *zwei Wochen.",
+   "phone",
+   {
+    "who": "Lampen-App",
+    "head": "GERÄTE",
+    "info": [
+     "💡 Wohnzimmer",
+     "💡 Flur",
+     "📱 Neues Gerät"
+    ],
+    "status": "verbunden",
+    "place": "KÜCHE",
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Zwei Wochen. Da hast du deine alte *Lampenbrücke *verkauft.",
+   "laptop",
+   {
+    "cuts": [
+     [
+      "keys",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast sie nie *zurückgesetzt. Der Käufer *steuert noch immer dein Zuhause.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "sofa",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er sieht, wann du *duschst. Wann du *gehst. Und wann *niemand da ist.",
+   "bath",
+   {
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er zog *gegenüber ein. Er sieht dein Licht *und dich.",
+   "snow",
+   {
+    "cuts": [
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Handy *leuchtet. Die App schreibt *dir.",
+   "lockscreen",
+   {
+    "who": "Lampen-App",
+    "msg": "Heute 20 Uhr:|alle Lampen aus.",
+    "fx": "vib",
+    "cuts": [
+     [
+      "sofaBack",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Das Licht geht *aus. Überall. Nur *gegenüber brennt eins.",
+   "sw",
+   {
+    "on": 0,
+    "fx": "hit",
+    "cuts": [
+     [
+      "wave",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Löschst du dein *Konto, bevor du etwas *verkaufst? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SETZ ALLES ZURÜCK"
+   }
+  ]
+ ]
+}

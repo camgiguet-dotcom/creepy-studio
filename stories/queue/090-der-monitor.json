@@ -1,0 +1,231 @@
+{
+ "night": 90,
+ "title": "Der Monitor",
+ "format": "linear",
+ "opening": "kamera",
+ "clock": "22:12:20",
+ "rate": "+6%",
+ "caption": "Nacht 90: Im Spätkauf zeigt die Kamera einen Mann im Lager. Die Tür ist zu. 📺 Wer kennt den Code deiner Arbeit?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Auf dem Monitor steht ein *Mann. Im *Lager. Hinter dir.",
+   "cam",
+   {
+    "m": "full",
+    "place": "SPÄTI",
+    "fx": "hit",
+    "cuts": [
+     [
+      "store",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Lagertür ist *zu. Der Schlüssel hängt an *deinem Gürtel.",
+   "keys",
+   {
+    "h": 1,
+    "fx": "lock",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er steht *still. Und schaut direkt in die *Kamera.",
+   "cam",
+   {
+    "m": "full",
+    "fx": "static",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst den *Chef an. Es klingelt. Niemand *geht ran.",
+   "call",
+   {
+    "who": "Chef",
+    "cuts": [
+     [
+      "store",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Ladentür *bimmelt. Doch davor steht *niemand.",
+   "store",
+   {
+    "fx": "ding",
+    "cuts": [
+     [
+      "snow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Unter der Lagertür wird es *dunkel. Das Licht ist *aus.",
+   "doorGap",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "sw",
+      {
+       "on": 0
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schließt *auf. Die Regale sind *leer. Der Mann ist *weg.",
+   "keller",
+   {
+    "place": "LAGER",
+    "fx": "lock",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinten steht die *Hoftür offen. Jemand hat den *Code getippt.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Vier Ziffern. Seit *Jahren dieselben. Wer kennt sie *noch?",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Handy zeigt die *Kamera-App. Zwei Zugänge. *Beide online.",
+   "phone",
+   {
+    "who": "Kamera-App",
+    "head": "KAMERA-ZUGÄNGE",
+    "info": [
+     "👤 Chef · Admin",
+     "👤 Marcel · ehemals"
+    ],
+    "status": "2 online",
+    "place": "SPÄTI",
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Marcel. Dein *Vorgänger. Der Chef hat sein *Passwort nie gelöscht.",
+   "krause",
+   {
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er sieht dich *live. Und weiß, wann du das Lager *allein betrittst.",
+   "cam",
+   {
+    "m": "full",
+    "fx": "static",
+    "cuts": [
+     [
+      "list",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schön, dass du *aufgeräumt hast. Jetzt schließ die *Hintertür. Von *außen.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Der Monitor zeigt den *Hof. Da steht *jemand. Mit einer *Taschenlampe.",
+   "cam",
+   {
+    "m": "full",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hast du den *Code deiner Arbeit schon mal *ändern lassen? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "WER SIEHT DEINE KAMERA?"
+   }
+  ]
+ ]
+}
