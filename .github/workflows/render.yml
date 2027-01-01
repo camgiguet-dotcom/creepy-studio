@@ -38,7 +38,9 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu fonts-noto-core
           python scripts/validate.py "$S"
           pip install -q -r requirements.txt && npm ci --silent && npx remotion browser ensure --log=error
-          mkdir -p out/tts public
+          mkdir -p out/tts public/img
+          I=$(python -c "import json,os;print(json.load(open(os.environ['S'])).get('images',''))"); [ -z "$I" ] || for i in 1 2 3 4 5; do gh release download "bilder-$I" -D public/img --pattern '*.jpg' --clobber && break; sleep 20; done
+          python scripts/validate.py --images "$S"
           for i in 1 2 3 4 5; do python scripts/tts.py "$S" && break || sleep $((i*30)); done
           test -s "out/tts/$N.wav"
           python scripts/mix.py

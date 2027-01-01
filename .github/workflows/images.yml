@@ -5,17 +5,24 @@ on:
       file: {description: "real/shots/NOM.json", required: true}
       seed: {description: "graine", default: "1"}
       only: {description: "noms séparés par des espaces (vide = tout)", default: ""}
-permissions: {contents: read}
+  push:
+    branches: [main]
+    paths: ['real/shots/**.json']
+permissions: {contents: write}
+concurrency: {group: "images-${{ github.sha }}", cancel-in-progress: false}
+# Une image par tâche, pour tous les fichiers real/shots modifiés. "todo":[noms] dans le fichier = refaire seulement ceux-là.
 jobs:
   liste:
     runs-on: ubuntu-24.04
-    outputs: {names: "${{ steps.l.outputs.names }}"}
+    outputs: {items: "${{ steps.l.outputs.items }}", files: "${{ steps.l.outputs.files }}"}
     steps:
       - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
       - id: l
-        env: {F: "${{ inputs.file }}", ONLY: "${{ inputs.only }}"}
+        env: {F: "${{ inputs.file }}", ONLY: "${{ inputs.only }}", SEED: "${{ inputs.seed }}"}
         run: |
-          if [ -n "$ONLY" ]; then python3 -c "import json,os;print('names='+json.dumps(os.environ['ONLY'].split()))" >> "$GITHUB_OUTPUT"; else python3 real/gen.py liste "$F" >> "$GITHUB_OUTPUT"; fi
+          [ -n "$F" ] || F=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'real/shots/*.json')
+          python3 real/gen.py liste $F >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v4
         id: c
         with: {path: "m\nbin", key: zimage-q4k-1}
@@ -26,17 +33,39 @@ jobs:
           curl -fsSL --retry 5 -o m/q.gguf $H/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
           curl -fsSL --retry 5 -o m/ae.safetensors $H/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors
           curl -fsSL --retry 5 -o sd.zip https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1352-400a530/sd-master-400a530-bin-Linux-Ubuntu-24.04-x86_64.zip
-          unzip -q sd.zip -d z; find z -type f -exec cp {} bin/ \;; chmod +x bin/*; ls -la bin m
+          unzip -q sd.zip -d z; find z -type f -exec cp {} bin/ \;; chmod +x bin/*
   image:
     needs: liste
+    if: needs.liste.outputs.items != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
-    strategy: {fail-fast: false, max-parallel: 14, matrix: {name: "${{ fromJson(needs.liste.outputs.names) }}"}}
+    strategy: {fail-fast: false, max-parallel: 14, matrix: {it: "${{ fromJson(needs.liste.outputs.items) }}"}}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache/restore@v4
         with: {path: "m\nbin", key: zimage-q4k-1, fail-on-cache-miss: true}
-      - env: {F: "${{ inputs.file }}", N: "${{ matrix.name }}", SEED: "${{ inputs.seed }}"}
-        run: python3 real/gen.py image "$F" "$N" "$SEED"
+      - env: {F: "${{ matrix.it.f }}", N: "${{ matrix.it.n }}", SEED: "${{ matrix.it.s }}"}
+        run: for i in 1 2; do python3 real/gen.py image "$F" "$N" "$SEED" && break; done; ls img/*
       - uses: actions/upload-artifact@v4
-        with: {name: "img-${{ matrix.name }}-${{ inputs.seed }}", path: img, retention-days: 5}
+        with: {name: "img-${{ matrix.it.k }}-${{ matrix.it.n }}", path: img, retention-days: 5}
+  planche:
+    needs: [liste, image]
+    if: always() && needs.liste.outputs.items != '[]'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/download-artifact@v4
+        with: {path: img, merge-multiple: true}
+      - env: {GH_TOKEN: "${{ github.token }}", FILES: "${{ needs.liste.outputs.files }}"}
+        run: |
+          pip install -q pillow
+          for F in $FILES; do K=$(basename "$F" .json)
+            gh release view "bilder-$K" >/dev/null 2>&1 || gh release create "bilder-$K" --latest=false --title "bilder-$K" --notes "Images de la vidéo $K."
+            mkdir -p all/$K; gh release download "bilder-$K" -D all/$K --pattern '*.jpg' || true
+            python3 real/gen.py planche "$F" all/$K
+            gh release upload "bilder-$K" all/$K/*.jpg --clobber
+          done
+          git config user.name render-bot; git config user.email render-bot@users.noreply.github.com
+          git add real/planches; git commit -qm "Planches d'images" || exit 0
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep 5; done

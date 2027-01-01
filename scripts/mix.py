@@ -67,7 +67,13 @@ def drip():
     return nm(rev(o,1,.5))
 def ring():t=tm(1.5);return nm(np.sin(2*np.pi*425*t)*((t%1.5)<1.0)*np.minimum(1,t/.01))
 def siren():t=tm(2.4);f=435+145*(np.floor(t/.5)%2);return nm(rev(lp(np.sign(np.sin(2*np.pi*np.cumsum(f)/SR)),1500)*np.sin(np.pi*t/2.4),1.4,.6))
-FX=dict(drip=(drip,.24),ring=(ring,.13),siren=(siren,.12),lamp=(lamp,.26),chain=(chain,.17),static=(static,.2),lull=(lull,.2),breath=(breath,.26),vib=(vib,.20),ding=(ding,.13),bell=(bell,.34),hit=(hit,.42),death=(death,.75),rew=(rew,.2),steps=(steps,.5),glass=(glass,.4),lock=(lock,.4),creak=(creak,.28),rule=(rule,.4))
+def knock():   # trois coups sur une porte en bois
+    o=np.zeros(int(1.5*SR))
+    for d,a in((0,1),(.24,.85),(.5,1)):t=tm(.3);x=(np.sin(2*np.pi*120*t)*np.exp(-t*32)+.6*np.sin(2*np.pi*265*t)*np.exp(-t*48)+.5*lp(nz(.3),1800)*np.exp(-t*80))*a;i=int(d*SR);o[i:i+len(x)]+=x
+    return nm(rev(o,.9,.3))
+def door():   # porte qui claque dans une cage d'escalier
+    t=tm(1.1);return nm(rev(np.sin(2*np.pi*62*t)*np.exp(-t*13)+.9*lp(nz(1.1),1300)*np.exp(-t*30),1.8,.6))
+FX=dict(heart=(heart,.5),knock=(knock,.6),door=(door,.6),drip=(drip,.24),ring=(ring,.13),siren=(siren,.12),lamp=(lamp,.26),chain=(chain,.17),static=(static,.2),lull=(lull,.2),breath=(breath,.26),vib=(vib,.20),ding=(ding,.13),bell=(bell,.34),hit=(hit,.42),death=(death,.75),rew=(rew,.2),steps=(steps,.5),glass=(glass,.4),lock=(lock,.4),creak=(creak,.28),rule=(rule,.4))
 bus=np.zeros((L,2));ev=[]
 def put(x,t,g,pan=0):
     i=max(0,int(t*SR));j=min(L,i+len(x))
@@ -77,6 +83,7 @@ for k,b in enumerate(tl['beats']):
     x=b['x'];s=b['start']
     if 'fx' in x:
         f,g=FX[x['fx']];put(f(),s-(.05 if x['fx'] in('bell','glass','vib')else 0),g,rng.uniform(-.25,.25) if x['fx']=='glass' else 0);ev.append((s,x['fx']))
+    elif tl.get('real'):pass
     elif prev!=(b['shot'],x.get('z'),x.get('m')) and k:put(whoosh(),s-.12,.055,rng.uniform(-.4,.4))
     if x.get('choice'):
         d=b['end']-s;put(riser(d),s,.17)

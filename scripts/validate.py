@@ -1,8 +1,39 @@
 import json,re,sys,glob
 src=open('src/shots.jsx').read();S=set(re.findall(r'(\w+)(?::\w+)?(?=[,}])',src[src.rindex('export const SHOTS'):]));ex=open('src/extra.jsx').read();i=ex.index('EXTRA={');S|=set(re.findall(r'(\w+)(?=[,:}])',ex[i+7:]));rl=open('src/real.jsx').read();S|=set(re.findall(r'(\w+)(?=[,:}])',rl[rl.index('REAL={')+6:]))
 FX=set(re.findall(r'(\w+)=\(\w+,',[l for l in open('scripts/mix.py') if l.startswith('FX=')][0]));V=set(re.findall(r"'(\w)':\(",open('scripts/tts.py').read()));bad=0
-for f in sys.argv[1:]:
+IMG='--images' in sys.argv
+for f in [a for a in sys.argv[1:] if a!='--images']:
     e=[];d=json.load(open(f));B=d['beats'];w=sum(len(b[1].split()) for b in B);ids=set()
+    if d.get('format')=='real':  # format réaliste (Camille, 2027-01-01) : images photo
+        import os,difflib
+        if not 105<=w<=150:e.append(f'{w} mots (105-150)')
+        sp='real/shots/%s.json'%d.get('images','');sh=json.load(open(sp))['shots'] if os.path.exists(sp) else {}
+        if not sh:e.append('images : fichier introuvable '+sp)
+        used=[]
+        for k,b in enumerate(B):
+            x=b[3] if len(b)>3 else {}
+            if b[0] not in V:e.append(f'{k} voix {b[0]}')
+            if b[0]=='C':e.append(f'{k} voix C interdite (anglais)')
+            for n,o in [(b[2],x)]+[(c,{}) if isinstance(c,str) else c for c in x.get('cuts',[])]:
+                used.append(n)
+                if n not in sh:e.append(f'{k} image {n} absente de {sp}')
+                if IMG and not os.path.exists(f'public/img/{n}.jpg'):e.append(f'{k} image {n} pas fabriquée')
+                if o.get('fx') and o['fx'] not in FX:e.append(f"{k} fx {o['fx']}")
+                if o.get('f') and (len(o['f'])!=4 or not 1<=o['f'][2]<=2.2 or not 1<=o['f'][3]<=2.2):e.append(f'{k} cadrage f:[x%,y%,zoom,zoom] zoom entre 1 et 2.2')
+            if x.get('gap',0)>.4:e.append(f'{k} silence trop long')
+            if len(b[1].split())>=12 and not x.get('cuts'):e.append(f'{k} phrase longue sans cuts')
+        if len(set(used))<12:e.append(f'{len(set(used))} images différentes (12 minimum)')
+        if not (B[0][3] if len(B[0])>3 else {}).get('fx'):e.append('un son fort dans le 1er beat')
+        if not (B[-1][3] if len(B[-1])>3 else {}).get('cta'):e.append('cta au dernier beat')
+        if not re.match(r'\s*nacht %s: '%d.get('night'),d.get('caption',''),re.I):e.append(f"caption : commence par « Nacht {d.get('night')}: »")
+        if len(re.findall(r'#\S+',d.get('caption','')))!=5:e.append('caption : 5 hashtags')
+        if 'stories/done/' not in f:
+            for q in sorted(glob.glob('stories/done/*.json')+glob.glob('stories/queue/*.json'))[-60:]:
+                if q==f:continue
+                o=json.load(open(q));r=difflib.SequenceMatcher(None,o['beats'][0][1].lower(),B[0][1].lower()).ratio()
+                if r>.72:e.append(f'1re phrase trop proche de {q}')
+                if o['title'].lower()==d['title'].lower():e.append(f'titre déjà pris {q}')
+        print(f,'OK' if not e else e);bad|=bool(e);continue
     if d.get('format')=='linear':  # format réaliste sans choix (Camille, 2026-12-07)
         if not 135<=w<=165:e.append(f'{w} mots (135-165)')
         # 2026-12-20 : ouvertures variées obligatoires + anti-répétition (scripts/variety.py). L'ouverture figée bigNotif reste interdite (rétention 17-29 %).

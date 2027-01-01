@@ -2,7 +2,7 @@
 import sys,json,re,asyncio,edge_tts,subprocess,os,numpy as np,soundfile as sf,scipy.signal as ss
 FF=os.environ.get('FF','ffmpeg');SR=44100
 st=json.load(open(sys.argv[1]));name=os.path.basename(sys.argv[1])[:-5]
-V={'N':('de-DE-FlorianMultilingualNeural',st['rate'],'-4Hz'),'C':('en-US-AvaMultilingualNeural','+8%','+0Hz'),'K':('de-DE-TanjaNeural','+4%','-14Hz'),'O':('de-DE-TanjaNeural','+2%','-16Hz'),'V':('de-DE-ChristophNeural','+10%','+0Hz'),'R':('de-DE-ChristophNeural','+14%','+0Hz'),'L':('en-US-EmmaMultilingualNeural','+12%','+0Hz'),'M':('de-DE-TanjaNeural','-14%','-6Hz'),'D':('de-DE-FlorianMultilingualNeural','-12%','-4Hz')}
+V={'P':('de-DE-KillianNeural','+2%','-6Hz'),'F':('de-DE-KatjaNeural','+4%','+0Hz'),'N':('de-DE-FlorianMultilingualNeural',st['rate'],'-4Hz'),'C':('en-US-AvaMultilingualNeural','+8%','+0Hz'),'K':('de-DE-TanjaNeural','+4%','-14Hz'),'O':('de-DE-TanjaNeural','+2%','-16Hz'),'V':('de-DE-ChristophNeural','+10%','+0Hz'),'R':('de-DE-ChristophNeural','+14%','+0Hz'),'L':('en-US-EmmaMultilingualNeural','+12%','+0Hz'),'M':('de-DE-TanjaNeural','-14%','-6Hz'),'D':('de-DE-FlorianMultilingualNeural','-12%','-4Hz')}
 n=lambda x:re.sub(r'[^a-zäöüß0-9]','',x.lower())
 def toks(t):
     o=[]
@@ -87,5 +87,5 @@ for b in B:
     if 'id' in x:mem[x['id']]=c
 w=np.zeros(int(D*SR))
 for t,y in out:i=int(t*SR);y=y[:len(w)-i];w[i:i+len(y)]+=y
-sf.write(f'out/tts/{name}.wav',w,SR);json.dump(dict(name=name,night=st['night'],deaths=st.get('deaths',3),linear=st.get('format')=='linear',dur=D,beats=B),open('src/timeline.json','w'),ensure_ascii=False,indent=0)
+sf.write(f'out/tts/{name}.wav',w,SR);json.dump(dict(name=name,night=st['night'],deaths=st.get('deaths',3),linear=st.get('format')=='linear',real=st.get('format')=='real',dur=D,beats=B),open('src/timeline.json','w'),ensure_ascii=False,indent=0)
 print('durée',round(D,1),'mots',sum(len(b['words']) for b in B));print([(b['start'],b['shot']) for b in B if b['end']-b['start']<.45])
