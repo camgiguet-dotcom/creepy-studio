@@ -1,0 +1,227 @@
+{
+ "night": 95,
+ "title": "Der Bruder",
+ "format": "linear",
+ "opening": "handy",
+ "clock": "21:32:10",
+ "rate": "+6%",
+ "caption": "Nacht 95: Dein Bruder schreibt, er steht vor der Tür. Dabei ist er in Lissabon. 📱 Zeigt dein Sperrbildschirm Nachrichten an?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Dein Handy *vibriert. Felix schreibt: *Ich stehe vor deiner Tür.",
+   "kitchen",
+   {
+    "place": "KÜCHE",
+    "fx": "vib",
+    "cuts": [
+     [
+      "lockscreen",
+      {
+       "who": "Felix",
+       "msg": "Ich stehe vor deiner Tür."
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dein Bruder ist in *Lissabon. Seit *vier Tagen.",
+   "friends",
+   {
+    "cuts": [
+     [
+      "sofaBack",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rufst ihn *an. Im Hausflur *klingelt ein Handy.",
+   "call",
+   {
+    "who": "Felix",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es ist *dein Klingelton. Nur für *ihn.",
+   "doorGap",
+   {
+    "place": "FLUR",
+    "fx": "ring",
+    "cuts": [
+     [
+      "stairsDown",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du tippst: *Wo bist du wirklich? Du schickst es *ab.",
+   "kitchen",
+   {
+    "cuts": [
+     [
+      "hall",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Mach *auf, Sina. Mir ist *kalt.",
+   "chat",
+   {
+    "who": "Felix",
+    "n": 2,
+    "msg": "Mach auf, Sina.|Mir ist kalt.",
+    "fx": "ding",
+    "cuts": [
+     [
+      "peephole",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Klinke geht *runter. Ganz *leise. Jemand *probiert es.",
+   "knock",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "key",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaltest das *Licht aus. Im Flur *atmet jemand.",
+   "sw",
+   {
+    "on": 0,
+    "cuts": [
+     [
+      "feet4",
+      {
+       "fx": "steps"
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Durch den *Spion: ein Mann. Mit *Felix' Mütze. Er hält ein *Handy ans Ohr.",
+   "peephole",
+   {
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Familienchat steht seit *Montag: Sina ist *allein. Schaut nach ihr.",
+   "chat",
+   {
+    "who": "Familie",
+    "n": 2,
+    "msg": "Mama: Sina ist bis Sonntag|allein. Schaut mal nach ihr!",
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Felix wurde in *Lissabon beklaut. Sein Handy liegt *ungesperrt in fremder Hand.",
+   "street",
+   {
+    "car": 1,
+    "cuts": [
+     [
+      "run",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Vorschau an. Kalender offen. *Mamas Nachricht ganz *oben.",
+   "keys",
+   {
+    "h": 1,
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast ihm *geantwortet. Jetzt steht da: *gelesen.",
+   "lockscreen",
+   {
+    "who": "Felix",
+    "msg": "Gelesen 21:33",
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke, Sina. Jetzt weiß ich, dass du *wach bist.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Zeigt dein *Sperrbildschirm Nachrichten an? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SPERRE DIE VORSCHAU"
+   }
+  ]
+ ]
+}

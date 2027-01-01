@@ -1,0 +1,209 @@
+{
+ "night": 94,
+ "title": "Die Tonne",
+ "format": "linear",
+ "opening": "gegenstand",
+ "clock": "07:35:10",
+ "rate": "+6%",
+ "caption": "Nacht 94: Dein Müllsack ist aufgeschnitten. Nur das Papier fehlt. 🗑️ Schredderst du dein Altpapier?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "Dein Müllsack liegt *aufgeschnitten im Hof. Das Papier ist *weg.",
+   "trash",
+   {
+    "place": "HOF",
+    "fx": "hit",
+    "cuts": [
+     [
+      "outside",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Nur das *Papier. Alles andere hat er *liegen lassen. Sogar die Bananenschale.",
+   "snow",
+   {
+    "cuts": [
+     [
+      "trash",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Gestern hast du den *Ordner entsorgt. Ungeschreddert. Du hattest *keine Lust.",
+   "bon",
+   {
+    "cuts": [
+     [
+      "coat",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Kontoauszüge. *Flugbuchung. Steuernummer. Deine *Unterschrift.",
+   "ausweis",
+   {
+    "cuts": [
+     [
+      "bon",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du fliegst *heute um elf. Für *zwei Wochen.",
+   "keys",
+   {
+    "h": 1,
+    "place": "KÜCHE",
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schönen Urlaub, Paul. Elf Uhr, *Terminal zwei?",
+   "lockscreen",
+   {
+    "who": "Unbekannt",
+    "msg": "Schönen Urlaub, Paul.|Elf Uhr, Terminal zwei?",
+    "fx": "ding",
+    "cuts": [
+     [
+      "kitchen",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du schaust aus dem *Fenster. Im Hof steht ein *Mann. Er *liest.",
+   "sofaBack",
+   {
+    "cuts": [
+     [
+      "wave",
+      {}
+     ],
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er blättert in *deinem Ordner. Und hebt *grüßend die Hand.",
+   "outside",
+   {
+    "cuts": [
+     [
+      "street",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Dann klingelt es. Und es *klopft. Im *Takt deines Herzens.",
+   "heart",
+   {
+    "place": "FLUR",
+    "fx": "steps",
+    "cuts": [
+     [
+      "doorGap",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Paketdienst. Ich habe was für *Paul Lang. Ich *warte hier.",
+   "peephole",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "slip",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er durchsucht *Mülltonnen. Er sucht *Urlaubsbuchungen. Und wartet in *leeren Wohnungen.",
+   "cop",
+   {
+    "cuts": [
+     [
+      "hall",
+      {
+       "shadow": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du hast ihm *alles gegeben. Adresse, Namen und den *Reisetag.",
+   "closet",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Fahr ruhig, Paul. Ich *hüte deine Wohnung. Zwei Wochen sind *lang.",
+   "lockscreen",
+   {
+    "who": "Unbekannt",
+    "msg": "Fahr ruhig, Paul.|Ich hüte deine Wohnung.",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schredderst du dein *Altpapier? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SCHREDDERE ALLES"
+   }
+  ]
+ ]
+}

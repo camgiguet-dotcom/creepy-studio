@@ -1,0 +1,221 @@
+{
+ "night": 93,
+ "title": "Die Besichtigung",
+ "format": "linear",
+ "opening": "treppenhaus",
+ "clock": "19:10:25",
+ "rate": "+6%",
+ "caption": "Nacht 93: Zur Wohnungsbesichtigung wartet nur eine Mappe mit deinen Unterlagen. 🏚️ Schickst du jedem Makler deinen Ausweis?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte",
+ "beats": [
+  [
+   "N",
+   "An der Tür klebt *dein Name. Zur *Besichtigung.",
+   "knock",
+   {
+    "place": "TREPPENHAUS",
+    "fx": "hit",
+    "cuts": [
+     [
+      "well",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Sonst steht da *niemand. Kein *Makler. Keine anderen *Bewerber.",
+   "stairsDown",
+   {
+    "empty": 1,
+    "cuts": [
+     [
+      "shadow",
+      {
+       "empty": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Die Tür steht *offen. Drinnen brennt *Kerzenlicht.",
+   "doorGap",
+   {
+    "fx": "creak",
+    "cuts": [
+     [
+      "living",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Flur liegt eine *Mappe. Obenauf dein *Ausweis.",
+   "hall",
+   {
+    "place": "WOHNUNG",
+    "cuts": [
+     [
+      "ausweis",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Gehaltsnachweis. *Schufa. Kontoauszüge. Alles, was du *gestern geschickt hast.",
+   "bon",
+   {
+    "cuts": [
+     [
+      "laptop",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Hinter dir fällt die *Tür ins Schloss.",
+   "key",
+   {
+    "fx": "lock",
+    "cuts": [
+     [
+      "doorShadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Aus dem Bad kommt *Wasserrauschen. Dann *Schritte. Ganz *langsam.",
+   "feet4",
+   {
+    "fx": "steps",
+    "cuts": [
+     [
+      "bath",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Schön, dass Sie *pünktlich sind, Frau Lenz. Die Wohnung ist *noch frei.",
+   "shadow",
+   {
+    "cuts": [
+     [
+      "hall",
+      {
+       "shadow": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Im Bad hängen *Fotos. Lauter Bewerber. Mit *roten Kreuzen.",
+   "bath",
+   {
+    "cuts": [
+     [
+      "friends",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Nur ein Foto hat *kein Kreuz. Es zeigt *dich. Von *heute Morgen.",
+   "mirror",
+   {
+    "cuts": [
+     [
+      "face",
+      {
+       "light": "#9fc4ff",
+       "scared": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Du rennst zur Tür. Sie ist *abgeschlossen. Dein Handy hat *kein Netz.",
+   "run",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "keys",
+      {
+       "h": 1
+      }
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Es gab nie eine *Anzeige. Nur das *Formular, das du *ausgefüllt hast.",
+   "laptop",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "desk",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Er sucht jemanden, der *allein wohnt. Und *alles mitschickt.",
+   "living",
+   {
+    "who": 1,
+    "cuts": [
+     [
+      "sofa",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "V",
+   "Danke für die *vollständigen Unterlagen. Jetzt weiß ich, wo du *arbeitest.",
+   "doorShadow",
+   {
+    "fx": "hit",
+    "cuts": [
+     [
+      "shadow",
+      {}
+     ]
+    ]
+   }
+  ],
+  [
+   "N",
+   "Schickst du jedem Makler *Ausweis und Gehaltsnachweis? Ja oder nein? Folge mir für die *nächste Nacht.",
+   "end2",
+   {
+    "cta": "SCHICK NICHT ALLES"
+   }
+  ]
+ ]
+}
