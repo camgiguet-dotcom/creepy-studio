@@ -1,0 +1,303 @@
+{
+"title": "Er steht hinter dir. Du hast 1 Minute.",
+"night": 96,
+"format": "dilemma",
+"rate": "+8%",
+"clock": "00:30:00",
+"beats": [
+[
+"N",
+"Er steht *hinter dir. Und du hast genau *eine *Minute.",
+"mann",
+{
+"fx": "hit",
+"cuts": [
+[
+"mann",
+{
+"smile": 1
+}
+],
+[
+"zeit",
+{}
+]
+]
+}
+],
+[
+"N",
+"Null Uhr dreißig. Es klopft.",
+"tuer",
+{
+"fx": "knock",
+"zeitAn": 1,
+"gap": 0.2
+}
+],
+[
+"N",
+"Zwei Polizisten. Du hast sie nicht *gerufen.",
+"spion",
+{}
+],
+[
+"P",
+"Guten Abend. Sind Sie allein?",
+"polizist",
+{
+"gap": 0.15
+}
+],
+[
+"N",
+"Du nickst. Aber er sieht *an dir *vorbei.",
+"polizist",
+{
+"gap": 0.12,
+"look": [
+-0.5,
+-0.5
+],
+"wide": 0.5,
+"brow": 0.8,
+"sweat": 1,
+"cuts": [
+[
+"augen",
+{}
+]
+]
+}
+],
+[
+"N",
+"In deinen dunklen *Flur.",
+"flur",
+{
+"fx": "hit",
+"who": 1
+}
+],
+[
+"P",
+"Nur eine Routinekontrolle.",
+"polizist",
+{
+"gap": 0.15,
+"smile": 0.9,
+"wide": 0.5,
+"sweat": 1
+}
+],
+[
+"N",
+"Dann hält er seinen Block hoch. *Nicht *umdrehen.",
+"polizist",
+{
+"gap": 0.1,
+"smile": 0.6,
+"wide": 0.6,
+"sweat": 1,
+"fx": "heart",
+"cuts": [
+[
+"block",
+{}
+]
+]
+}
+],
+[
+"N",
+"Regel eins.",
+"regel",
+{
+"n": 1,
+"fx": "rule",
+"gap": 0.3
+}
+],
+[
+"N",
+"Lass dir *nichts anmerken. Hinter dir knarrt der Boden.",
+"hinter",
+{
+"fx": "creak",
+"cuts": [
+[
+"fuesse",
+{}
+]
+]
+}
+],
+[
+"P",
+"Ihr Auto steht im Weg. Kommen Sie kurz mit runter?",
+"polizist",
+{
+"gap": 0.15,
+"smile": 0.7,
+"wide": 0.5,
+"sweat": 1,
+"cuts": [
+[
+"funk",
+{}
+]
+]
+}
+],
+[
+"N",
+"Du hast gar *kein *Auto.",
+"rad",
+{
+"gap": 0.2
+}
+],
+[
+"N",
+"Regel zwei.",
+"regel",
+{
+"n": 2,
+"fx": "rule",
+"gap": 0.15
+}
+],
+[
+"N",
+"Spiel mit. Deine Hände zittern. Die Kette *klemmt.",
+"hinter",
+{
+"fx": "chain",
+"near": 0.5,
+"cuts": [
+[
+"kette",
+{}
+]
+]
+}
+],
+[
+"N",
+"Und du spürst seinen *Atem im Nacken.",
+"nacken",
+{
+"fx": "breath"
+}
+],
+[
+"N",
+"Die Kette fällt.",
+"kette",
+{
+"auf": 1,
+"fx": "lock",
+"gap": 0.3
+}
+],
+[
+"N",
+"Die Polizistin packt deinen Arm. *Raus!",
+"raus",
+{
+"zeitAus": 1,
+"fx": "hit"
+}
+],
+[
+"N",
+"Hinter dir knallt die Tür zu.",
+"tuer",
+{
+"zu": 1,
+"fx": "door",
+"gap": 0.15
+}
+],
+[
+"N",
+"Und jemand schließt ab. Von *innen.",
+"tuer",
+{
+"schloss": 1,
+"fx": "lock"
+}
+],
+[
+"N",
+"Als sie die Wohnung stürmen, ist sie *leer.",
+"leer",
+{
+"gap": 0.3,
+"jump": "00:48:00"
+}
+],
+[
+"N",
+"Aber unter deinem Bett liegen elf Fotos. Von dir. Im *Schlaf.",
+"bett",
+{
+"leer": 1,
+"cuts": [
+[
+"fotos",
+{}
+]
+]
+}
+],
+[
+"N",
+"Eins für jede Nacht, die er schon bei dir war.",
+"fotos",
+{
+"cuts": [
+[
+"hinter",
+{
+"near": 1,
+"smile": 1
+}
+]
+],
+"alle": 1
+}
+],
+[
+"N",
+"Dann vibriert dein Handy. Eine Nachricht. *Zwölf.",
+"handy",
+{
+"msg": "Zwölf.",
+"uhr": "00:52",
+"fx": "vib",
+"gap": 0.3
+}
+],
+[
+"N",
+"Hättest du dich umgedreht? Folge mir. Und schau heute unter dein *Bett.",
+"polizist",
+{
+"gap": 0.3,
+"sweat": 1,
+"wide": 0.6,
+"brow": 0.9,
+"fx": "heart",
+"cuts": [
+[
+"bett",
+{}
+]
+],
+"cta": "FOLGE MIR"
+}
+]
+],
+"caption": "Nacht 96: Er steht hinter dir. Du hast genau eine Minute. 🚪 Hättest du dich umgedreht?\n#horror #gruselgeschichte #creepypasta #horrorstory #gänsehaut"
+}

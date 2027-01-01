@@ -83,7 +83,7 @@ for k,b in enumerate(tl['beats']):
     x=b['x'];s=b['start']
     if 'fx' in x:
         f,g=FX[x['fx']];put(f(),s-(.05 if x['fx'] in('bell','glass','vib')else 0),g,rng.uniform(-.25,.25) if x['fx']=='glass' else 0);ev.append((s,x['fx']))
-    elif tl.get('real'):pass
+    elif tl.get('dilemma') and b['shot']=='zeit':put(rule(),s,.4)
     elif prev!=(b['shot'],x.get('z'),x.get('m')) and k:put(whoosh(),s-.12,.055,rng.uniform(-.4,.4))
     if x.get('choice'):
         d=b['end']-s;put(riser(d),s,.17)
@@ -92,6 +92,14 @@ for k,b in enumerate(tl['beats']):
     if b['shot']=='end1':
         for q in range(tl['deaths']+1):put(tick(),s+.4+q*.18,.2)
     prev=(b['shot'],x.get('z'),x.get('m'))
+if tl.get('dilemma'):   # compte à rebours : tic-tac puis coeur qui accélère, montée avant la fin
+    a=next((b['start'] for b in tl['beats'] if b['x'].get('zeitAn')),None);z=next((b['start'] for b in tl['beats'] if b['x'].get('zeitAus')),D)
+    if a is not None:
+        q=a
+        while q<z:put(tick(),q,.10,.3 if int(q*2)%2 else -.3);q+=1-.5*(q-a)/(z-a)
+        q=a+.45*(z-a)
+        while q<z:put(heart(),q,.34);q+=1.05-.45*(q-a)/(z-a)
+        put(riser(4),z-4,.15)
 # nappe : drone grave + souffle + grappe dissonante lente
 t=np.arange(L)/SR;dr=np.zeros((L,2))
 for ch,de in((0,0),(1,.11)):
