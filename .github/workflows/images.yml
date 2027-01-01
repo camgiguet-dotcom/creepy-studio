@@ -1,0 +1,42 @@
+name: images
+on:
+  workflow_dispatch:
+    inputs:
+      file: {description: "real/shots/NOM.json", required: true}
+      seed: {description: "graine", default: "1"}
+      only: {description: "noms séparés par des espaces (vide = tout)", default: ""}
+permissions: {contents: read}
+jobs:
+  liste:
+    runs-on: ubuntu-24.04
+    outputs: {names: "${{ steps.l.outputs.names }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        env: {F: "${{ inputs.file }}", ONLY: "${{ inputs.only }}"}
+        run: |
+          if [ -n "$ONLY" ]; then python3 -c "import json,os;print('names='+json.dumps(os.environ['ONLY'].split()))" >> "$GITHUB_OUTPUT"; else python3 real/gen.py liste "$F" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/cache@v4
+        id: c
+        with: {path: "m\nbin", key: zimage-q4k-1}
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p m bin z; H=https://huggingface.co
+          curl -fsSL --retry 5 -o m/z.gguf $H/leejet/Z-Image-Turbo-GGUF/resolve/main/z_image_turbo-Q4_K.gguf
+          curl -fsSL --retry 5 -o m/q.gguf $H/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
+          curl -fsSL --retry 5 -o m/ae.safetensors $H/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors
+          curl -fsSL --retry 5 -o sd.zip https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1352-400a530/sd-master-400a530-bin-Linux-Ubuntu-24.04-x86_64.zip
+          unzip -q sd.zip -d z; find z -type f -exec cp {} bin/ \;; chmod +x bin/*; ls -la bin m
+  image:
+    needs: liste
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy: {fail-fast: false, max-parallel: 14, matrix: {name: "${{ fromJson(needs.liste.outputs.names) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with: {path: "m\nbin", key: zimage-q4k-1, fail-on-cache-miss: true}
+      - env: {F: "${{ inputs.file }}", N: "${{ matrix.name }}", SEED: "${{ inputs.seed }}"}
+        run: python3 real/gen.py image "$F" "$N" "$SEED"
+      - uses: actions/upload-artifact@v4
+        with: {name: "img-${{ matrix.name }}-${{ inputs.seed }}", path: img, retention-days: 5}

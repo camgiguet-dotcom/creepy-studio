@@ -1,0 +1,20 @@
+{"cast":{
+"OLD":"a 55 year old German police officer, grey short beard, tired pale eyes, deep wrinkles, dark navy police jacket with a reflective POLIZEI patch on the chest, dark navy cap",
+"YOUNG":"a 30 year old German policewoman, blonde hair tied back, dark navy police jacket with a reflective POLIZEI patch"},
+"shots":{
+"spion":"View through a door peephole, strong circular fisheye distortion with black vignette around it. {OLD} and {YOUNG} stand very close in a dim apartment stairwell at night, looking straight into the peephole, serious faces",
+"spalt":"First person view from inside a dark apartment, the front door is open only a hand wide, held by a brass security chain in the foreground. Through the gap in the cold stairwell light: {OLD}, looking in",
+"alt_vorbei":"Extreme close-up portrait of {OLD}, his eyes look past the camera over the viewer's shoulder, frightened and frozen expression, trying to stay calm, cold stairwell light from above",
+"jung_angst":"Close-up of {YOUNG} standing in a dim stairwell, her face tense, her hand slowly moving to her radio, eyes fixed on something behind the camera",
+"flur":"Long dark narrow hallway of an ordinary old German apartment at night, coats on hooks, shoes on the floor, a door at the end half open, almost completely black inside, a thin strip of light on wooden floorboards, nobody there",
+"flur_mann":"Long dark narrow hallway of an ordinary old German apartment at night, coats on hooks, shoes on the floor, at the far end in the half open doorway the barely visible dark outline of a tall thin man standing completely still, face lost in shadow",
+"laecheln":"Close-up of {OLD} in a dim stairwell, forcing a stiff unnatural polite smile while his eyes are wide with fear",
+"hand":"Close-up of the trembling hand of an older police officer in a dark navy sleeve writing with a ballpoint pen on a small paper notepad, dim stairwell light, shallow depth of field",
+"block":"Close-up of a small paper notepad held up by the hand of a police officer in a dark navy sleeve. On the paper, in shaky handwritten blue ballpoint capital letters, only these words: \"NICHT UMDREHEN\". Dim stairwell, shallow depth of field",
+"schulter":"Seen from behind, close: the back of the head and shoulder of a woman with brown hair in a grey sweater standing at her open front door, bright cold stairwell light in front of her; behind her in the black foreground hallway, out of focus, the edge of a pale hand on the wall",
+"fuesse":"Floor level photo in a dark hallway, bare dirty feet of an adult man standing on old wooden floorboards just behind a half open door, dust, cold light",
+"treppe":"First person view down an old German apartment staircase at night, worn stone steps, iron railing, a police officer in dark navy jacket going down in front, looking back up, cold neon light",
+"tuer_zu":"Closed old brown wooden apartment door seen from a dim stairwell at night, brass lock and peephole, a thin line of light under the door, and in that light the shadows of two feet",
+"foto_fenster":"Blurry zoomed in phone photo taken at night from across the street: a lit living room window on the third floor of a German apartment block, a woman with brown hair in a grey sweater sits on a sofa looking at her phone, long curtains on the left",
+"vorhang":"Extremely zoomed grainy phone photo through a window at night: long beige curtain in a lit living room, and beside the curtain the pale half hidden face of a thin man staring toward the sofa, his bare feet visible under the curtain",
+"vorhang_du":"First person view in a dark bedroom at night, lit only by a phone screen, long curtains closed in front of a window, slightly bulging in the middle as if someone could be standing behind, no face visible"}}
