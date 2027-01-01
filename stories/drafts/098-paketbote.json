@@ -1,0 +1,285 @@
+{
+"title": "Er klingelt an jeder Tür. Jetzt ist deine dran.",
+"night": 98,
+"format": "dilemma",
+"rate": "+8%",
+"clock": "21:41:00",
+"killer": "kurier",
+"du": "lea",
+"beats": [
+[
+"N",
+"Er klingelt an *jeder Tür. Wer aufmacht, ist *weg.",
+"spion",
+{
+"ort": "treppenhaus",
+"killer": "kurier",
+"fx": "bell",
+"cuts": [
+[
+"mann",
+{
+"smile": 1
+}
+]
+]
+}
+],
+[
+"N",
+"Einundzwanzig Uhr einundvierzig. Dritter Stock. Du stehst am Spion.",
+"du",
+{
+"ort": "flur",
+"cuts": [
+[
+"spion",
+{
+"leer": 1,
+"ort": "treppenhaus"
+}
+]
+]
+}
+],
+[
+"N",
+"Gegenüber macht Herr Wolf auf.",
+"tuer",
+{
+"nr": "31",
+"ort": "treppenhaus",
+"fx": "creak"
+}
+],
+[
+"V",
+"Für mich? Ich habe gar nichts bestellt.",
+"person",
+{
+"wer": "opa",
+"gap": 0.1,
+"brow": 0.3
+}
+],
+[
+"N",
+"Die Tür fällt zu. Daran klebt jetzt ein *Zettel.",
+"tuer",
+{
+"nr": "31",
+"zu": 1,
+"fx": "door",
+"cuts": [
+[
+"zettel",
+{
+"txt": "ZUGESTELLT",
+"rot": 1
+}
+]
+]
+}
+],
+[
+"N",
+"Noch drei Türen. Dann kommt *deine.",
+"schacht",
+{
+"gap": 0.15
+}
+],
+[
+"N",
+"Sechzig Sekunden.",
+"zeit",
+{
+"txt": "1:00",
+"zeitAn": 60
+}
+],
+[
+"N",
+"Regel eins. Licht *aus.",
+"regel",
+{
+"n": 1,
+"fx": "rule",
+"cuts": [
+[
+"dunkel",
+{}
+]
+]
+}
+],
+[
+"N",
+"Es klingelt. Bei *dir.",
+"tuer",
+{
+"nr": "34",
+"fx": "bell",
+"gap": 0.2
+}
+],
+[
+"N",
+"Regel zwei. Handy *lautlos.",
+"regel",
+{
+"n": 2,
+"fx": "rule"
+}
+],
+[
+"N",
+"Zu *spät.",
+"anruf",
+{
+"name": "Mama",
+"fx": "vib",
+"gap": 0.1
+}
+],
+[
+"N",
+"Unter der Tür bleibt ein Schatten stehen.",
+"schatten",
+{
+"fx": "steps",
+"gap": 0.15
+}
+],
+[
+"D",
+"Lea? Ich habe etwas für *dich.",
+"spion",
+{
+"killer": "kurier",
+"fx": "heart",
+"gap": 0.25
+}
+],
+[
+"N",
+"Woher kennt er deinen *Namen?",
+"du",
+{
+"ort": "flur",
+"gap": 0.1
+}
+],
+[
+"N",
+"Die Klinke geht runter. Du rennst in den *Schrank.",
+"tuer",
+{
+"nr": "34",
+"klinke": 1,
+"ort": "treppenhaus",
+"fx": "lock",
+"cuts": [
+[
+"rennen",
+{
+"ort": "flur",
+"who": 1
+}
+]
+]
+}
+],
+[
+"N",
+"Er bleibt *genau vor dir stehen.",
+"schrank",
+{
+"ort": "schlafzimmer",
+"fx": "breath",
+"gap": 0.2
+}
+],
+[
+"N",
+"Dann Sirenen. Er dreht sich um und *geht.",
+"fern",
+{
+"ort": "flur",
+"zeitAus": 1,
+"fx": "siren",
+"gap": 0.2
+}
+],
+[
+"P",
+"Er war schon weg. Aber er hat etwas dagelassen.",
+"person",
+{
+"wer": "alt",
+"zweite": "frau",
+"ort": "wohnzimmer",
+"gap": 0.25,
+"cuts": [
+[
+"ding",
+{
+"was": "paket"
+}
+]
+]
+}
+],
+[
+"N",
+"Ein Paket. Für dich. Der *Absender bist *du.",
+"zettel",
+{
+"txt": "VON: LEA|AN: LEA",
+"ort": "kueche",
+"gap": 0.15
+}
+],
+[
+"N",
+"Darin liegt dein *Wohnungsschlüssel. Dreimal nachgemacht.",
+"ding",
+{
+"was": "schluessel",
+"fx": "hit",
+"gap": 0.15
+}
+],
+[
+"V",
+"Und wo sind die anderen *zwei?",
+"person",
+{
+"wer": "alt",
+"ort": "wohnzimmer",
+"brow": 0.8,
+"wide": 0.4,
+"gap": 0.2
+}
+],
+[
+"N",
+"Machst du heute noch jemandem auf? Folge mir. Und zähl deine *Schlüssel.",
+"fenster",
+{
+"gap": 0.3,
+"fx": "heart",
+"cuts": [
+[
+"ding",
+{
+"was": "schluessel"
+}
+]
+],
+"cta": "FOLGE MIR"
+}
+]
+],
+"caption": "Nacht 98: Der Paketbote klingelt an jeder Tür. Wer aufmacht, ist weg. 📦 Machst du noch auf?\n#horror #gruselgeschichte #creepypasta #horrorstory #gänsehaut"
+}

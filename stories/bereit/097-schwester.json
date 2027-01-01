@@ -1,0 +1,271 @@
+{
+"title": "Diese Krankenschwester arbeitet hier nicht.",
+"night": 97,
+"format": "dilemma",
+"rate": "+8%",
+"clock": "03:12:00",
+"killer": "schwester",
+"du": "tom",
+"beats": [
+[
+"N",
+"Sie lächelt dich an. Aber sie arbeitet hier *nicht.",
+"fern",
+{
+"ort": "krankenhaus",
+"nah": 1,
+"fx": "hit",
+"cuts": [
+[
+"mann",
+{
+"smile": 1
+}
+]
+]
+}
+],
+[
+"N",
+"Drei Uhr zwölf. Dein erstes Mal im Krankenhaus.",
+"ort",
+{
+"dunkel": 1
+}
+],
+[
+"N",
+"Dein Handy klingelt. Die *Nachtschwester.",
+"anruf",
+{
+"name": "Station 4",
+"fx": "vib",
+"gap": 0.15
+}
+],
+[
+"F",
+"Bleiben Sie ganz ruhig. Steht jemand in Ihrem Zimmer?",
+"person",
+{
+"wer": "kollegin",
+"ort": "buero",
+"wide": 0.5,
+"brow": 0.6,
+"sweat": 1,
+"cuts": [
+[
+"du",
+{
+"ort": "krankenhaus",
+"look": [
+0.9,
+0
+]
+}
+]
+]
+}
+],
+[
+"N",
+"In der Tür steht eine Schwester. Sie *winkt.",
+"fern",
+{
+"ort": "krankenhaus",
+"arm": 1,
+"gap": 0.15
+}
+],
+[
+"F",
+"Ich habe heute Nacht *allein Dienst.",
+"person",
+{
+"wer": "kollegin",
+"ort": "buero",
+"wide": 0.8,
+"brow": 1,
+"sweat": 1,
+"fx": "heart"
+}
+],
+[
+"N",
+"Hilfe kommt. In neunzig *Sekunden.",
+"zeit",
+{
+"txt": "1:30",
+"wort": "MINUTEN",
+"zeitAn": 90,
+"ort": "krankenhaus"
+}
+],
+[
+"F",
+"Regel eins. Trinken Sie *nichts.",
+"regel",
+{
+"n": 1,
+"fx": "rule"
+}
+],
+[
+"N",
+"Neben deinem Bett dampft ein *Tee.",
+"ding",
+{
+"was": "tassen",
+"gap": 0.1
+}
+],
+[
+"N",
+"Dann geht das Licht aus.",
+"dunkel",
+{
+"smile": 1,
+"fx": "lamp",
+"gap": 0.15
+}
+],
+[
+"F",
+"Regel zwei. Zählen Sie ihre *Schritte.",
+"regel",
+{
+"n": 2,
+"fx": "rule",
+"gap": 0.2
+}
+],
+[
+"N",
+"Eins. Zwei. Drei. Dann *nichts mehr.",
+"fuesse",
+{
+"fx": "steps",
+"cuts": [
+[
+"dunkel",
+{}
+]
+]
+}
+],
+[
+"M",
+"Sie müssen doch *schlafen.",
+"nacken",
+{
+"fx": "breath",
+"gap": 0.3
+}
+],
+[
+"N",
+"Du reißt dich los und rennst.",
+"rennen",
+{
+"who": 1,
+"gap": 0.15
+}
+],
+[
+"N",
+"Der Aufzug. Die Tür geht zu. *Endlich.",
+"lift",
+{
+"nr": "4",
+"leer": 1
+}
+],
+[
+"N",
+"Erdgeschoss. Die Tür geht auf. Und *sie steht davor.",
+"lift",
+{
+"nr": "0",
+"auf": 1,
+"fx": "hit",
+"gap": 0.15,
+"cuts": [
+[
+"griff",
+{}
+]
+]
+}
+],
+[
+"N",
+"Eine Hand reißt dich zurück. *Security.",
+"raus",
+{
+"wer": "wache",
+"zeitAus": 1,
+"fx": "glass"
+}
+],
+[
+"P",
+"Ganz ruhig. Hier ist niemand.",
+"person",
+{
+"wer": "wache",
+"gap": 0.15
+}
+],
+[
+"N",
+"Aber die Kamera zeigt *etwas *anderes.",
+"kamera",
+{
+"who": 1,
+"txt": "STATION 4",
+"fx": "static",
+"gap": 0.2
+}
+],
+[
+"N",
+"Sie stand vier *Stunden neben deinem Bett.",
+"fern",
+{
+"ort": "schlafzimmer",
+"dx": 150
+}
+],
+[
+"N",
+"Und in deiner Jacke steckt ein Zettel.",
+"zettel",
+{
+"txt": "GUTE|BESSERUNG",
+"rot": 1,
+"ort": "krankenhaus",
+"fx": "heart",
+"gap": 0.2
+}
+],
+[
+"N",
+"Wer hat dir zuletzt einen Tee gemacht? Folge mir. Und trink ihn heute *nicht.",
+"ding",
+{
+"was": "tassen",
+"gap": 0.3,
+"cuts": [
+[
+"mann",
+{
+"smile": 1
+}
+]
+],
+"cta": "FOLGE MIR"
+}
+]
+],
+"caption": "Nacht 97: Die Schwester an deinem Bett arbeitet hier nicht. 🏥 Hättest du den Tee getrunken?\n#horror #gruselgeschichte #creepypasta #horrorstory #gänsehaut"
+}

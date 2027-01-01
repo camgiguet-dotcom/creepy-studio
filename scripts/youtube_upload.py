@@ -28,7 +28,7 @@ cap=open(txt).read().strip() if os.path.exists(txt) else S['caption']
 n=int(S['night'])
 hk=re.sub(r'#\S+','',cap.split('\n')[0]).strip() if not re.match(r'\s*nacht\s*\d',cap,re.I) else ''
 title=(f"{hk[:90]} #shorts" if hk else f"Nacht {n}: {S['title']} 🌙 Überlebst du? #shorts")[:100]   # 2026-12-15 : retour à « Nacht N: Titre » (les titres-citations ont fait chuter les vues)
-if S.get('format')=='dilemma':title=f"{S['title'][:88]} #shorts"
+if S.get('format')=='dilemma':title=f"Nacht {n}: {S['title'][:78]} #shorts"
 tags=[t.lstrip('#') for t in cap.split() if t.startswith('#')]+['grusel','horror deutsch','interaktiv','shorts']
 desc=cap+'\n\nJede Nacht eine neue Geschichte. Folge Die letzte Nacht, wenn du wissen willst, wie es weitergeht. 🌙'
 if S.get('format')=='dilemma':desc=cap+'\n\nFiktive Geschichte, animiert. Folge Die letzte Nacht für neue Geschichten.'

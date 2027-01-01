@@ -22,7 +22,8 @@
 "zeit",
 {}
 ]
-]
+],
+"ort": "wohnzimmer"
 }
 ],
 [
@@ -32,7 +33,8 @@
 {
 "fx": "knock",
 "zeitAn": 1,
-"gap": 0.2
+"gap": 0.2,
+"ort": "treppenhaus"
 }
 ],
 [
@@ -46,7 +48,8 @@
 "Guten Abend. Sind Sie allein?",
 "polizist",
 {
-"gap": 0.15
+"gap": 0.15,
+"ort": "treppenhaus"
 }
 ],
 [
@@ -67,7 +70,8 @@
 "augen",
 {}
 ]
-]
+],
+"ort": "treppenhaus"
 }
 ],
 [
@@ -82,12 +86,15 @@
 [
 "P",
 "Nur eine Routinekontrolle.",
-"polizist",
+"person",
 {
 "gap": 0.15,
 "smile": 0.9,
 "wide": 0.5,
-"sweat": 1
+"sweat": 1,
+"ort": "treppenhaus",
+"wer": "alt",
+"zweite": "frau"
 }
 ],
 [
@@ -105,7 +112,8 @@
 "block",
 {}
 ]
-]
+],
+"ort": "treppenhaus"
 }
 ],
 [
@@ -129,7 +137,8 @@
 "fuesse",
 {}
 ]
-]
+],
+"ort": "flur"
 }
 ],
 [
@@ -146,7 +155,8 @@
 "funk",
 {}
 ]
-]
+],
+"ort": "treppenhaus"
 }
 ],
 [
@@ -179,7 +189,8 @@
 "kette",
 {}
 ]
-]
+],
+"ort": "flur"
 }
 ],
 [
@@ -206,7 +217,8 @@
 "raus",
 {
 "zeitAus": 1,
-"fx": "hit"
+"fx": "hit",
+"ort": "treppenhaus"
 }
 ],
 [
@@ -234,7 +246,8 @@
 "leer",
 {
 "gap": 0.3,
-"jump": "00:48:00"
+"jump": "00:48:00",
+"ort": "schlafzimmer"
 }
 ],
 [
@@ -261,7 +274,8 @@
 "hinter",
 {
 "near": 1,
-"smile": 1
+"smile": 1,
+"ort": "schlafzimmer"
 }
 ]
 ],
@@ -274,15 +288,15 @@
 "handy",
 {
 "msg": "Zwölf.",
-"uhr": "00:52",
 "fx": "vib",
-"gap": 0.3
+"gap": 0.3,
+"jump": "00:52:00"
 }
 ],
 [
 "N",
 "Hättest du dich umgedreht? Folge mir. Und schau heute unter dein *Bett.",
-"polizist",
+"person",
 {
 "gap": 0.3,
 "sweat": 1,
@@ -295,9 +309,14 @@
 {}
 ]
 ],
-"cta": "FOLGE MIR"
+"cta": "FOLGE MIR",
+"ort": "treppenhaus",
+"wer": "alt",
+"zweite": "frau"
 }
 ]
 ],
-"caption": "Nacht 96: Er steht hinter dir. Du hast genau eine Minute. 🚪 Hättest du dich umgedreht?\n#horror #gruselgeschichte #creepypasta #horrorstory #gänsehaut"
+"caption": "Nacht 96: Er steht hinter dir. Du hast genau eine Minute. 🚪 Hättest du dich umgedreht?\n#horror #gruselgeschichte #creepypasta #horrorstory #gänsehaut",
+"killer": "mann",
+"du": "du"
 }

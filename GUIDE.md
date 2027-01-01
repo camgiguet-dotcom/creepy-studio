@@ -1,70 +1,39 @@
-# Guide : German realistic horror shorts ("Nacht N") — FORMAT 2 (from 2026-12-08)
-Model: stories/drafts/modele-varie.json (read it completely: rhythm, variety of pictures, resolution; NEVER copy its opening, place or subject). Set "format":"linear". NO choices, NO deaths, NO rules, NO rewind, NO "Wie oft bist du gestorben". All text in natural spoken German, "du", present tense, sentences of 3 to 9 words. 140-160 words, 53-60 s. Goal: maximum retention.
+# Guide : German horror shorts, FORMAT 3 "dilemma" (from 2027-01-02)
+Camille validated this style on 2027-01-01 ("parfait, magnifique"): EVERY new video uses it. The old formats (linear, photos) are finished.
+Adult, unhealthy-looking cartoon; a killer in close-up in the very first picture; dark textured places; a countdown; survival rules; the story happens to YOU ("du"). Models, read them completely for the rhythm: `stories/*/096-minute.json`, `097-*.json`, `098-*.json`. NEVER copy their sentences, place, killer or ending.
 
-## Structure (never change)
-1. OPENING (Camille 2026-12-20: "it is always the same beginning, it must ALWAYS be different"). Nacht 51-59 all started word for word with "Es ist 2:31 nachts. Dein Handy vibriert." on the same bed. Never again. validate.py compares each story with all the previous ones (scripts/variety.py) and refuses repeated openings.
-   - Every story has a root field "opening", one of the 12 types below. A type cannot come back before 5 other stories. The 3 stories of a day have 3 different types, 3 different first shots, 3 different places, 3 different times of day.
-   - What stays the same because it works: something wrong in the very first sentence (12 words maximum), spoken at once over a scene that moves, two pictures in that sentence (cuts), a strong sound in the first 2 beats, and by beat 2 or 3 the one fact that makes it impossible. Never bigNotif (frozen lock screen) at the start: it cut the retention in half.
-   - The 12 types (the examples show the idea; write your own sentence, never copy them):
-     klopfen: someone is at the door (knock, doorGap, peephole, krause) "Es klopft. Drei Mal. Dann geht der *Schlüssel."
-     stimme: a voice speaks first, before the narrator (V/K/O/R on call, outside, krause, radio) K: "Mach nicht *auf. Das bin nicht *ich."
-     gegenstand: one object is wrong (sink, keys, coat, bon, photo, kitchen, trash, wecker) "In deinem Bad stehen *zwei Zahnbürsten."
-     kamera: a camera or a screen shows it (cam, tv, laptop, living) "Deine Kamera zeigt *jemanden. Auf *deinem Sofa."
-     heimweg: outside, street, car, snow (snow, street, outside, run) "Seit der Haltestelle hörst du *Schritte."
-     arbeit: office, shop, night shift (desk, store, list, run) "Du bist allein im Büro. Der *Aufzug kommt."
-     treppenhaus: stairs, cellar, lift, attic (keller, stairsDown, shadow, well) "Im Keller brennt *Licht. In *deinem Abteil."
-     fenster: you look out or someone looks in (street, sofaBack, wave, leave) "Gegenüber steht ein Mann. Er *zählt deine Fenster."
-     morgen: daylight, breakfast, the discovery (morning, kitchen, dinner, leave, sink) "Sonntagmorgen. Der Kaffee ist schon *gekocht."
-     geraeusch: only a sound (feet4, doorShadow, under, toes, bed) "Unter deinem Bett *klingelt etwas."
-     behauptung: a fact that hurts, said flatly (lie, keys, coat, living) "Seit drei Wochen wohnt jemand in deinem *Gästezimmer."
-     handy: the phone (bed2, sofa, lie, call), the ONLY type where "Dein Handy vibriert" is allowed
-   - "Es ist X Uhr" may open at most one story out of 5, and the same clock time never comes back within 25 stories. Use the whole day: 6:40, 13:15, 18:20, 21:47, 23:58..., not always 2 or 3 o'clock in the night.
-2. Escalation, 8-12 beats: each beat makes it worse (a new message, a sound, a light, a step, an object moved). No calm moment. Plant ONE small clue early that the viewer can notice.
-3. Resolution in the last 15 s: "Woher weiß er ...?" -> the realistic explanation the viewer did not expect but that is logical with the clue (e.g. a linked device, a shared location, a spare key, an old phone, a baby monitor app). The viewer must think: "this could happen to ME tonight".
-4. A last cold message that chills at once (one line).
-5. Last beat: end2 with a concrete question that makes people comment (a choice, e.g. "Würdest du dich umdrehen? Ja oder nein?") + follow call "Folge mir für die nächste Nacht." The question is about THIS story and never the same first words as in the last 6 stories (not always "Hättest du es gemerkt?" / "Würdest du aufmachen?") (x.cta = short uppercase line linked to the story, e.g. "PRÜF DEINE GERÄTE"). Never say "morgen".
+## The story (125-185 words, 50-65 s, natural spoken German, present tense, sentences of 2 to 9 words)
+1. SECOND 0: the killer is on the screen (first shot one of: mann, fern, spion with killer, fenster, lift with auf, rueckspiegel, spiegel, bett, schrank, nacken, schacht) and the first sentence says a concrete threat against YOU, 12 words maximum, with a strong sound (fx). Never a greeting, never a description.
+2. Second 3-8: where you are and what time it is, then the one impossible fact.
+3. The countdown starts ("zeitAn": seconds shown on the clock, 30, 60 or 90) and stops at the escape ("zeitAus"). It is the spine of the video: between both, EVERY beat makes it worse. No calm moment.
+4. 1 to 3 rules ("Regel eins." with the shot regel, then a concrete order: "Licht aus."). Another person may give them (police, neighbour, call). At least one rule fails or turns against you. In one story out of three, no rules but a choice: shot frage with a/b ("Treppe oder Aufzug?").
+5. The near miss: he is centimetres away (nacken, schrank, hinter near:1, griff).
+6. The escape, then a twist that makes everything worse, explained by ONE clear clue (photos, a camera, a key, a note).
+7. Last beat: a question to the viewer that makes people comment + "Folge mir." + one last order about THEIR home tonight. "cta": "FOLGE MIR" or a short line. Never "morgen", never "Teil 2".
+At least 3 lines are spoken by other people (voices below): dialogue keeps people watching.
 
-## Realism (obligatory)
-- Everyday life of a German adult (target: 25-45): phone, messenger chat, partner, family group, neighbour, parcel, doorbell, car, babysitter app, smart home, work, flat, stairwell. Real features only (read receipts, "online", linked devices, location sharing, voice messages, doorbell camera, spare key...). No invented magic apps, no ghosts, no monsters, no supernatural.
-- The threat is a human (stranger, ex, neighbour, someone who got access). Never show a face: use the silhouette shots (shadow, doorShadow, laptop with who:1).
-- Must be logical: explain in ONE sentence why it happened. If you cannot, choose another story.
-- Never name real brands or apps ("Messenger", "Chat", not a brand). No blood, no gore, nothing sexual, no suicide, no harm to children shown, no real persons.
-- Each video is a complete, independent story. No link between videos.
+## Always different (checked by validate.py against the previous stories)
+- killer: not one of the last 3 stories. du: not one of the last 2. First place: not one of the last 3. First shot: not one of the last 2. Clock time never the same within 25 stories. First sentence, title and last question never close to an older one.
+- The 3 stories of a night have 3 killers, 3 victims, 3 places, 3 kinds of threat (at the door, already inside, on the way home, at work, in a vehicle, on holiday, a person who is not who they say they are, somebody you know...), 3 kinds of twist.
+- At least 14 different shots and 2 places per story. The same shot at most 4 times.
 
-## Pictures for FORMAT 2 (Camille, 2026-12-20: always different; checked by validate.py)
-Measured: the hero's scared face was 5-10 % of the pictures in Nacht 1-19, but 35-48 % since Nacht 21, always in the SCHLAFZIMMER. Every video looked the same.
-- One picture per second: every beat of 6 words or more needs "cuts": [[shot,{options}],...]. The beat is split in equal parts: its own shot, then each cut. A cut inherits the options of its beat.
-- Show the PLACE, the OBJECT, the THREAT. The close-up of the face (face, mute, profile) is at most 20 % of the pictures and never twice in a row: keep it for the 3-4 strongest moments.
-- Phone screens (chat, phone, lockscreen, call) at most 25 %. Many stories need no phone at all.
-- At least 14 different shots and at least 2 places per story ("place" changes when the hero moves). Not more than 60 % of the shots of the previous story.
-- Every picture must match the text. If the hero is in the cellar, do not show him on his sofa. If he lives alone: bed2 with empty:1, never sleeper; bedTop only with solo:1 (and not more than once in 8 stories).
-- lockscreen always with who and msg. phone with info:[...] needs "head" = the title of the list (e.g. "SCHLÜSSELLISTE", "VERKNÜPFTE GERÄTE").
-- Catalogue (checked on 2026-12-20, all look good): HOME sofa, sofaBack (hero from behind, city window), living (who:1 = silhouette at the laptop), kitchen, hall (shadow:1), bath, sink (two toothbrushes), mirror, bed, bed2, lie (asleep), under (under the bed), closet (seen through the slats), sit2 (from behind in front of the TV), tv, morning (daylight, broken mirror), leave (city at sunrise), dinner. DOOR AND STAIRS knock, doorGap (feet, light), doorShadow, feet4 (several feet), peephole (silhouette), slip (under the door), outside (hero from behind at the front door), stairsDown (empty:1), shadow (empty:1), keller (13 compartments), well (looking down the stairwell), key (turning the lock), keys (h:1 in the hand). OUTSIDE AND WORK snow (in front of the house), street (car:1), wave (hero at the window, seen from outside), run (corridor, exit), store (shop with dummies), list (inventory of dummies only), desk, laptop (who:1). OBJECTS coat, bon (receipt), photo, trash, cal (advent calendar), wecker, radio (walkie-talkie), baby (baby monitor), sw (light switch, on:0/1), heart, ausweis, friends (polaroid). PEOPLE krause (old neighbour), cop, silhouettes. CAMERA cam with m:"full" (never dark:1, almost black).
-- Never the monster shots (nanny, stairs, grin, intruder, hornhall, behind, manq, compare, breath5): the threat is a human silhouette.
-- You may draw ONE new shot per day in src/extra.jsx when a story needs an object or a place that does not exist (flat SVG, same style, subject above y=1150), then look at the still.
+## Limits (obligatory)
+The threat is a human. No ghosts, no demons. Fear, not gore: no wound, no killing shown, no torture, nothing sexual, no suicide, no self-harm, no child in danger, no real person, real crime, brand, religion, politics or nationality. Never describe a method to hurt people. Never translate or retell an existing creator's video: invent.
 
-## Voices
-N narrator; V = male message voice (Christoph), K/O female message voices, R = device/system notices (German). Do NOT use C (English voice mispronounces German).
+## The file stories/queue/NNN-slug.json
+`{"title","night":N,"format":"dilemma","rate":"+8%","clock":"HH:MM:SS","killer":"...","du":"...","beats":[[voice,text,shot,{options}],...],"caption"}`
+- `*word` = red. Every other group gets its yellow word alone. `shown{spoken}` = other pronunciation. Write times in letters.
+- title: max 60 characters, the threat itself. caption: "Nacht N: " + situation in one sentence + emoji + question, new line, exactly 5 hashtags.
+- Voices: N narrator; P man (police, calm); F woman; V man 2; K old woman; O old woman 2; D deep distorted voice (the killer speaks); M distorted woman (female killer speaks); R voice on the phone/radio. Never C or L (English).
+- Options of every beat: fx, gap (silence before, max 0.5), cuts [[shot,{options}],...] (the beat is split in equal parts; obligatory from 9 words on), ort (stays until the next ort), jump "HH:MM:SS" (the clock jumps), zeitAn, zeitAus, cta.
+- fx: hit, knock, door, lock, creak, steps, chain, breath, heart, vib, ring, bell, ding, rule, glass, siren, static, lamp, drip, lull, rew.
 
-## Numbering
-Next night number = highest number found in stories/done, stories/queue AND stories/drafts, plus 1.
-
-## Subjects
-- Vary the kind of threat too. Already used far too often: a stranger who writes, a spare or copied key, "Du wohnst allein", a man at the door at 3 a.m., final message "Danke für ..." or "Ich bin schon da". The 3 stories of a day have 3 different kinds of explanation (technical, a person you know, a mistake of yours, a job or service, the building, the past of the flat...).
-Never repeat a subject or ending already in stories/done, stories/queue or stories/drafts. Never translate, paraphrase or retell an existing creator's video.
-
-## Format
-Look at scripts/validate.py and src/Video.jsx. Beat = [voice, text, shot, options]. `*word` = red, `shown{spoken}` = different pronunciation. Voices: N narrator, C app, K Frau Krause, O grandma, L friend, V man, R radio, D double, M female monster. Options: place, z (zoom 0-2), fx, gap, choice+id, chip [A,B,index], rule [1,line1,line2], rewind, jump "HH:MM:SS", cta, plus the options of each shot (read its code in src/shots.jsx).
-One idea = one shot that shows EXACTLY what is said; change shot every 1-2 s. chat: who, n 0 (typing) / 2 (message), msg with | line breaks (max 30 characters per line). Choice text lines max 20 characters, buttons max 12.
-Existing shots cover (realistic ones: chat, face, bed, laptop, shadow, doorShadow, cam, peep, cop, kitchen, hall, sofa, morning...): living room, bedroom, hall, bathroom, closet, kitchen, stairs, shop, snow street, phone, doorbell camera, night camera, key, shoes/feet, ID card, police officer, boss, Krause, calendar, photo, babyphone, radio, coat, mirror...
-You may add new shots only in src/extra.jsx (flat vector SVG, dark violet, rim light, same characters; export them in EXTRA). Never edit the other source files. If you add shots: `npm ci`, `npx remotion browser ensure`, `npx remotion bundle src/index.jsx --out-dir out/bundle`, render stills and LOOK at them. If that is impossible in your environment, use only existing shots.
-
-## Lessons (obligatory)
-- The picture must SHOW what is said. If no shot shows it, draw it in src/extra.jsx (flat SVG, keep subjects above y=1150 because subtitles cover the bottom) and look at the stills.
-- Same shot at most 5 times (chat 12). Change shot every 1.5-2.5 s.
-- Message lines: 30 characters maximum. The written message and the spoken line must say the same thing.
-- Scary, not funny. Short sentences. No empty pauses (gap <= 0.35).
-
-## Caption and numbers (STATS 2026-12-15, replaces 2026-12-09)
-- The night number is back: caption starts with "Nacht N: " (N = "night") then the situation in ONE short sentence (not the quoted message), an emoji, a concrete question, exactly 5 hashtags. The YouTube title becomes "Nacht N: <title> 🌙 Überlebst du?" automatically. Videos with "Nacht N" had 5x more views than the quoted-message titles.
-- Example: "Nacht 24: Dein Ex lädt Fotos in euer Album hoch. Alle aus deiner Wohnung. 📸 Hättest du es gemerkt?\n#horror #gruselgeschichte #creepypasta #horrorstory #wahregeschichte"
+## Catalogue (drawn and checked; use only this)
+KILLER: mann (greasy long hair), alte (old lady, pearls), kurier (red cap, parcels), nachbar (glasses, tie), schwester (false nurse), puppe (white porcelain mask, black hood), koch (cook). The killer must fit the story.
+DU (victim): du (woman, brown hair), tom (beard, check shirt), lea (red bun, glasses), ayo (curly hair, yellow hoodie), oma, opa.
+WER (other people): alt and frau (police), sani (emergency doctor), fahrer, wache (security), kollegin, oma, opa, tom, lea, ayo, du.
+ORT: wohnzimmer, schlafzimmer, kueche, bad, flur, treppenhaus, keller, aufzug, dachboden, hausaussen, strasse, haltestelle, bahn, parkhaus, tankstelle, laden, buero, hotel, krankenhaus, wald, zelt.
+SHOTS with the killer: mann {smile 0-1} close-up · fern {nah:1, dx, arm:1} full body in the place · hinter {near 0-1} behind you · nacken breath on your neck · flur {who:1} at the end of the corridor · spion {killer:"kurier"} · fenster (outside, hand on the glass; leer:1 = nobody) · schrank seen through the slats · bett under the bed (leer:1 = photos) · spiegel behind you in the mirror (leer:1) · rueckspiegel on the back seat (leer:1) · lenkrad {who:1} on the road · lift {nr, auf:1} doors open on him (leer:1) · schacht looking down the stairwell (leer:1) · dunkel {smile:1} only eyes · rennen {who:1} you run, he follows · griff his hand on your shoulder · kamera {who:1, wer, txt} surveillance picture · schatten feet under the door · fuesse bare feet.
+SHOTS with people: du {open, look:[x,y], spricht:1 when YOU speak} · person {wer, zweite, smile, wide, brow, sweat, look} (mouth moves when the voice is not N) · spion {wer} or nothing = two police officers · polizist, block ("NICHT UMDREHEN"), funk (only for police at the door) · augen {wer} the killer reflected in the eyes · raus {wer} somebody pulls you out.
+OBJECTS AND PLACES: ort {dunkel:1} · tuer {nr, klinke:1 handle moves, zu:1 slams, schloss:1 key turns} · kette {auf:1} · leer (open window) · fotos (11 photos of you asleep) · handy {msg, name} (msg: lines with |, 22 characters per line, 3 lines) · anruf {name} · zettel {txt with |, rot:1} · ding {was}: schluessel, paket, puppe, tassen, zahnbuersten, radio, babyfon, koffer, schuhe, wecker, brille, sicherung · rad (bicycle) · zeit {txt:"1:00", wort:"MINUTE"} · regel {n} · frage {a,b}.
+- The picture shows exactly what is said at that moment. If it does not exist here, change the sentence. In one sentence, never more than one new idea.

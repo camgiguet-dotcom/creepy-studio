@@ -13,19 +13,63 @@ for f in sys.argv[1:]:
                 used.append(n)
                 if n not in PL:e.append(f'{k} plan {n}')
                 if o.get('fx') and o['fx'] not in FX:e.append(f"{k} fx {o['fx']}")
-                if len(o.get('msg',''))>11:e.append(f'{k} msg 11 lettres max')
             if x.get('gap',0)>.5:e.append(f'{k} silence trop long')
             if len(b[1].split())>=9 and not x.get('cuts'):e.append(f'{k} phrase longue sans cuts')
-        if len(set(used))<13:e.append(f'{len(set(used))} plans différents (13 minimum)')
+        import collections
+        from variety import words
+        W=open('src/welt.jsx').read();PE=open('src/perso.jsx').read()
+        keys=lambda t,a,b:set(re.findall(r'^ (\w+):',t[t.index(a):t.index(b)],re.M))
+        ORT=keys(W,'export const ORTE','export const Ort=');DG=set(re.findall(r'^ (\w+):\(',W[W.index('export const DINGE'):],re.M));KI=keys(PE,'export const KILLER','export const Mann=');LE=keys(PE,'export const LEUTE','const Haar')
+        kl,du=d.get('killer'),d.get('du')
+        if kl not in KI:e.append(f'killer {kl} : un de {sorted(KI)}')
+        if du not in LE:e.append(f'du {du} : un de {sorted(LE)}')
+        orte=[]
+        for k,(b,x) in enumerate(zip(B,xs)):
+            for n,o in [(b[2],x)]+[(c[0],{**x,**c[1]}) for c in x.get('cuts',[])]:
+                if o.get('ort'):orte.append(o['ort'])
+                if o.get('ort') and o['ort'] not in ORT:e.append(f"{k} ort {o['ort']}")
+                if o.get('wer') and o['wer'] not in LE:e.append(f"{k} wer {o['wer']}")
+                if o.get('zweite') and o['zweite'] not in LE:e.append(f"{k} zweite {o['zweite']}")
+                if o.get('killer') and o['killer'] not in KI:e.append(f"{k} killer {o['killer']}")
+                if n=='ding' and o.get('was') not in DG:e.append(f"{k} was {o.get('was')}")
+                if n=='person' and not o.get('wer'):e.append(f'{k} person sans wer')
+                if n=='handy' and not o.get('msg'):e.append(f'{k} handy sans msg')
+                if n=='zettel' and not o.get('txt'):e.append(f'{k} zettel sans txt')
+                if max(map(len,(o.get('msg','')+'|'+o.get('txt','')).split('|')))>22:e.append(f'{k} ligne de texte trop longue (22)')
+        if len(set(used))<14:e.append(f'{len(set(used))} plans différents (14 minimum)')
+        if used[0] not in ('mann','fern','spion','fenster','lift','rueckspiegel','spiegel','bett','schrank','nacken','schacht'):e.append(f'1re image {used[0]} : le tueur doit être visible')
+        if used[0]=='spion' and not xs[0].get('killer'):e.append('1re image spion : option killer obligatoire')
+        if used[0]=='lift' and not xs[0].get('auf'):e.append('1re image lift : auf:1 obligatoire')
+        if not xs[0].get('ort'):e.append('1er beat : ort obligatoire')
+        if len(set(orte))<2:e.append('2 lieux (ort) minimum')
+        e+=[f'plan {a} utilisé {c} fois (4 max)' for a,c in collections.Counter(used).items() if c>4 and a not in ('person','du')]
+        if sum(b[0]!='N' for b in B)<3:e.append('3 répliques minimum dites par quelqu\'un d\'autre que N')
+        if len(words(B[0][1]))>12:e.append('1re phrase : 12 mots maximum')
+        if 'morgen' in B[-1][1].lower():e.append('pas de morgen à la fin')
+        if 'stories/done/' not in f:
+            H=[]
+            for q in glob.glob('stories/done/*.json')+glob.glob('stories/queue/*.json')+glob.glob('stories/bereit/*.json'):
+                o=json.load(open(q))
+                if o['night']<d['night']:H.append(o)
+            H.sort(key=lambda o:-o['night']);Q=[o for o in H if o.get('format')=='dilemma'];g=lambda o:(o['beats'][0][3] if len(o['beats'][0])>3 else {})
+            if kl in [o.get('killer') for o in Q[:3]]:e.append(f'killer {kl} déjà dans les 3 dernières histoires')
+            if du in [o.get('du') for o in Q[:2]]:e.append(f'du {du} déjà dans les 2 dernières histoires')
+            if xs[0].get('ort') in [g(o).get('ort') for o in Q[:3]]:e.append('lieu de départ déjà dans les 3 dernières histoires')
+            if used[0] in [o['beats'][0][2] for o in Q[:2]]:e.append(f'1re image {used[0]} déjà dans les 2 dernières histoires')
+            if d['clock'][:5] in [o.get('clock','')[:5] for o in H[:25]]:e.append('heure déjà utilisée')
+            if words(B[-1][1])[:2] in [words(o['beats'][-1][1])[:2] for o in Q[:3]]:e.append('question de fin : mêmes premiers mots que dans les 3 dernières histoires')
+            if Q:
+                a=set(used);b_={n for b in Q[0]['beats'] for n in [b[2]]+[c[0] for c in (b[3] if len(b)>3 else {}).get('cuts',[])]};r=len(a&b_)/len(a|b_)
+                if r>.6:e.append(f"mêmes plans que la Nacht {Q[0]['night']} ({r:.0%}, 60 % max)")
         if sum('zeitAn' in x for x in xs)!=1 or sum('zeitAus' in x for x in xs)!=1:e.append('zeitAn et zeitAus : une fois chacun')
         if not xs[0].get('fx'):e.append('un son fort dans le 1er beat')
         if not xs[-1].get('cta'):e.append('cta au dernier beat')
         if not re.match(r'\s*nacht %s: '%d.get('night'),d.get('caption',''),re.I):e.append(f"caption : commence par « Nacht {d.get('night')}: »")
         if len(re.findall(r'#\S+',d.get('caption','')))!=5:e.append('caption : 5 hashtags')
         if 'stories/done/' not in f:
-            for q in sorted(glob.glob('stories/done/*.json')+glob.glob('stories/queue/*.json'))[-60:]:
-                if q==f:continue
+            for q in sorted(glob.glob('stories/done/*.json')+glob.glob('stories/queue/*.json')+glob.glob('stories/bereit/*.json'))[-60:]:
                 o=json.load(open(q))
+                if o['night']>=d['night']:continue
                 if difflib.SequenceMatcher(None,o['beats'][0][1].lower(),B[0][1].lower()).ratio()>.72:e.append(f'1re phrase trop proche de {q}')
                 if o['title'].lower()==d['title'].lower():e.append(f'titre déjà pris {q}')
         print(f,'OK' if not e else e);bad|=bool(e);continue
