@@ -3,6 +3,8 @@ src=open('src/shots.jsx').read();S=set(re.findall(r'(\w+)(?::\w+)?(?=[,}])',src[
 FX=set(re.findall(r'(\w+)=\(\w+,',[l for l in open('scripts/mix.py') if l.startswith('FX=')][0]));V=set(re.findall(r"'(\w)':\(",open('scripts/tts.py').read()));bad=0
 for f in sys.argv[1:]:
     e=[];d=json.load(open(f));B=d['beats'];w=sum(len(b[1].split()) for b in B);ids=set()
+    if d.get('night',0)>=96 and d.get('format')!='dilemma':  # verrou (Camille, 2027-01-02) : plus aucune vidéo dans un ancien style
+        print(f,['format dilemma obligatoire depuis la Nacht 96 (GUIDE.md)']);bad=1;continue
     if d.get('format')=='dilemma':  # format 3 (Camille, 2027-01-01) : tueur à l'image 1, compte à rebours, règles
         import difflib
         pl=open('src/plans.jsx').read();PL=set(re.findall(r'^ (\w+):\(',pl,re.M));used=[];xs=[b[3] if len(b)>3 else {} for b in B]
